@@ -94,16 +94,16 @@
   },
   {
    "id": "ipc-008",
-   "q": "Under the IPC, a clothes washer standpipe must be at least:",
+   "q": "Under the IPC, a standpipe must extend above the trap weir by:",
    "choices": [
     "6 inches",
     "48 inches",
-    "18 inches and not more than 30 inches above the trap weir",
+    "18 inches and not more than 42 inches above the trap weir",
     "10 feet"
    ],
    "answer": 2,
-   "explanation": "IPC Section 406.3 sets the laundry standpipe at not less than 18 inches (UPC) or per trap-arm rules; the common exam figure is 18 to 30 inches above the trap, minimum 2 inch diameter.",
-   "source": "IPC 2021 Section 406.3 (editions differ - verify)"
+   "explanation": "IPC Section 802.4.3 requires standpipes to extend not less than 18 inches and not more than 42 inches above the trap weir (the UPC uses 18 to 30 inches).",
+   "source": "IPC 2021 Section 802.4.3"
   },
   {
    "id": "ipc-009",
