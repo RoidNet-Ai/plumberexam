@@ -5,12 +5,12 @@
    "id": "dwv-001",
    "q": "What does DWV stand for?",
    "choices": [
-    "Drain, Waste and Vent",
     "Domestic Water Valve",
+    "Drain, Waste and Vent",
     "Deep Well Vacuum",
     "Direct Water Volume"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The DWV system removes sewage and grey water and vents sewer gas while admitting air so traps keep their seals.",
    "source": "IPC 2021 Chapter 7 / UPC 2021 Chapter 7"
   },
@@ -31,12 +31,12 @@
    "id": "dwv-003",
    "q": "Why are quarter bends (90 degree elbows) restricted on drainage direction changes from vertical to horizontal?",
    "choices": [
-    "A short-turn fitting slows flow and clogs; drainage uses long-sweep patterns",
     "They are too cheap",
     "They make pipes too quiet",
-    "They are required everywhere"
+    "They are required everywhere",
+    "A short-turn fitting slows flow and clogs; drainage uses long-sweep patterns"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Table 706.3 requires long-sweep or combination patterns for changes from vertical to horizontal so solids do not stall at the turn.",
    "source": "IPC 2021 Table 706.3"
   },
@@ -44,12 +44,12 @@
    "id": "dwv-004",
    "q": "A stack vent is:",
    "choices": [
-    "The extension of a soil or waste stack above the highest horizontal drain connected to it",
     "A vent through the floor",
     "A gas vent",
+    "The extension of a soil or waste stack above the highest horizontal drain connected to it",
     "A chimney"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The stack vent continues the stack upward through the roof, venting the highest fixtures it serves.",
    "source": "IPC 2021 Section 202 and 905"
   },
@@ -57,12 +57,12 @@
    "id": "dwv-005",
    "q": "The purpose of venting the drainage system is to:",
    "choices": [
-    "Balance air pressure so trap seals are not siphoned or blown",
     "Warm the pipes",
     "Speed up drainage only",
+    "Balance air pressure so trap seals are not siphoned or blown",
     "Reduce pipe cost"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Vents admit and release air, preventing negative pressure (siphonage) and positive pressure (back pressure) from breaking trap seals.",
    "source": "IPC 2021 Chapter 9"
   },
@@ -70,12 +70,12 @@
    "id": "dwv-006",
    "q": "A 3 inch building drain at 1/4 inch per foot slope can carry about:",
    "choices": [
-    "42 DFU (horizontal branch) per the sizing table",
     "2 DFU",
+    "42 DFU (horizontal branch) per the sizing table",
     "1000 DFU",
     "6 DFU"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "IPC Table 710.1(1): a 3 inch horizontal branch at 1/4 inch per foot carries up to 42 DFU; a building drain at 1/8 inch carries less.",
    "source": "IPC 2021 Table 710.1(1)"
   },
@@ -96,12 +96,12 @@
    "id": "dwv-008",
    "q": "A suds pressure zone matters when:",
    "choices": [
-    "High-suds fixtures (washers, laundry) connect near the base of stacks, where foam can push trap seals out",
     "It rains",
     "Pipes are copper",
-    "Water is soft"
+    "Water is soft",
+    "High-suds fixtures (washers, laundry) connect near the base of stacks, where foam can push trap seals out"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 711 restricts connections near stack bases and offsets where suds pressure builds; fittings and distances keep foam away from lower traps.",
    "source": "IPC 2021 Section 711"
   },
@@ -109,12 +109,12 @@
    "id": "dwv-009",
    "q": "An individual (back) vent serves:",
    "choices": [
-    "A single trap, connecting downstream of the trap to the vent system",
     "Only roofs",
     "Gas lines",
-    "Whole buildings at once"
+    "Whole buildings at once",
+    "A single trap, connecting downstream of the trap to the vent system"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "An individual vent protects one fixture trap and connects between the trap and its connection to the drain, rising to the vent system.",
    "source": "IPC 2021 Section 907"
   },
@@ -122,12 +122,12 @@
    "id": "dwv-010",
    "q": "Common venting is allowed for:",
    "choices": [
-    "Two fixtures on the same floor connected to a vertical drain at the same level, such as back-to-back lavatories",
     "Any ten fixtures",
+    "Two fixtures on the same floor connected to a vertical drain at the same level, such as back-to-back lavatories",
     "Water closets on different floors",
     "Gas appliances"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A common vent serves two fixtures whose drains connect at the same level, like back-to-back sinks on a double sanitary tee.",
    "source": "IPC 2021 Section 908"
   },
@@ -135,12 +135,12 @@
    "id": "dwv-011",
    "q": "The minimum vent size through the roof is generally:",
    "choices": [
-    "Half the diameter of the drain served and not less than 1-1/4 inches, increased for frost closure risk",
     "1/4 inch",
     "Always 6 inches",
+    "Half the diameter of the drain served and not less than 1-1/4 inches, increased for frost closure risk",
     "Vents can be omitted"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 903 sizes vents at least half the required drain diameter with a 1-1/4 inch floor; cold climates upsize terminals against frost closure.",
    "source": "IPC 2021 Section 903 (verify adopted edition)"
   },
@@ -161,12 +161,12 @@
    "id": "dwv-013",
    "q": "A sanitary tee on its back (horizontal) is:",
    "choices": [
-    "Not permitted for drainage flow direction changes from horizontal to horizontal",
     "Always required",
     "A vent fitting only by name",
-    "Used for gas only"
+    "Used for gas only",
+    "Not permitted for drainage flow direction changes from horizontal to horizontal"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Table 706.3 limits short-pattern fittings: horizontal-to-horizontal changes use wyes, long sweeps or combinations, not sanitary tees on their backs.",
    "source": "IPC 2021 Table 706.3"
   },
@@ -174,12 +174,12 @@
    "id": "dwv-014",
    "q": "Floor drains in toilet rooms with water closets are required by the IPC to be protected from seal loss by:",
    "choices": [
-    "A trap primer or approved trap seal protection device where evaporation is likely",
     "Weekly mopping",
     "Larger traps only",
+    "A trap primer or approved trap seal protection device where evaporation is likely",
     "Nothing"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Floor drains subject to seal evaporation need trap primers or listed trap seal devices so sewer gas cannot enter.",
    "source": "IPC 2021 Section 1002.4"
   },
@@ -187,12 +187,12 @@
    "id": "dwv-015",
    "q": "Offsets in a drainage stack of 45 degrees or less:",
    "choices": [
-    "Are treated as vertical; steeper offsets need additional sizing or venting provisions",
     "Are always illegal",
+    "Are treated as vertical; steeper offsets need additional sizing or venting provisions",
     "Double the pipe size automatically",
     "Require a pump"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Offsets of 45 degrees or less from vertical count as vertical runs; horizontal offsets in stacks above the lowest branch trigger sizing rules.",
    "source": "IPC 2021 Section 710.3 (verify adopted edition)"
   },
@@ -226,12 +226,12 @@
    "id": "dwv-018",
    "q": "Galvanized steel drainage pipe in contact with concrete or soil:",
    "choices": [
-    "Corrodes quickly, which is why code and practice limit buried galvanized drainage",
     "Lasts forever",
+    "Corrodes quickly, which is why code and practice limit buried galvanized drainage",
     "Is required",
     "Turns to copper"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Corrosion resistance drives material approvals in Table 702; listed plastics, cast iron and copper DWV dominate buried work.",
    "source": "IPC 2021 Table 702"
   },
@@ -239,12 +239,12 @@
    "id": "dwv-019",
    "q": "A circuit vent serves:",
    "choices": [
-    "A horizontal branch with up to eight fixtures vented by a single vent connected ahead of the last fixture",
     "Electrical circuits",
     "One trap only",
-    "Only urinals"
+    "Only urinals",
+    "A horizontal branch with up to eight fixtures vented by a single vent connected ahead of the last fixture"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Section 910 lets one circuit vent protect a battery of fixtures on a horizontal branch, with relief vents for long runs.",
    "source": "IPC 2021 Section 910"
   },
@@ -252,12 +252,12 @@
    "id": "dwv-020",
    "q": "The crown weir of a trap is:",
    "choices": [
-    "The lowest point of the trap's interior top, setting the trap-arm grade reference",
     "A faucet part",
     "A type of wrench",
+    "The lowest point of the trap's interior top, setting the trap-arm grade reference",
     "The roof vent cap"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Trap arm length and slope are measured from the trap weir to the vent opening; it anchors the venting geometry rules.",
    "source": "IPC 2021 Section 202; UPC definitions"
   }

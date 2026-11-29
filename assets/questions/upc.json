@@ -18,12 +18,12 @@
    "id": "upc-002",
    "q": "A key difference between the UPC and IPC is that the UPC:",
    "choices": [
-    "Generally requires every trap to be vented and prohibits S-traps, with stricter venting rules",
     "Allows unvented traps",
+    "Generally requires every trap to be vented and prohibits S-traps, with stricter venting rules",
     "Does not cover water supply",
     "Only applies in Europe"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The UPC (IAPMO, common in the western US) takes a stricter venting approach than the IPC: each trap requires a vent, and S-traps and unvented arrangements are prohibited.",
    "source": "UPC 2021 Chapter 9"
   },
@@ -31,12 +31,12 @@
    "id": "upc-003",
    "q": "Under the UPC, the minimum size of a horizontal fixture branch serving a water closet is:",
    "choices": [
-    "3 inches",
     "1-1/2 inches",
     "2 inches",
-    "6 inches"
+    "6 inches",
+    "3 inches"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A water closet discharges 4 DFU and needs at least a 3 inch drain under UPC Table 703.2.",
    "source": "UPC 2021 Table 703.2"
   },
@@ -44,12 +44,12 @@
    "id": "upc-004",
    "q": "UPC drainage fixture units for a private-use water closet (1.6 gpf) are:",
    "choices": [
-    "4 DFU",
     "1 DFU",
     "10 DFU",
+    "4 DFU",
     "2 DFU"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "UPC Table 702.1 assigns a private flush-tank water closet 4 DFU; public-use flushometer types are higher.",
    "source": "UPC 2021 Table 702.1"
   },
@@ -57,12 +57,12 @@
    "id": "upc-005",
    "q": "Under the UPC, a wet vent is limited because:",
    "choices": [
-    "The wet-vented section also carries waste, so its size and the fixtures allowed on it are restricted",
     "It carries rainwater",
+    "The wet-vented section also carries waste, so its size and the fixtures allowed on it are restricted",
     "It is always illegal",
     "It can serve water closets freely"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "UPC Section 908 restricts wet venting to bathroom groups within limits; the wet-vented pipe must be oversized and water closets need their own vent path rules.",
    "source": "UPC 2021 Section 908"
   },
@@ -83,12 +83,12 @@
    "id": "upc-007",
    "q": "Under the UPC, the minimum water supply pipe to a flush-tank water closet is:",
    "choices": [
-    "1/2 inch",
     "3/8 inch",
     "2 inches",
+    "1/2 inch",
     "1/4 inch"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "UPC Table 610.3 sizes flush-tank water closet supplies at 1/2 inch; flushometer valves need 1 inch.",
    "source": "UPC 2021 Table 610.3"
   },
@@ -96,12 +96,12 @@
    "id": "upc-008",
    "q": "Water supply fixture units (WSFU) in the UPC are used to:",
    "choices": [
-    "Size water distribution piping by converting fixture demand to a probable flow",
     "Measure rainfall",
     "Size gas lines",
-    "Count permits"
+    "Count permits",
+    "Size water distribution piping by converting fixture demand to a probable flow"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "WSFU values from UPC Table 610.3 feed the sizing charts in Appendix A to pick meter, service and distribution pipe sizes.",
    "source": "UPC 2021 Chapter 6 and Appendix A"
   },
@@ -109,12 +109,12 @@
    "id": "upc-009",
    "q": "Under the UPC, island fixture venting:",
    "choices": [
-    "Is permitted with a specific loop/return vent arrangement below the flood rim",
     "Is never permitted",
     "Needs no vent",
-    "Uses garden hose"
+    "Uses garden hose",
+    "Is permitted with a specific loop/return vent arrangement below the flood rim"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The UPC allows island venting for sinks that cannot reach a wall vent, using a rise-and-return loop taken off below the trap arm.",
    "source": "UPC 2021 Section 909"
   },
@@ -122,12 +122,12 @@
    "id": "upc-010",
    "q": "The UPC minimum trap size for a shower is:",
    "choices": [
-    "2 inches",
     "1-1/4 inches",
     "1-1/2 inches",
+    "2 inches",
     "4 inches"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "UPC Table 702.1 requires 2 inch traps and drains for showers (3 inches for multiple-head showers), stricter than some IPC allowances.",
    "source": "UPC 2021 Table 702.1"
   },
@@ -148,12 +148,12 @@
    "id": "upc-012",
    "q": "The UPC requires backwater valves where:",
    "choices": [
-    "Fixtures are below the elevation of the next upstream manhole cover and subject to backflow from the public sewer",
     "On every house",
+    "Fixtures are below the elevation of the next upstream manhole cover and subject to backflow from the public sewer",
     "Only in flood zones",
     "On roof vents"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "UPC Section 710.3 protects low fixtures from sewage backup with an accessible backwater valve on the building drain branch.",
    "source": "UPC 2021 Section 710.3"
   },
@@ -161,12 +161,12 @@
    "id": "upc-013",
    "q": "Under the UPC, an air gap for a water inlet must be at least:",
    "choices": [
-    "Twice the diameter of the effective opening, but never less than 1 inch",
     "1/4 inch always",
     "10 feet",
-    "Zero - air gaps are banned"
+    "Zero - air gaps are banned",
+    "Twice the diameter of the effective opening, but never less than 1 inch"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "UPC Table 603.3.1 sets minimum air gaps: at least 1 inch and twice the supply opening diameter where not near a wall.",
    "source": "UPC 2021 Table 603.3.1"
   },
@@ -187,12 +187,12 @@
    "id": "upc-015",
    "q": "UPC rules on gas pipe sizing use:",
    "choices": [
-    "Length and demand in BTU/h (or cubic feet per hour) per the sizing tables",
     "Room color",
+    "Length and demand in BTU/h (or cubic feet per hour) per the sizing tables",
     "Pipe weight only",
     "Random selection"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Chapter 12 tables size gas piping by the longest-length method: total connected BTU/h demand against the longest run to the meter.",
    "source": "UPC 2021 Chapter 12 sizing tables"
   },
@@ -200,12 +200,12 @@
    "id": "upc-016",
    "q": "Under the UPC, storm drainage:",
    "choices": [
-    "Must not connect to the sanitary sewer and is sized by roof area and rainfall rate",
     "Always mixes with sanitary drainage",
     "Is unregulated",
+    "Must not connect to the sanitary sewer and is sized by roof area and rainfall rate",
     "Only applies in deserts"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Chapter 11 keeps storm water separate from sanitary drainage and sizes conductors by projected roof area and local rainfall intensity.",
    "source": "UPC 2021 Chapter 11"
   },
@@ -213,12 +213,12 @@
    "id": "upc-017",
    "q": "The UPC minimum depth of the water seal in a trap is:",
    "choices": [
-    "2 inches and not more than 4 inches",
     "1/8 inch",
     "12 inches",
+    "2 inches and not more than 4 inches",
     "No seal needed"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "UPC Section 1005 requires trap seals of at least 2 and at most 4 inches deep.",
    "source": "UPC 2021 Section 1005"
   },
@@ -226,12 +226,12 @@
    "id": "upc-018",
    "q": "Under the UPC, expansion tanks are required on water systems when:",
    "choices": [
-    "A closed system is created by a check valve or backflow preventer and water heating would build pressure",
     "Never",
     "Only on wells",
-    "Only in high-rise"
+    "Only in high-rise",
+    "A closed system is created by a check valve or backflow preventer and water heating would build pressure"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Thermal expansion in closed systems must be controlled with an approved expansion device to protect the water heater and piping.",
    "source": "UPC 2021 Section 608.3"
   },
@@ -239,12 +239,12 @@
    "id": "upc-019",
    "q": "The UPC requires vacuum breakers on hose bibbs to prevent:",
    "choices": [
-    "Backsiphonage of contaminated water through a submerged hose",
     "Freezing only",
+    "Backsiphonage of contaminated water through a submerged hose",
     "High pressure",
     "Leaks"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Hose connections need atmospheric vacuum breakers or hose-connection backflow preventers because a hose left in a pool or bucket is a cross-connection.",
    "source": "UPC 2021 Section 603.5"
   },

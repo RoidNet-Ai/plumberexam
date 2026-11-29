@@ -18,12 +18,12 @@
    "id": "ipc-002",
    "q": "A P-trap's main purpose is to:",
    "choices": [
-    "Keep a water seal that blocks sewer gas from entering the building",
     "Catch wedding rings",
+    "Keep a water seal that blocks sewer gas from entering the building",
     "Increase water pressure",
     "Slow drainage"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Every fixture needs a trap holding a water seal that prevents sewer gas (and pests) from entering occupied space.",
    "source": "IPC 2021 Section 1002"
   },
@@ -31,12 +31,12 @@
    "id": "ipc-003",
    "q": "What is the maximum trap arm length (trap to vent) for a 1-1/2 inch drain at 1/4 inch per foot slope under the IPC?",
    "choices": [
-    "6 feet",
     "3 feet 6 inches",
     "8 feet",
+    "6 feet",
     "12 feet"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "IPC Table 909.1 limits a 1-1/2 inch trap arm to 6 feet at 1/4 inch per foot slope; beyond that the trap seal can siphon.",
    "source": "IPC 2021 Table 909.1 (verify adopted edition)"
   },
@@ -44,12 +44,12 @@
    "id": "ipc-004",
    "q": "An air gap in a potable water system is:",
    "choices": [
-    "The unobstructed vertical space between an outlet and the flood level rim of the receptor",
     "A gap in the pipe insulation",
     "Space above a water heater",
-    "A type of valve"
+    "A type of valve",
+    "The unobstructed vertical space between an outlet and the flood level rim of the receptor"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The air gap is the best backflow protection: a physical vertical separation, typically at least twice the diameter of the supply outlet, minimum 1 inch.",
    "source": "IPC 2021 Section 608 and Table 608.15.1"
   },
@@ -57,12 +57,12 @@
    "id": "ipc-005",
    "q": "Under the IPC, water supply systems must be protected against backflow primarily to prevent:",
    "choices": [
-    "Contamination of the potable water supply by backsiphonage or backpressure",
     "Low water pressure complaints",
     "Frozen pipes",
+    "Contamination of the potable water supply by backsiphonage or backpressure",
     "Noise in pipes"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Cross-connection control protects potable water from contamination by non-potable sources via backpressure or backsiphonage.",
    "source": "IPC 2021 Section 608.1"
   },
@@ -83,12 +83,12 @@
    "id": "ipc-007",
    "q": "How many water closets does the IPC generally require for an office occupancy of 25 people?",
    "choices": [
-    "At least one per sex for up to 50 occupants (per the minimum fixture table)",
     "Six",
     "None",
-    "Ten"
+    "Ten",
+    "At least one per sex for up to 50 occupants (per the minimum fixture table)"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "IPC Table 403.1 (merged into the IBC plumbing fixture table in recent editions) sets minimum fixture counts by occupancy; offices need 1 water closet per sex for 1-50 occupants.",
    "source": "IPC 2021 Table 403.1 (verify adopted edition)"
   },
@@ -96,12 +96,12 @@
    "id": "ipc-008",
    "q": "Under the IPC, a clothes washer standpipe must be at least:",
    "choices": [
-    "18 inches and not more than 30 inches above the trap weir",
     "6 inches",
+    "18 inches and not more than 30 inches above the trap weir",
     "48 inches",
     "10 feet"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "IPC Section 406.3 sets the laundry standpipe at not less than 18 inches (UPC) or per trap-arm rules; the common exam figure is 18 to 30 inches above the trap, minimum 2 inch diameter.",
    "source": "IPC 2021 Section 406.3 (editions differ - verify)"
   },
@@ -109,12 +109,12 @@
    "id": "ipc-009",
    "q": "Cleanouts on horizontal drainage piping 4 inches and smaller must be installed at intervals not exceeding:",
    "choices": [
-    "100 feet",
     "25 feet",
     "300 feet",
+    "100 feet",
     "500 feet"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "IPC Section 708 requires cleanouts in horizontal drains at not more than 100-foot intervals for pipes 4 inches and smaller.",
    "source": "IPC 2021 Section 708.3.1"
   },
@@ -122,12 +122,12 @@
    "id": "ipc-010",
    "q": "A combination waste and vent system under the IPC:",
    "choices": [
-    "Is designed for floor drains, sinks and similar fixtures where the drain is oversized and vented through the drain",
     "Is allowed for water closets anywhere",
     "Needs no design approval",
-    "Combines gas and water lines"
+    "Combines gas and water lines",
+    "Is designed for floor drains, sinks and similar fixtures where the drain is oversized and vented through the drain"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Combination waste and vent systems use oversized horizontal drains as both drain and vent, limited to fixtures like floor sinks and standpipes, not water closets or urinals.",
    "source": "IPC 2021 Section 915"
   },
@@ -148,12 +148,12 @@
    "id": "ipc-012",
    "q": "What does DFU stand for in plumbing sizing?",
    "choices": [
-    "Drainage Fixture Unit - a measure of probable discharge into the drainage system",
     "Daily Flow Usage",
+    "Drainage Fixture Unit - a measure of probable discharge into the drainage system",
     "Drain Flow Uniformity",
     "Direct Feed Unit"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "DFU quantifies the load each fixture puts on the drainage system; one DFU equals about 7.5 gallons per minute of flow equivalent.",
    "source": "IPC 2021 Section 202 and Table 709.1"
   },
@@ -174,12 +174,12 @@
    "id": "ipc-014",
    "q": "An indirect waste connection is required for:",
    "choices": [
-    "Food handling equipment, dishwashers in some setups, and other fixtures where contamination of the drain could occur",
     "Every water closet",
+    "Food handling equipment, dishwashers in some setups, and other fixtures where contamination of the drain could occur",
     "Gas piping",
     "Roof drains only"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Fixtures and equipment handling food or sterile materials discharge through an air gap or air break so drainage backup cannot reach them.",
    "source": "IPC 2021 Chapter 8"
   },
@@ -187,12 +187,12 @@
    "id": "ipc-015",
    "q": "Under the IPC, a vent stack must extend above the roof at least:",
    "choices": [
-    "6 inches",
     "1 inch",
     "3 feet",
+    "6 inches",
     "10 feet"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Vent terminals extend at least 6 inches above the roof (more where snow loads apply), sized per Table 906.1 and located away from openings.",
    "source": "IPC 2021 Section 905.3"
   },
@@ -200,12 +200,12 @@
    "id": "ipc-016",
    "q": "Prohibited trap types under the IPC include:",
    "choices": [
-    "S-traps and bell traps, which can siphon their seals",
     "P-traps",
     "Drum traps used on bathtubs by exception",
-    "Running traps in approved locations"
+    "Running traps in approved locations",
+    "S-traps and bell traps, which can siphon their seals"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "S-traps lose their seal by self-siphonage and are prohibited; P-traps with proper venting are the standard.",
    "source": "IPC 2021 Section 1002.3"
   },
@@ -213,12 +213,12 @@
    "id": "ipc-017",
    "q": "Water hammer arrestors are required by the IPC where:",
    "choices": [
-    "Quick-closing valves such as solenoid valves on washers and dishwashers can cause pressure surges",
     "On every hose bibb",
+    "Quick-closing valves such as solenoid valves on washers and dishwashers can cause pressure surges",
     "Only in hospitals",
     "Never"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "IPC Section 604.9 requires approved water hammer arrestors near quick-closing valves to absorb pressure surges.",
    "source": "IPC 2021 Section 604.9"
   },
@@ -226,12 +226,12 @@
    "id": "ipc-018",
    "q": "The IPC minimum water service pipe size serving a building is typically:",
    "choices": [
-    "3/4 inch, sized up by fixture units and length",
     "1/8 inch",
     "4 inches always",
-    "1/2 inch always"
+    "1/2 inch always",
+    "3/4 inch, sized up by fixture units and length"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Water services are commonly minimum 3/4 inch and must be sized per Section 603 and Appendix E methods using water supply fixture units, pressure and developed length.",
    "source": "IPC 2021 Section 603 (verify adopted edition)"
   },
@@ -252,12 +252,12 @@
    "id": "ipc-020",
    "q": "A plumbing permit under the IPC is generally required for:",
    "choices": [
-    "New installations, alterations and replacements of plumbing systems, with listed minor-repair exceptions",
     "Repainting a bathroom",
     "Changing a faucet washer only",
+    "New installations, alterations and replacements of plumbing systems, with listed minor-repair exceptions",
     "Nothing - plumbing is unregulated"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Section 106 requires permits for plumbing work, exempting minor repairs like clearing stoppages or fixing leaks that do not alter the system.",
    "source": "IPC 2021 Section 106"
   }

@@ -18,12 +18,12 @@
    "id": "pm-002",
    "q": "The volume of a cylindrical tank (in cubic inches) is found by:",
    "choices": [
-    "Pi x radius squared x height",
     "Diameter x height",
     "2 x pi x radius",
-    "Length x width"
+    "Length x width",
+    "Pi x radius squared x height"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "V = pi r^2 h. Converting cubic inches to gallons uses 231 cubic inches per gallon - a classic exam calculation.",
    "source": "Standard trade math"
   },
@@ -31,12 +31,12 @@
    "id": "pm-003",
    "q": "One US gallon of water weighs about:",
    "choices": [
-    "8.34 pounds",
     "2 pounds",
+    "8.34 pounds",
     "20 pounds",
     "100 pounds"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Water weighs 8.34 lb per gallon (62.4 lb per cubic foot); used for heater and pipe load questions.",
    "source": "Standard trade constants"
   },
@@ -44,12 +44,12 @@
    "id": "pm-004",
    "q": "A 45 degree offset in piping uses which constant multiplier for the travel between two fixed points?",
    "choices": [
-    "1.414 (the diagonal of a square)",
     "0.5",
     "3.14",
+    "1.414 (the diagonal of a square)",
     "2.5"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "For a 45-45-90 triangle the hypotenuse = side x 1.414; plumbers use it to compute diagonal pipe runs between fittings.",
    "source": "Standard trade math (rolling offsets)"
   },
@@ -57,12 +57,12 @@
    "id": "pm-005",
    "q": "When cutting threads on steel pipe, the purpose of cutting oil is to:",
    "choices": [
-    "Cool and lubricate the dies for clean threads and longer die life",
     "Add weight",
+    "Cool and lubricate the dies for clean threads and longer die life",
     "Color the pipe",
     "Nothing"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Dry threading tears metal and overheats dies; generous cutting oil gives full, sharp threads that seal.",
    "source": "Trade practice (pipe threading)"
   },
@@ -70,12 +70,12 @@
    "id": "pm-006",
    "q": "Soldered copper joints fail most often because of:",
    "choices": [
-    "Poor cleaning/fluxing, water in the line, or moving the joint while the solder is molten",
     "Too much polishing",
     "Using a torch",
-    "Cold weather only"
+    "Cold weather only",
+    "Poor cleaning/fluxing, water in the line, or moving the joint while the solder is molten"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Clean metal, correct flux, full heat and an undisturbed cool-down make a sound joint; water in the tube boils solder away.",
    "source": "Trade practice; ASTM B32 solder joints"
   },
@@ -96,12 +96,12 @@
    "id": "pm-008",
    "q": "Before soldering or brazing in an occupied building you should:",
    "choices": [
-    "Have a fire extinguisher at hand, protect combustibles, and follow hot-work permit rules",
     "Remove smoke detectors permanently",
     "Work with your eyes closed",
+    "Have a fire extinguisher at hand, protect combustibles, and follow hot-work permit rules",
     "Nothing special"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Torch work is hot work: shield combustibles, keep an extinguisher ready and watch the area afterward for smoldering.",
    "source": "NFPA 51B hot work practice"
   },
@@ -109,12 +109,12 @@
    "id": "pm-009",
    "q": "A journeyman plumber license generally means you can:",
    "choices": [
-    "Perform plumbing work under the general authority of a master plumber or contractor per state law",
     "Design any system unlicensed",
+    "Perform plumbing work under the general authority of a master plumber or contractor per state law",
     "Skip permits",
     "Work in every state automatically"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Journeymen work under a master/contractor's license in most states; scope, supervision and reciprocity vary by jurisdiction.",
    "source": "State plumbing licensing laws (verify your state)"
   },
@@ -122,12 +122,12 @@
    "id": "pm-010",
    "q": "Trench safety for plumbing excavation requires protection (shoring, shielding or sloping) at depths of:",
    "choices": [
-    "5 feet or more (4 feet under OSHA where a hazard exists), or less if soil conditions demand",
     "20 feet only",
     "Never",
+    "5 feet or more (4 feet under OSHA where a hazard exists), or less if soil conditions demand",
     "1 foot"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "OSHA 1926 Subpart P requires protective systems in trenches 5 feet deep or more unless in stable rock, and a competent person inspection daily.",
    "source": "OSHA 29 CFR 1926.651-.652"
   },
@@ -148,12 +148,12 @@
    "id": "pm-012",
    "q": "Cast iron no-hub pipe joints are made with:",
    "choices": [
-    "Neoprene gaskets and stainless steel shielded couplings torqued to spec",
     "Lead and oakum only",
     "Glue",
-    "Duct tape"
+    "Duct tape",
+    "Neoprene gaskets and stainless steel shielded couplings torqued to spec"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "No-hub couplings clamp an elastomeric gasket; torque to the coupling standard (commonly 60 in-lb for standard duty, 80 for heavy duty).",
    "source": "CISPI 310 coupling standard"
   },
@@ -161,12 +161,12 @@
    "id": "pm-013",
    "q": "A septic system's two main parts are:",
    "choices": [
-    "The septic tank (settling/treatment) and the disposal field (soil absorption)",
     "Two pumps",
     "A meter and a vent",
+    "The septic tank (settling/treatment) and the disposal field (soil absorption)",
     "A filter and a faucet"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Solids settle in the tank while effluent flows to the drain field for soil treatment; both must be sized to the soil and load.",
    "source": "IPC 2021 Chapter 10; state onsite sewage rules"
   },
@@ -187,12 +187,12 @@
    "id": "pm-015",
    "q": "A pressure gauge reading drops overnight on an isolated new water system test. This indicates:",
    "choices": [
-    "A leak or a temperature change - investigate joints before assuming temperature is the cause",
     "Normal behavior always",
     "Too much pipe",
-    "The gauge is decorative"
+    "The gauge is decorative",
+    "A leak or a temperature change - investigate joints before assuming temperature is the cause"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Temperature shifts move readings slightly, but sustained loss means a leak; locate and repair before concealment.",
    "source": "Trade practice; IPC Section 312"
   },
@@ -200,12 +200,12 @@
    "id": "pm-016",
    "q": "Back-to-back water closets on a 3 inch vertical stack connect through:",
    "choices": [
-    "A double sanitary tee (or double combination) fitting listed for the orientation",
     "A cross tee always",
+    "A double sanitary tee (or double combination) fitting listed for the orientation",
     "Rubber bands",
     "Two separate stacks required"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Double fixture fittings must suit the flow direction; Table 706.3 governs which double patterns are allowed.",
    "source": "IPC 2021 Table 706.3"
   },
@@ -213,12 +213,12 @@
    "id": "pm-017",
    "q": "The uniform plumbing exam often asks about a wye and 1/8 bend combination because together they form:",
    "choices": [
-    "A long-sweep 90 for vertical-to-horizontal drainage changes",
     "A cross connection",
+    "A long-sweep 90 for vertical-to-horizontal drainage changes",
     "A gas valve",
     "A vent cap"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "A wye plus eighth bend approximates a long sweep, satisfying fitting-pattern rules for drainage direction changes.",
    "source": "IPC 2021 Table 706.3 notes"
   },
@@ -239,12 +239,12 @@
    "id": "pm-019",
    "q": "A plumbing inspector's approval of the rough-in allows you to:",
    "choices": [
-    "Conceal the piping and proceed to finish work",
     "Skip the final",
     "Remove all cleanouts",
+    "Conceal the piping and proceed to finish work",
     "Stop testing"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Rough-in inspection (with passing tests) authorizes covering the work; the final inspection still checks fixtures and operation.",
    "source": "IPC 2021 Section 107"
   },
@@ -252,12 +252,12 @@
    "id": "pm-020",
    "q": "Reading a site plan, the invert elevation of a sewer is:",
    "choices": [
-    "The elevation of the lowest inside surface of the pipe, used to set grades",
     "The top of the manhole",
     "The roof height",
-    "Street level"
+    "Street level",
+    "The elevation of the lowest inside surface of the pipe, used to set grades"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Invert elevations drive excavation depths and slopes between manholes and the building connection.",
    "source": "Trade documentation practice"
   }
