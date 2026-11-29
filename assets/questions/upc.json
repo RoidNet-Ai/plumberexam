@@ -19,7 +19,7 @@
    "q": "A key difference between the UPC and IPC is that the UPC:",
    "choices": [
     "Allows unvented traps on all fixtures, and permits S-traps",
-    "Generally requires every trap to be vented and prohibits S-traps, with stricter venting rules",
+    "Generally requires every trap to be vented, and bans S-traps",
     "Does not cover water supply, and applies to drainage only",
     "Only applies in Europe, where it was first written and adopted"
    ],
@@ -60,7 +60,7 @@
     "It carries rainwater from the roof, as well as the waste of fixtures",
     "It is always illegal under the code, in every building",
     "It can serve water closets freely, with no limit on the load",
-    "The wet-vented section also carries waste, so its size and the fixtures allowed on it are restricted"
+    "The wet-vented section carries waste, so its fixtures are limited"
    ],
    "answer": 3,
    "explanation": "UPC Section 908 restricts wet venting to bathroom groups within limits; the wet-vented pipe must be oversized and water closets need their own vent path rules.",
@@ -70,7 +70,7 @@
    "id": "upc-006",
    "q": "The UPC requires water heater T&P relief valves to be tested:",
    "choices": [
-    "Per the manufacturer's instructions, with discharge piping full size and draining to an approved location",
+    "Per the manufacturer, with a full-size line draining to a safe place",
     "Never, since the valve is sealed at the factory and must not be touched",
     "Only every 20 years, when the water heater is replaced",
     "By removing them from the tank, so they can be checked on a bench"
@@ -135,7 +135,7 @@
    "id": "upc-011",
    "q": "Under the UPC, cleanouts are required:",
    "choices": [
-    "At the base of stacks, at changes of direction over 45 degrees, and at set intervals in horizontal drains",
+    "At stack bases, direction changes over 45 degrees and set intervals",
     "Only outdoors, at the building sewer, and never indoors",
     "Never, since the code relies on the vents to clear any blockage",
     "Only for gas lines, where they are used to purge the pipe"
@@ -151,7 +151,7 @@
     "On every house, whether or not it is below the street level",
     "Only in flood zones identified on the community's maps",
     "On roof vents, to stop rain and debris entering the stack",
-    "Fixtures are below the elevation of the next upstream manhole cover and subject to backflow from the public sewer"
+    "Fixtures sit below the next upstream manhole cover"
    ],
    "answer": 3,
    "explanation": "UPC Section 710.3 protects low fixtures from sewage backup with an accessible backwater valve on the building drain branch.",
@@ -203,7 +203,7 @@
     "Always mixes with sanitary drainage, to flush the building sewer",
     "Is unregulated, and the owner may route it as they wish",
     "Only applies in deserts, where heavy rain falls in short bursts",
-    "Must not connect to the sanitary sewer and is sized by roof area and rainfall rate"
+    "Must not connect to the sanitary sewer; sized by roof area and rainfall"
    ],
    "answer": 3,
    "explanation": "Chapter 11 keeps storm water separate from sanitary drainage and sizes conductors by projected roof area and local rainfall intensity.",
@@ -229,7 +229,7 @@
     "Never, since the code leaves expansion to the water heater",
     "Only on wells, where the pump creates a closed system",
     "Only in high-rise buildings, where the pressure is the highest",
-    "A closed system is created by a check valve or backflow preventer and water heating would build pressure"
+    "A check valve or backflow preventer makes a closed system"
    ],
    "answer": 3,
    "explanation": "Thermal expansion in closed systems must be controlled with an approved expansion device to protect the water heater and piping.",

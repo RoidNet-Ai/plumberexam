@@ -45,7 +45,7 @@
    "q": "An air gap in a potable water system is:",
    "choices": [
     "A gap in the pipe insulation that lets heat escape from the line",
-    "The unobstructed vertical space between an outlet and the flood level rim of the receptor",
+    "The vertical open space between an outlet and the flood rim",
     "The space above a water heater that allows for tank expansion",
     "A type of valve that lets air into the line during a surge"
    ],
@@ -70,7 +70,7 @@
    "id": "ipc-006",
    "q": "The IPC requires the temperature relief valve on a water heater to discharge:",
    "choices": [
-    "Through a full-size drain line to a safe visible location, not directly connected to the drainage system",
+    "Through a full-size drain line to a safe visible location",
     "Into the cold water line, so that the pressure is relieved safely",
     "Into the gas flue, so that the steam escapes through the vent",
     "Anywhere hidden, such as a wall cavity or a crawl space"
@@ -125,7 +125,7 @@
     "Allowed for water closets anywhere, if the drain is sized up",
     "Needs no design approval, as the system follows standard tables",
     "Combines gas and water lines in one pipe to save space",
-    "Is designed for floor drains, sinks and similar fixtures where the drain is oversized and vented through the drain"
+    "Is for floor drains and sinks where the drain is oversized and vented"
    ],
    "answer": 3,
    "explanation": "Combination waste and vent systems use oversized horizontal drains as both drain and vent, limited to fixtures like floor sinks and standpipes, not water closets or urinals.",
@@ -161,7 +161,7 @@
    "id": "ipc-013",
    "q": "Under the IPC, horizontal drainage piping must be installed with a minimum slope of:",
    "choices": [
-    "1/4 inch per foot for pipes 2-1/2 inches and smaller (1/8 inch per foot for 3 inches and larger where approved)",
+    "1/4 inch per foot for 2-1/2 inch and smaller pipes",
     "Level, since a drain with no slope carries waste as well as a sloped one",
     "1 inch per foot always, whatever the size of the pipe",
     "Any slope downhill, however slight, as long as the pipe drains"
@@ -176,7 +176,7 @@
    "choices": [
     "Every water closet in the building, so that waste never touches the drain",
     "Gas piping, where the vent is routed to an open drain",
-    "Food handling equipment, dishwashers in some setups, and other fixtures where contamination of the drain could occur",
+    "Food handling equipment and other fixtures needing a gap to the drain",
     "Roof drains only, where rainwater enters a storm sewer"
    ],
    "answer": 2,
@@ -214,7 +214,7 @@
    "q": "Water hammer arrestors are required by the IPC where:",
    "choices": [
     "On every hose bibb, since a hose is a quick-closing valve",
-    "Quick-closing valves such as solenoid valves on washers and dishwashers can cause pressure surges",
+    "Quick-closing valves such as washer solenoids cause surges",
     "Only in hospitals, where pressure surges are more of a hazard",
     "Never, as the code leaves the use of arrestors to the owner"
    ],
@@ -253,7 +253,7 @@
    "q": "A plumbing permit under the IPC is generally required for:",
    "choices": [
     "Repainting a bathroom, since it changes the finish of the room",
-    "New installations, alterations and replacements of plumbing systems, with listed minor-repair exceptions",
+    "New work, alterations and replacements, with minor-repair exceptions",
     "Changing a faucet washer only, as it is an ordinary repair",
     "Nothing at all, since plumbing work is not regulated by the code"
    ],

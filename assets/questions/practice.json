@@ -70,7 +70,7 @@
    "id": "pm-006",
    "q": "Soldered copper joints fail most often because of:",
    "choices": [
-    "Poor cleaning/fluxing, water in the line, or moving the joint while the solder is molten",
+    "Poor cleaning or fluxing, or moving the joint while molten",
     "Too much polishing, which removes the layer of copper under the joint",
     "Using a torch, since an open flame always damages the tube",
     "Cold weather only, since the joints fail when the metal is cold"
@@ -99,7 +99,7 @@
     "Remove smoke detectors permanently, since they sound during the work",
     "Work with your eyes closed, to protect them from the flame",
     "Nothing special, since a flame near a building is a normal tool",
-    "Have a fire extinguisher at hand, protect combustibles, and follow hot-work permit rules"
+    "Have an extinguisher at hand and follow hot-work permit rules"
    ],
    "answer": 3,
    "explanation": "Torch work is hot work: shield combustibles, keep an extinguisher ready and watch the area afterward for smoldering.",
@@ -109,7 +109,7 @@
    "id": "pm-009",
    "q": "A journeyman plumber license generally means you can:",
    "choices": [
-    "Perform plumbing work under the general authority of a master plumber or contractor per state law",
+    "Do plumbing work under a master plumber or contractor per state law",
     "Design any plumbing system without a licence or a plan review",
     "Skip permits on any job, since the licence covers the inspection",
     "Work in every state automatically, with no further licensing"
@@ -137,7 +137,7 @@
    "choices": [
     "The site plan, with the boundaries of the lot and the building",
     "The electrical panel schedule, with the circuits and their loads",
-    "A vertical schematic of the DWV and supply systems with pipe sizes and fixture connections",
+    "A vertical schematic of the DWV and supply systems",
     "Roof framing, with the rafters and the openings for vents"
    ],
    "answer": 2,
@@ -174,7 +174,7 @@
    "id": "pm-014",
    "q": "CPVC differs from PVC in that CPVC:",
    "choices": [
-    "Is chlorinated for higher temperature rating, so it is listed for hot and cold water distribution",
+    "Is chlorinated for a higher temperature rating, so it suits hot water",
     "Is made only for gas service, and is not allowed for water",
     "Cannot carry water, as it is made for drains and vents",
     "Is a metal pipe, made of a copper and chlorine alloy"
@@ -187,7 +187,7 @@
    "id": "pm-015",
    "q": "A pressure gauge reading drops overnight on an isolated new water system test. This indicates:",
    "choices": [
-    "A leak or a temperature change - investigate joints before assuming temperature is the cause",
+    "A leak or a temperature change, so check the joints",
     "Normal behaviour always, since pressure falls as the pipe settles",
     "Too much pipe in the system, which lowers the pressure by volume",
     "A decorative gauge that is not meant to be read on a test"
@@ -229,7 +229,7 @@
     "No protection is required, since the tool is a small fastener",
     "Only gloves, since the tool does not produce flying debris",
     "A spotter only, who watches the work from across the room",
-    "Training/certification for the tool, eye protection and correct loads for the base material"
+    "Tool training, eye protection and correct loads for the base"
    ],
    "answer": 3,
    "explanation": "Powder-actuated tools are treated like firearms: only trained, card-carrying operators, with PPE and manufacturer-specified loads.",

@@ -46,7 +46,7 @@
    "choices": [
     "A vent run through the floor to a crawl space beneath the building",
     "A gas vent that carries fuel gas from an appliance to the outdoors",
-    "The extension of a soil or waste stack above the highest horizontal drain connected to it",
+    "The extension of a stack above the highest drain connected",
     "A chimney liner that serves a fireplace and a water heater together"
    ],
    "answer": 2,
@@ -83,7 +83,7 @@
    "id": "dwv-007",
    "q": "Fixture units were developed to express:",
    "choices": [
-    "The probability-weighted discharge of fixtures so pipes can be sized for likely simultaneous use",
+    "Probability-weighted fixture discharge, used to size pipes",
     "The retail price of fixtures, so that pipe sizes follow the cost of the building",
     "Pipe colour, so that waste and vent lines can be told apart on a job",
     "Water hardness, so that scale build-up in a drain can be estimated"
@@ -99,7 +99,7 @@
     "It rains heavily and the roof vents fill with water above the stack",
     "Pipes are made of copper, which creates foam inside the drain lines",
     "Water is soft, so that detergent makes more foam in the system",
-    "High-suds fixtures (washers, laundry) connect near the base of stacks, where foam can push trap seals out"
+    "High-suds fixtures near stack bases can push trap seals out"
    ],
    "answer": 3,
    "explanation": "Section 711 restricts connections near stack bases and offsets where suds pressure builds; fittings and distances keep foam away from lower traps.",
@@ -123,7 +123,7 @@
    "q": "Common venting is allowed for:",
    "choices": [
     "Any ten fixtures connected to the same horizontal branch on one floor",
-    "Two fixtures on the same floor connected to a vertical drain at the same level, such as back-to-back lavatories",
+    "Two fixtures on one floor tied to a vertical drain at one level",
     "Water closets on different floors that connect to the same stack",
     "Gas appliances that connect to a common flue on a single floor"
    ],
@@ -137,7 +137,7 @@
    "choices": [
     "1/4 inch in diameter, which is enough to let air into the stack",
     "Always 6 inches, whatever the size of the drain that is served",
-    "Half the diameter of the drain served and not less than 1-1/4 inches, increased for frost closure risk",
+    "Half the drain size, at least 1-1/4 in, larger for frost",
     "Vents can be omitted if the fixtures are close to the stack"
    ],
    "answer": 2,
@@ -148,7 +148,7 @@
    "id": "dwv-012",
    "q": "Horizontal vent piping must be:",
    "choices": [
-    "Graded to drain back to the soil or waste pipe it serves, with no sags that could hold water",
+    "Graded to drain back to the soil or waste pipe it serves",
     "Installed uphill, so that condensation runs away from the drain",
     "Filled with foam, so that sound from the drain is reduced",
     "Level and trapped, so that a seal prevents sewer gas from rising"
@@ -242,7 +242,7 @@
     "Electrical circuits, so that fixtures are vented by an electric fan",
     "One trap only, which is vented by a separate individual vent",
     "Only urinals, which are vented by a single wet vent for the room",
-    "A horizontal branch with up to eight fixtures vented by a single vent connected ahead of the last fixture"
+    "A branch of up to eight fixtures on one vent before the last fixture"
    ],
    "answer": 3,
    "explanation": "Section 910 lets one circuit vent protect a battery of fixtures on a horizontal branch, with relief vents for long runs.",
@@ -254,7 +254,7 @@
    "choices": [
     "A faucet part that controls the flow of water into a basin",
     "A type of wrench used to loosen the nuts on a trap",
-    "The lowest point of the trap's interior top, setting the trap-arm grade reference",
+    "The lowest point of the trap interior top, the grade reference",
     "The roof vent cap, which keeps debris and rain out of the stack"
    ],
    "answer": 2,

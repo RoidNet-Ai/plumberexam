@@ -45,7 +45,7 @@
    "q": "A sediment trap (drip leg) on gas piping is installed:",
    "choices": [
     "On the roof, above the vent, to catch rain before it enters the pipe",
-    "At the bottom of a vertical drop to an appliance to catch debris and moisture before the valve",
+    "At the bottom of a drop, to catch debris and moisture",
     "Only on water heaters outdoors, where moisture is more of a risk",
     "Never used, since modern gas is clean and dry in the pipe"
    ],
@@ -71,7 +71,7 @@
    "q": "Gas piping installed under a building slab is:",
    "choices": [
     "Always fine, with no special measures under a slab or foundation",
-    "Generally prohibited inside buildings except vented conduit methods; underground lines must be outside or in approved casing",
+    "Generally prohibited, except vented conduit or outside casing",
     "Required by code in every building, to protect it from frost",
     "Done with garden hose, which is flexible and resists soil movement"
    ],
@@ -86,7 +86,7 @@
     "No test needed, if the pipe has been inspected for damage first",
     "1 ounce of pressure, held for a few seconds before use",
     "1000 psi, held for a day to prove the system is strong",
-    "Not less than 1-1/2 times the working pressure and at least 3 psi, held per code duration"
+    "At least 1-1/2 times working pressure and 3 psi minimum"
    ],
    "answer": 3,
    "explanation": "IFGC Section 406 requires an air test at least 1.5 times maximum working pressure, minimum 3 psig, held long enough to detect leaks (10 minutes typical per size/length).",
@@ -96,7 +96,7 @@
    "id": "gas-008",
    "q": "An appliance shutoff valve for gas must be located:",
    "choices": [
-    "In the same room, within 6 feet of the appliance and upstream of the union/connector",
+    "In the same room, within 6 feet, upstream of the union",
     "On the roof, so the supply to every appliance can be closed at once",
     "In another building, so that the shutoff is out of the tenant's reach",
     "Buried in the yard, so that it is protected from damage"
@@ -109,7 +109,7 @@
    "id": "gas-009",
    "q": "Flexible gas connectors may NOT:",
    "choices": [
-    "Pass through walls, floors or ceilings, or be concealed - they connect in the open only",
+    "Pass through walls, floors or ceilings, or be concealed",
     "Connect to a range in the open, within reach of the shutoff valve",
     "Be listed by a laboratory, such as UL or CSA, for use with gas",
     "Be yellow, which is a colour reserved for other types of pipe"
@@ -137,7 +137,7 @@
    "choices": [
     "Nowhere, as sealed rooms are fine for gas burning appliances",
     "A fish tank in the room, which supplies oxygen to the burner",
-    "Openings to adjacent spaces or outdoors sized per code (e.g. 1 square inch per 4,000 BTU/h for vertical ducts)",
+    "Openings to adjacent spaces or outdoors, sized per code",
     "The drain system, through the trap of a floor drain near the unit"
    ],
    "answer": 2,
@@ -163,7 +163,7 @@
    "choices": [
     "Lighter than air, so it rises and disperses through a roof vent",
     "Odourless without an additive, and safe to ignore if it is not smelled",
-    "Heavier than air and pools in low areas, demanding tight leak discipline and low-point care",
+    "Heavier than air, so it pools in low areas",
     "Nonflammable at normal temperature, so it is stored in open containers"
    ],
    "answer": 2,
@@ -190,7 +190,7 @@
     "Light a match to find the leak, so that its source is clear",
     "Turn every breaker on and off, to see which circuit is leaking gas",
     "Ignore it, since a smell is common and usually passes in minutes",
-    "Avoid switches/flames, ventilate if safe, evacuate, and call the utility/emergency services from outside"
+    "Avoid switches and flames, ventilate, evacuate, then call the utility"
    ],
    "answer": 3,
    "explanation": "Electrical arcs can ignite gas; do not operate switches. Get people out and call from a safe location.",
@@ -201,7 +201,7 @@
    "q": "A manometer measures:",
    "choices": [
     "Pipe hardness, using the dent made by a steel ball on the pipe",
-    "Gas pressure in inches of water column for setting and checking appliance regulators",
+    "Gas pressure in inches of water column",
     "Water depth in wells, using the pressure at the bottom of the shaft",
     "Wire size, using the gauge of the conductor in a circuit"
    ],
@@ -215,7 +215,7 @@
    "choices": [
     "A coat of paint on the pipe, to mark it as fuel gas piping",
     "Nothing, since the studs and plates protect the pipe from nails",
-    "Steel shield plates where piping is within about 1-1/2 inches of the framing edge",
+    "Steel shield plates where piping is near the framing edge",
     "A layer of foam insulation, wrapped around the pipe in the wall"
    ],
    "answer": 2,
@@ -229,7 +229,7 @@
     "Anywhere indoors, including in wall cavities and in the attic",
     "Through walls exposed to sunlight, if it is painted to protect it",
     "As vent piping for water heaters, since it resists corrosion",
-    "Underground only, with listed transition fittings above grade and a tracer wire for locating"
+    "Underground only, with listed transitions and tracer wire"
    ],
    "answer": 3,
    "explanation": "Polyethylene gas piping is for outside underground service; it transitions to metal above ground with a listed riser, and tracer wire aids locating.",
@@ -253,7 +253,7 @@
    "q": "Who may legally perform gas piping work under most licensing laws?",
    "choices": [
     "Anyone with a wrench and a basic knowledge of pipe fitting",
-    "Licensed plumbers/gas fitters (or under their supervision) with required permits and inspection",
+    "Licensed plumbers or gas fitters, or those they supervise",
     "Only electricians, since they hold the licence for appliance work",
     "Nobody, since gas piping work is banned in all dwellings"
    ],
