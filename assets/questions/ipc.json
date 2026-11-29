@@ -492,21 +492,21 @@
         "50 psi held for 60 minutes"
       ],
       "answer": 2,
-      "explanation": "The IPC air test is 5 psi for 15 minutes. A water test fills the system to a 10-foot head instead.",
-      "source": "IPC 2021 Section 312.3"
+      "explanation": "Air is forced in until the gauge holds 5 psi for at least 15 minutes. Plastic piping is not tested with air.",
+      "source": "IPC 2021 Section 312.3 (up.codes/s/drainage-and-vent-air-test)"
     },
     {
       "id": "ipc-039",
-      "q": "A water test of a DWV system requires the system to be filled to what head of water?",
+      "q": "When a DWV system is water-tested in sections, what is the minimum head of water on each section?",
       "choices": [
         "2 feet above the lowest fixture",
         "5 feet above the main",
         "30 feet above the building drain",
-        "10 feet, or the highest vent opening"
+        "10 feet"
       ],
       "answer": 3,
-      "explanation": "The water test holds a 10-foot head, or the highest vent opening, for 15 minutes with no drop.",
-      "source": "IPC 2021 Section 312.2"
+      "explanation": "Sections are not tested with less than a 10-foot head. A whole system is filled to the point of overflow.",
+      "source": "IPC 2021 Section 312.2 (up.codes/s/drainage-and-vent-water-test)"
     },
     {
       "id": "ipc-040",
@@ -519,7 +519,7 @@
       ],
       "answer": 0,
       "explanation": "Trap seals between 2 and 4 inches keep sewer gas out without causing blockages.",
-      "source": "IPC 2021 Section 1002.1"
+      "source": "IPC 2021 Section 1002.4 (up.codes/s/trap-requirements)"
     },
     {
       "id": "ipc-041",
@@ -531,7 +531,7 @@
         "120 psi"
       ],
       "answer": 1,
-      "explanation": "Where street pressure exceeds 80 psi, a pressure-reducing valve limits pressure at the building.",
+      "explanation": "Where building pressure exceeds 80 psi static, an approved pressure-reducing valve with strainer brings it to no more than 80 psi.",
       "source": "IPC 2021 Section 604.8"
     },
     {
@@ -544,12 +544,12 @@
         "1/2 inch per foot"
       ],
       "answer": 2,
-      "explanation": "Pipe of 2-1/2 inches or less is graded 1/4 inch per foot. Larger pipe may use 1/8 inch per foot in some sizes.",
-      "source": "IPC 2021 Section 704.1"
+      "explanation": "Table 704.1: 2-1/2 inch or smaller is 1/4 inch per foot. 3 to 6 inch is 1/8 inch per foot.",
+      "source": "IPC 2021 Table 704.1 (up.codes/s/slope-of-horizontal-drainage-piping)"
     },
     {
       "id": "ipc-043",
-      "q": "A 2-inch fixture trap arm may run at most how far from its vent under IPC Table 906.1?",
+      "q": "A 2-inch fixture trap may be how far from its vent at 1/4 inch per foot slope under IPC Table 909.1?",
       "choices": [
         "3 feet",
         "5 feet",
@@ -557,21 +557,21 @@
         "8 feet"
       ],
       "answer": 3,
-      "explanation": "Table 906.1 allows 8 feet for a 2-inch trap arm at standard slope. A 3-inch arm may run 12 feet.",
-      "source": "IPC 2021 Table 906.1"
+      "explanation": "Table 909.1 allows 8 feet for a 2-inch trap. A 3-inch trap at 1/8 inch per foot may go 12 feet.",
+      "source": "IPC 2021 Table 909.1"
     },
     {
       "id": "ipc-044",
-      "q": "Water heater temperature and pressure relief valves under the IPC must be set to open at no more than:",
+      "q": "Relief valves on a storage water heater must have a temperature setting of no more than:",
       "choices": [
-        "150 psi or 210 degrees F",
-        "75 psi or 140 degrees F",
-        "250 psi or 300 degrees F",
-        "100 psi or 180 degrees F"
+        "210 degrees F",
+        "140 degrees F",
+        "300 degrees F",
+        "180 degrees F"
       ],
       "answer": 0,
-      "explanation": "The relief valve opens at 150 psi or 210 degrees F, whichever comes first.",
-      "source": "IPC 2021 Section 504.4"
+      "explanation": "Relief valves are set at no more than 210 degrees F and no more than 150 psi or the heater rated pressure, whichever is less.",
+      "source": "IPC 2021 Section 504.5 (up.codes/s/relief-valve-approval)"
     }
   ]
 }
