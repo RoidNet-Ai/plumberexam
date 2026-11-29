@@ -5,10 +5,10 @@
    "id": "gas-001",
    "q": "Gas piping is sized primarily by:",
    "choices": [
-    "The color of the appliance",
-    "The age of the building",
+    "The colour of the appliance and the manufacturer's data plate",
+    "The age of the building and the type of gas piping already there",
     "The longest-length method: total connected BTU/h demand and the longest run from the meter",
-    "Random choice"
+    "Random choice by the installer, based on experience and the pipe on hand"
    ],
    "answer": 2,
    "explanation": "IFGC/UPC Chapter 12 tables give capacities in cubic feet per hour or BTU/h for each pipe size at the longest developed length.",
@@ -44,10 +44,10 @@
    "id": "gas-004",
    "q": "A sediment trap (drip leg) on gas piping is installed:",
    "choices": [
-    "On the roof",
+    "On the roof, above the vent, to catch rain before it enters the pipe",
     "At the bottom of a vertical drop to an appliance to catch debris and moisture before the valve",
-    "Only on water heaters outdoors",
-    "Never used"
+    "Only on water heaters outdoors, where moisture is more of a risk",
+    "Never used, since modern gas is clean and dry in the pipe"
    ],
    "answer": 1,
    "explanation": "IFGC Section 407 requires a sediment trap downstream of the shutoff, as close as practical to the appliance inlet, where not incorporated in the appliance.",
@@ -57,10 +57,10 @@
    "id": "gas-005",
    "q": "CSST (corrugated stainless steel tubing) gas systems must be:",
    "choices": [
-    "Painted red",
-    "Buried inside walls unprotected",
+    "Painted red along its full length so that it can be identified later",
+    "Buried inside walls unprotected, since the tubing resists all impact",
     "Bonded and grounded per the manufacturer and code to reduce lightning damage risk",
-    "Installed by anyone"
+    "Installed by anyone, with no training or manufacturer's instructions"
    ],
    "answer": 2,
    "explanation": "Direct bonding of CSST systems with a minimum 6 AWG conductor reduces arc-through risk from lightning; listed protective plates shield concealed runs.",
@@ -70,10 +70,10 @@
    "id": "gas-006",
    "q": "Gas piping installed under a building slab is:",
    "choices": [
-    "Always fine",
+    "Always fine, with no special measures under a slab or foundation",
     "Generally prohibited inside buildings except vented conduit methods; underground lines must be outside or in approved casing",
-    "Required",
-    "Done with garden hose"
+    "Required by code in every building, to protect it from frost",
+    "Done with garden hose, which is flexible and resists soil movement"
    ],
    "answer": 1,
    "explanation": "IFGC Section 404 restricts gas piping under buildings; underground piping runs outside the foundation or inside a ventilated conduit.",
@@ -83,9 +83,9 @@
    "id": "gas-007",
    "q": "The test pressure for new low-pressure gas piping is typically:",
    "choices": [
-    "No test needed",
-    "1 ounce",
-    "1000 psi",
+    "No test needed, if the pipe has been inspected for damage first",
+    "1 ounce of pressure, held for a few seconds before use",
+    "1000 psi, held for a day to prove the system is strong",
     "Not less than 1-1/2 times the working pressure and at least 3 psi, held per code duration"
    ],
    "answer": 3,
@@ -97,9 +97,9 @@
    "q": "An appliance shutoff valve for gas must be located:",
    "choices": [
     "In the same room, within 6 feet of the appliance and upstream of the union/connector",
-    "On the roof",
-    "In another building",
-    "Buried"
+    "On the roof, so the supply to every appliance can be closed at once",
+    "In another building, so that the shutoff is out of the tenant's reach",
+    "Buried in the yard, so that it is protected from damage"
    ],
    "answer": 0,
    "explanation": "IFGC Section 409 places the shutoff in the same room, accessible, within 6 feet of the appliance.",
@@ -110,9 +110,9 @@
    "q": "Flexible gas connectors may NOT:",
    "choices": [
     "Pass through walls, floors or ceilings, or be concealed - they connect in the open only",
-    "Connect to a range in the open",
-    "Be listed",
-    "Be yellow"
+    "Connect to a range in the open, within reach of the shutoff valve",
+    "Be listed by a laboratory, such as UL or CSA, for use with gas",
+    "Be yellow, which is a colour reserved for other types of pipe"
    ],
    "answer": 0,
    "explanation": "Listed appliance connectors serve a single appliance in the same room, exposed; they never substitute for piping through construction.",
@@ -122,10 +122,10 @@
    "id": "gas-010",
    "q": "Type B gas vent is used for:",
    "choices": [
-    "Wood stoves",
+    "Wood stoves and other solid-fuel appliances that burn at high temperature",
     "Category I gas appliances such as natural-draft water heaters and furnaces",
-    "Dryer vents",
-    "Kitchen hoods"
+    "Clothes dryer exhaust, which carries moist air and lint outdoors",
+    "Kitchen range hoods, which exhaust smoke and grease from the cooking area"
    ],
    "answer": 1,
    "explanation": "Double-wall Type B vents handle the flue gases of listed gas appliances; clearances to combustibles are typically 1 inch.",
@@ -135,10 +135,10 @@
    "id": "gas-011",
    "q": "Combustion air for a gas appliance in a confined space must come from:",
    "choices": [
-    "Nowhere - sealed rooms are fine",
-    "A fish tank",
+    "Nowhere, as sealed rooms are fine for gas burning appliances",
+    "A fish tank in the room, which supplies oxygen to the burner",
     "Openings to adjacent spaces or outdoors sized per code (e.g. 1 square inch per 4,000 BTU/h for vertical ducts)",
-    "The drain system"
+    "The drain system, through the trap of a floor drain near the unit"
    ],
    "answer": 2,
    "explanation": "Chapter 3 sizes combustion air openings; starved appliances produce carbon monoxide. Direct-vent appliances take air from outside.",
@@ -148,9 +148,9 @@
    "id": "gas-012",
    "q": "Carbon monoxide is dangerous because it is:",
    "choices": [
-    "Bright green",
-    "Only found outdoors",
-    "Harmless below 1000 ppm",
+    "Bright green in colour, which makes it easy to see near a leak",
+    "Only found outdoors, and never produced by appliances in a building",
+    "Harmless below 1000 ppm, so that low levels need no action",
     "Colorless and odorless, produced by incomplete combustion, and binds blood hemoglobin"
    ],
    "answer": 3,
@@ -161,10 +161,10 @@
    "id": "gas-013",
    "q": "LP (propane) gas differs from natural gas on site because propane is:",
    "choices": [
-    "Lighter than air",
-    "Odorless without additive and safe to ignore",
+    "Lighter than air, so it rises and disperses through a roof vent",
+    "Odourless without an additive, and safe to ignore if it is not smelled",
     "Heavier than air and pools in low areas, demanding tight leak discipline and low-point care",
-    "Nonflammable"
+    "Nonflammable at normal temperature, so it is stored in open containers"
    ],
    "answer": 2,
    "explanation": "Propane (about 1.5x air density) settles in basements and pits; leaks accumulate low, unlike natural gas which rises.",
@@ -175,9 +175,9 @@
    "q": "Mercaptan odorant is added to fuel gas so that:",
    "choices": [
     "Leaks are detectable by smell at one-fifth of the lower explosive limit",
-    "It burns faster",
-    "Pipes stay clean",
-    "It costs more"
+    "It burns faster, so the flame is hotter in the appliance burner",
+    "Pipes stay clean, as the additive scours the inside of the pipe",
+    "It costs more, which discourages the wasteful use of fuel gas"
    ],
    "answer": 0,
    "explanation": "Odorization makes gas detectable well below flammable concentrations (LEL about 5% for natural gas).",
@@ -187,9 +187,9 @@
    "id": "gas-015",
    "q": "If you smell a strong gas odor on a job you should:",
    "choices": [
-    "Light a match to find the leak",
-    "Turn every breaker on and off",
-    "Ignore it",
+    "Light a match to find the leak, so that its source is clear",
+    "Turn every breaker on and off, to see which circuit is leaking gas",
+    "Ignore it, since a smell is common and usually passes in minutes",
     "Avoid switches/flames, ventilate if safe, evacuate, and call the utility/emergency services from outside"
    ],
    "answer": 3,
@@ -200,10 +200,10 @@
    "id": "gas-016",
    "q": "A manometer measures:",
    "choices": [
-    "Pipe hardness",
+    "Pipe hardness, using the dent made by a steel ball on the pipe",
     "Gas pressure in inches of water column for setting and checking appliance regulators",
-    "Water depth in wells",
-    "Wire size"
+    "Water depth in wells, using the pressure at the bottom of the shaft",
+    "Wire size, using the gauge of the conductor in a circuit"
    ],
    "answer": 1,
    "explanation": "Manifold and supply pressures are verified with a manometer; typical manifold setting is 3.5 in. w.c. for natural gas, 11 in. w.c. for LP.",
@@ -213,10 +213,10 @@
    "id": "gas-017",
    "q": "Gas piping concealed in partitions must be protected from nails by:",
    "choices": [
-    "Paint",
-    "Nothing",
+    "A coat of paint on the pipe, to mark it as fuel gas piping",
+    "Nothing, since the studs and plates protect the pipe from nails",
     "Steel shield plates where piping is within about 1-1/2 inches of the framing edge",
-    "Foam"
+    "A layer of foam insulation, wrapped around the pipe in the wall"
    ],
    "answer": 2,
    "explanation": "Section 404.7.3 requires shield plates protecting concealed piping near framing surfaces from penetration.",
@@ -226,9 +226,9 @@
    "id": "gas-018",
    "q": "Plastic gas pipe (PE) may be installed:",
    "choices": [
-    "Anywhere indoors",
-    "Through walls exposed",
-    "As vent piping",
+    "Anywhere indoors, including in wall cavities and in the attic",
+    "Through walls exposed to sunlight, if it is painted to protect it",
+    "As vent piping for water heaters, since it resists corrosion",
     "Underground only, with listed transition fittings above grade and a tracer wire for locating"
    ],
    "answer": 3,
@@ -240,9 +240,9 @@
    "q": "An appliance rated 80,000 BTU/h on a 30-foot longest run with other appliances sharing the line is sized by:",
    "choices": [
     "Summing connected loads and reading the capacity table row for 30 feet",
-    "Guessing 1/2 inch",
-    "Using water tables",
-    "Measuring with a ruler only"
+    "Guessing 1/2 inch for every line, since it is a common size",
+    "Using water supply tables, since the pipe sizes are the same",
+    "Measuring the pipe with a ruler and choosing the next size up"
    ],
    "answer": 0,
    "explanation": "Add all connected BTU/h demands, take the longest developed length from meter to farthest appliance, then size each segment from the IFGC table.",
@@ -252,10 +252,10 @@
    "id": "gas-020",
    "q": "Who may legally perform gas piping work under most licensing laws?",
    "choices": [
-    "Anyone with a wrench",
+    "Anyone with a wrench and a basic knowledge of pipe fitting",
     "Licensed plumbers/gas fitters (or under their supervision) with required permits and inspection",
-    "Only electricians",
-    "Nobody"
+    "Only electricians, since they hold the licence for appliance work",
+    "Nobody, since gas piping work is banned in all dwellings"
    ],
    "answer": 1,
    "explanation": "Fuel gas work is licensed trade work requiring permits and pressure-test inspection before the gas is turned on.",
@@ -330,9 +330,9 @@
    "id": "gas-026",
    "q": "A draft hood on a natural-draft appliance is used to:",
    "choices": [
-    "Add combustion air",
-    "Trap condensate",
-    "Measure gas pressure",
+    "Add combustion air to the burner from the room around it",
+    "Trap condensate from the flue gases before they reach the vent",
+    "Measure gas pressure at the burner and display it to the user",
     "Relieve updraft and downdraft effects on the burner and vent"
    ],
    "answer": 3,
@@ -370,9 +370,9 @@
    "q": "Gas pipe sizing tables use which length?",
    "choices": [
     "The longest run from the meter to the farthest appliance",
-    "The shortest run",
-    "The average run",
-    "Only the first branch"
+    "The shortest run from the meter to the nearest appliance on the line",
+    "The average run from the meter to all of the appliances",
+    "Only the first branch off the main, whatever the load beyond it"
    ],
    "answer": 0,
    "explanation": "The longest-length method is conservative and widely used.",
@@ -382,9 +382,9 @@
    "id": "gas-030",
    "q": "A shutoff valve is required on gas piping to each appliance:",
    "choices": [
-    "Only at the meter",
-    "In the attic",
-    "At the meter and the roof",
+    "Only at the meter, so the supply to every appliance is closed at once",
+    "In the attic, where all of the building's gas lines can be reached",
+    "At the meter and the roof, with none at the appliance itself",
     "Within 6 feet of the appliance and in the same room"
    ],
    "answer": 3,
@@ -395,10 +395,10 @@
    "id": "gas-031",
    "q": "When testing a gas joint for leaks, an acceptable method is:",
    "choices": [
-    "An open flame",
+    "An open flame passed along each joint, to see if it flickers",
     "Approved leak-detection solution or a combustible gas detector",
-    "A lighter",
-    "A cigarette"
+    "A cigarette lighter held near each fitting, to see if it ignites",
+    "A burning cigarette held next to the joint, to see if gas ignites"
    ],
    "answer": 1,
    "explanation": "Never use a flame to find a gas leak.",
@@ -408,10 +408,10 @@
    "id": "gas-032",
    "q": "Black iron gas pipe threads are sealed with:",
    "choices": [
-    "Plumber's putty",
-    "Silicone caulk",
+    "Plumber's putty, which stays soft and fills the thread gaps",
+    "Silicone caulk, which cures in the joint and seals the threads",
     "Pipe dope or tape listed for gas",
-    "Epoxy"
+    "Epoxy, which bonds the threads together and cannot be loosened"
    ],
    "answer": 2,
    "explanation": "Use a thread sealant rated for fuel gas.",
@@ -421,10 +421,10 @@
    "id": "gas-033",
    "q": "A yellow, lazy burner flame on a gas appliance usually indicates:",
    "choices": [
-    "Perfect combustion",
+    "Perfect combustion, with a clean flame and little soot",
     "Incomplete combustion and not enough primary air",
-    "Too much air",
-    "Pilot problems only"
+    "Too much air at the burner, which makes a loud blue flame",
+    "Pilot problems only, with no link to the air or fuel mix"
    ],
    "answer": 1,
    "explanation": "Properly adjusted burners show a steady blue flame; yellow flame makes carbon monoxide and soot.",

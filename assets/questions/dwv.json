@@ -31,9 +31,9 @@
    "id": "dwv-003",
    "q": "Why are quarter bends (90 degree elbows) restricted on drainage direction changes from vertical to horizontal?",
    "choices": [
-    "They are too cheap",
-    "They make pipes too quiet",
-    "They are required everywhere",
+    "They cost more than long-sweep fittings and are sold only in large sizes",
+    "They make drainage pipes too quiet to be heard when water flows",
+    "They are required everywhere, so the code mandates them on every stack",
     "A short-turn fitting slows flow and clogs; drainage uses long-sweep patterns"
    ],
    "answer": 3,
@@ -44,10 +44,10 @@
    "id": "dwv-004",
    "q": "A stack vent is:",
    "choices": [
-    "A vent through the floor",
-    "A gas vent",
+    "A vent run through the floor to a crawl space beneath the building",
+    "A gas vent that carries fuel gas from an appliance to the outdoors",
     "The extension of a soil or waste stack above the highest horizontal drain connected to it",
-    "A chimney"
+    "A chimney liner that serves a fireplace and a water heater together"
    ],
    "answer": 2,
    "explanation": "The stack vent continues the stack upward through the roof, venting the highest fixtures it serves.",
@@ -57,10 +57,10 @@
    "id": "dwv-005",
    "q": "The purpose of venting the drainage system is to:",
    "choices": [
-    "Warm the pipes",
-    "Speed up drainage only",
+    "Warm the pipes so that the water inside does not freeze in winter",
+    "Speed up drainage only, with no effect on the trap seals of fixtures",
     "Balance air pressure so trap seals are not siphoned or blown",
-    "Reduce pipe cost"
+    "Reduce pipe cost by allowing smaller drain sizes throughout a building"
    ],
    "answer": 2,
    "explanation": "Vents admit and release air, preventing negative pressure (siphonage) and positive pressure (back pressure) from breaking trap seals.",
@@ -84,9 +84,9 @@
    "q": "Fixture units were developed to express:",
    "choices": [
     "The probability-weighted discharge of fixtures so pipes can be sized for likely simultaneous use",
-    "The retail price of fixtures",
-    "Pipe color",
-    "Water hardness"
+    "The retail price of fixtures, so that pipe sizes follow the cost of the building",
+    "Pipe colour, so that waste and vent lines can be told apart on a job",
+    "Water hardness, so that scale build-up in a drain can be estimated"
    ],
    "answer": 0,
    "explanation": "Not all fixtures run at once; DFU values encode typical discharge rate and frequency so sizing reflects realistic peak loads.",
@@ -96,9 +96,9 @@
    "id": "dwv-008",
    "q": "A suds pressure zone matters when:",
    "choices": [
-    "It rains",
-    "Pipes are copper",
-    "Water is soft",
+    "It rains heavily and the roof vents fill with water above the stack",
+    "Pipes are made of copper, which creates foam inside the drain lines",
+    "Water is soft, so that detergent makes more foam in the system",
     "High-suds fixtures (washers, laundry) connect near the base of stacks, where foam can push trap seals out"
    ],
    "answer": 3,
@@ -109,9 +109,9 @@
    "id": "dwv-009",
    "q": "An individual (back) vent serves:",
    "choices": [
-    "Only roofs",
-    "Gas lines",
-    "Whole buildings at once",
+    "Only roofs, where it is connected to the flashing around the stack",
+    "Gas lines, where it carries fuel gas away from appliances",
+    "Whole buildings at once, from a single main vent at the roof",
     "A single trap, connecting downstream of the trap to the vent system"
    ],
    "answer": 3,
@@ -122,10 +122,10 @@
    "id": "dwv-010",
    "q": "Common venting is allowed for:",
    "choices": [
-    "Any ten fixtures",
+    "Any ten fixtures connected to the same horizontal branch on one floor",
     "Two fixtures on the same floor connected to a vertical drain at the same level, such as back-to-back lavatories",
-    "Water closets on different floors",
-    "Gas appliances"
+    "Water closets on different floors that connect to the same stack",
+    "Gas appliances that connect to a common flue on a single floor"
    ],
    "answer": 1,
    "explanation": "A common vent serves two fixtures whose drains connect at the same level, like back-to-back sinks on a double sanitary tee.",
@@ -135,10 +135,10 @@
    "id": "dwv-011",
    "q": "The minimum vent size through the roof is generally:",
    "choices": [
-    "1/4 inch",
-    "Always 6 inches",
+    "1/4 inch in diameter, which is enough to let air into the stack",
+    "Always 6 inches, whatever the size of the drain that is served",
     "Half the diameter of the drain served and not less than 1-1/4 inches, increased for frost closure risk",
-    "Vents can be omitted"
+    "Vents can be omitted if the fixtures are close to the stack"
    ],
    "answer": 2,
    "explanation": "Section 903 sizes vents at least half the required drain diameter with a 1-1/4 inch floor; cold climates upsize terminals against frost closure.",
@@ -149,9 +149,9 @@
    "q": "Horizontal vent piping must be:",
    "choices": [
     "Graded to drain back to the soil or waste pipe it serves, with no sags that could hold water",
-    "Installed uphill",
-    "Filled with foam",
-    "Level and trapped"
+    "Installed uphill, so that condensation runs away from the drain",
+    "Filled with foam, so that sound from the drain is reduced",
+    "Level and trapped, so that a seal prevents sewer gas from rising"
    ],
    "answer": 0,
    "explanation": "Vents are sloped so condensation and moisture drain back; trapped vent sections block airflow.",
@@ -161,9 +161,9 @@
    "id": "dwv-013",
    "q": "A sanitary tee on its back (horizontal) is:",
    "choices": [
-    "Always required",
-    "A vent fitting only by name",
-    "Used for gas only",
+    "Always required, as the code calls for it at every change of direction",
+    "A vent fitting only by name, and used with a cleanout at the base",
+    "Used for gas piping only, where it joins the branch lines",
     "Not permitted for drainage flow direction changes from horizontal to horizontal"
    ],
    "answer": 3,
@@ -174,10 +174,10 @@
    "id": "dwv-014",
    "q": "Floor drains in toilet rooms with water closets are required by the IPC to be protected from seal loss by:",
    "choices": [
-    "Weekly mopping",
-    "Larger traps only",
+    "Weekly mopping of the room, so that the drain is filled with water",
+    "Larger traps only, so the seal is deeper and evaporates slowly",
     "A trap primer or approved trap seal protection device where evaporation is likely",
-    "Nothing"
+    "Nothing, as the trap seal is never lost in a drain that is in use"
    ],
    "answer": 2,
    "explanation": "Floor drains subject to seal evaporation need trap primers or listed trap seal devices so sewer gas cannot enter.",
@@ -187,10 +187,10 @@
    "id": "dwv-015",
    "q": "Offsets in a drainage stack of 45 degrees or less:",
    "choices": [
-    "Are always illegal",
+    "Are always illegal, so that all stacks must run straight with no offsets",
     "Are treated as vertical; steeper offsets need additional sizing or venting provisions",
-    "Double the pipe size automatically",
-    "Require a pump"
+    "Double the pipe size automatically, with a vent at each offset",
+    "Require a pump to lift the waste from the lower to the upper pipe"
    ],
    "answer": 1,
    "explanation": "Offsets of 45 degrees or less from vertical count as vertical runs; horizontal offsets in stacks above the lowest branch trigger sizing rules.",
@@ -201,9 +201,9 @@
    "q": "A building sewer connects:",
    "choices": [
     "The building drain to the public sewer or private disposal system",
-    "Two roofs",
-    "Gas meters",
-    "Water meters"
+    "Two roofs, so that rainwater can run to a common downspout",
+    "Gas meters, so that fuel can be supplied to a number of buildings",
+    "Water meters, so that supply can be shared among tenants"
    ],
    "answer": 0,
    "explanation": "The building drain ends and the building sewer begins at the code-defined distance outside the building wall, running to the public main or septic system.",
@@ -214,9 +214,9 @@
    "q": "Why must drainage piping be tested before concealment?",
    "choices": [
     "To prove the system holds water or air without leaks at required test pressure",
-    "For fun",
-    "To wash it",
-    "Tests are optional"
+    "For fun, so that the crew has a chance to practise the procedure",
+    "To wash the pipes of dust and cutting debris before the building is occupied",
+    "Tests are optional, and the inspector may waive them on small jobs"
    ],
    "answer": 0,
    "explanation": "Section 312 requires a 10-foot head water test or 5 psi air test on new DWV work, held for 15 minutes with no leaks.",
@@ -226,10 +226,10 @@
    "id": "dwv-018",
    "q": "Galvanized steel drainage pipe in contact with concrete or soil:",
    "choices": [
-    "Lasts forever",
+    "Lasts forever, since zinc plating protects the steel in damp soil",
     "Corrodes quickly, which is why code and practice limit buried galvanized drainage",
-    "Is required",
-    "Turns to copper"
+    "Is required by code in all buried drainage, because of its strength",
+    "Turns to copper over time, so that it forms a stable oxide coating"
    ],
    "answer": 1,
    "explanation": "Corrosion resistance drives material approvals in Table 702; listed plastics, cast iron and copper DWV dominate buried work.",
@@ -239,9 +239,9 @@
    "id": "dwv-019",
    "q": "A circuit vent serves:",
    "choices": [
-    "Electrical circuits",
-    "One trap only",
-    "Only urinals",
+    "Electrical circuits, so that fixtures are vented by an electric fan",
+    "One trap only, which is vented by a separate individual vent",
+    "Only urinals, which are vented by a single wet vent for the room",
     "A horizontal branch with up to eight fixtures vented by a single vent connected ahead of the last fixture"
    ],
    "answer": 3,
@@ -252,10 +252,10 @@
    "id": "dwv-020",
    "q": "The crown weir of a trap is:",
    "choices": [
-    "A faucet part",
-    "A type of wrench",
+    "A faucet part that controls the flow of water into a basin",
+    "A type of wrench used to loosen the nuts on a trap",
     "The lowest point of the trap's interior top, setting the trap-arm grade reference",
-    "The roof vent cap"
+    "The roof vent cap, which keeps debris and rain out of the stack"
    ],
    "answer": 2,
    "explanation": "Trap arm length and slope are measured from the trap weir to the vent opening; it anchors the venting geometry rules.",
@@ -382,10 +382,10 @@
    "id": "dwv-030",
    "q": "A cleanout is generally required:",
    "choices": [
-    "Only at the meter",
+    "Only at the water meter, where the supply enters the building",
     "At each change of direction greater than 45 degrees and at the base of each stack",
-    "At every fixture",
-    "Only on vents"
+    "At every fixture, whether or not there is a change of direction",
+    "Only on vent piping, and never on the drainage system"
    ],
    "answer": 1,
    "explanation": "Cleanouts give access to clear stoppages in the drain.",
@@ -396,9 +396,9 @@
    "q": "A wye fitting used for a horizontal-to-horizontal change of direction:",
    "choices": [
     "Gives a smooth path for flow and is allowed in drainage",
-    "Is prohibited",
-    "Is used only on vents",
-    "Is only for supply"
+    "Is prohibited in drainage, so that only long-sweep bends are allowed",
+    "Is used only on vent piping, and never in a drain line",
+    "Is only for water supply, and is not made for drain lines"
    ],
    "answer": 0,
    "explanation": "Wyes and long-sweep bends are the preferred drainage fittings.",

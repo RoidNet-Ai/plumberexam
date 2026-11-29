@@ -18,9 +18,9 @@
    "id": "pm-002",
    "q": "The volume of a cylindrical tank (in cubic inches) is found by:",
    "choices": [
-    "Diameter x height",
-    "2 x pi x radius",
-    "Length x width",
+    "Diameter multiplied by height, which gives the area of a side",
+    "Two times pi times the radius, which gives the circumference",
+    "Length times width, which gives the area of a flat surface",
     "Pi x radius squared x height"
    ],
    "answer": 3,
@@ -57,10 +57,10 @@
    "id": "pm-005",
    "q": "When cutting threads on steel pipe, the purpose of cutting oil is to:",
    "choices": [
-    "Add weight",
+    "Add weight to the pipe, so it holds still in the vise",
     "Cool and lubricate the dies for clean threads and longer die life",
-    "Color the pipe",
-    "Nothing"
+    "Colour the pipe, so the threaded area can be seen",
+    "Nothing, since oil is for show and has no effect on the threads"
    ],
    "answer": 1,
    "explanation": "Dry threading tears metal and overheats dies; generous cutting oil gives full, sharp threads that seal.",
@@ -71,9 +71,9 @@
    "q": "Soldered copper joints fail most often because of:",
    "choices": [
     "Poor cleaning/fluxing, water in the line, or moving the joint while the solder is molten",
-    "Too much polishing",
-    "Using a torch",
-    "Cold weather only"
+    "Too much polishing, which removes the layer of copper under the joint",
+    "Using a torch, since an open flame always damages the tube",
+    "Cold weather only, since the joints fail when the metal is cold"
    ],
    "answer": 0,
    "explanation": "Clean metal, correct flux, full heat and an undisturbed cool-down make a sound joint; water in the tube boils solder away.",
@@ -83,10 +83,10 @@
    "id": "pm-007",
    "q": "Purple pipe universally identifies:",
    "choices": [
-    "Gas",
+    "Gas piping, which is identified with a yellow label",
     "Reclaimed/nonpotable water systems",
-    "Potable hot water",
-    "Electrical conduit"
+    "Potable hot water, which is identified with a red band",
+    "Electrical conduit, which is identified with an orange stripe"
    ],
    "answer": 1,
    "explanation": "Reclaimed water distribution uses purple pipe and labeling so nonpotable lines are never confused with drinking water.",
@@ -96,9 +96,9 @@
    "id": "pm-008",
    "q": "Before soldering or brazing in an occupied building you should:",
    "choices": [
-    "Remove smoke detectors permanently",
-    "Work with your eyes closed",
-    "Nothing special",
+    "Remove smoke detectors permanently, since they sound during the work",
+    "Work with your eyes closed, to protect them from the flame",
+    "Nothing special, since a flame near a building is a normal tool",
     "Have a fire extinguisher at hand, protect combustibles, and follow hot-work permit rules"
    ],
    "answer": 3,
@@ -110,9 +110,9 @@
    "q": "A journeyman plumber license generally means you can:",
    "choices": [
     "Perform plumbing work under the general authority of a master plumber or contractor per state law",
-    "Design any system unlicensed",
-    "Skip permits",
-    "Work in every state automatically"
+    "Design any plumbing system without a licence or a plan review",
+    "Skip permits on any job, since the licence covers the inspection",
+    "Work in every state automatically, with no further licensing"
    ],
    "answer": 0,
    "explanation": "Journeymen work under a master/contractor's license in most states; scope, supervision and reciprocity vary by jurisdiction.",
@@ -135,10 +135,10 @@
    "id": "pm-011",
    "q": "A plumbing riser diagram shows:",
    "choices": [
-    "The site plan",
-    "The electrical panel",
+    "The site plan, with the boundaries of the lot and the building",
+    "The electrical panel schedule, with the circuits and their loads",
     "A vertical schematic of the DWV and supply systems with pipe sizes and fixture connections",
-    "Roof framing"
+    "Roof framing, with the rafters and the openings for vents"
    ],
    "answer": 2,
    "explanation": "Riser diagrams communicate stack, vent and supply layouts for plan review and field installation.",
@@ -148,10 +148,10 @@
    "id": "pm-012",
    "q": "Cast iron no-hub pipe joints are made with:",
    "choices": [
-    "Lead and oakum only",
+    "Lead and oakum only, poured and caulked in each hub joint",
     "Neoprene gaskets and stainless steel shielded couplings torqued to spec",
-    "Glue",
-    "Duct tape"
+    "Solvent cement, brushed on the pipe and the fitting",
+    "Duct tape wrapped around the joint, to hold it tight"
    ],
    "answer": 1,
    "explanation": "No-hub couplings clamp an elastomeric gasket; torque to the coupling standard (commonly 60 in-lb for standard duty, 80 for heavy duty).",
@@ -161,9 +161,9 @@
    "id": "pm-013",
    "q": "A septic system's two main parts are:",
    "choices": [
-    "Two pumps",
-    "A meter and a vent",
-    "A filter and a faucet",
+    "Two pumps, one for the inlet and one for the outlet",
+    "A meter and a vent, one for flow and one for gas",
+    "A filter and a faucet, one for the supply and one for the drain",
     "The septic tank (settling/treatment) and the disposal field (soil absorption)"
    ],
    "answer": 3,
@@ -175,9 +175,9 @@
    "q": "CPVC differs from PVC in that CPVC:",
    "choices": [
     "Is chlorinated for higher temperature rating, so it is listed for hot and cold water distribution",
-    "Is only for gas",
-    "Cannot carry water",
-    "Is metal"
+    "Is made only for gas service, and is not allowed for water",
+    "Cannot carry water, as it is made for drains and vents",
+    "Is a metal pipe, made of a copper and chlorine alloy"
    ],
    "answer": 0,
    "explanation": "CPVC (cream/tan, ASTM F441/D2846) is rated to about 180F and approved for water distribution; PVC DWV is drainage-only.",
@@ -188,9 +188,9 @@
    "q": "A pressure gauge reading drops overnight on an isolated new water system test. This indicates:",
    "choices": [
     "A leak or a temperature change - investigate joints before assuming temperature is the cause",
-    "Normal behavior always",
-    "Too much pipe",
-    "The gauge is decorative"
+    "Normal behaviour always, since pressure falls as the pipe settles",
+    "Too much pipe in the system, which lowers the pressure by volume",
+    "A decorative gauge that is not meant to be read on a test"
    ],
    "answer": 0,
    "explanation": "Temperature shifts move readings slightly, but sustained loss means a leak; locate and repair before concealment.",
@@ -200,10 +200,10 @@
    "id": "pm-016",
    "q": "Back-to-back water closets on a 3 inch vertical stack connect through:",
    "choices": [
-    "A cross tee always",
-    "Rubber bands",
+    "A cross tee always, since it joins four pipes at one level",
+    "Rubber bands that hold the two fixture drains to the stack",
     "A double sanitary tee (or double combination) fitting listed for the orientation",
-    "Two separate stacks required"
+    "Two separate stacks, one for each of the water closets"
    ],
    "answer": 2,
    "explanation": "Double fixture fittings must suit the flow direction; Table 706.3 governs which double patterns are allowed.",
@@ -213,10 +213,10 @@
    "id": "pm-017",
    "q": "The uniform plumbing exam often asks about a wye and 1/8 bend combination because together they form:",
    "choices": [
-    "A cross connection",
+    "A cross connection between potable and nonpotable water",
     "A long-sweep 90 for vertical-to-horizontal drainage changes",
-    "A gas valve",
-    "A vent cap"
+    "A gas valve that shuts off the supply to an appliance",
+    "A vent cap that keeps rain out of the stack at the roof"
    ],
    "answer": 1,
    "explanation": "A wye plus eighth bend approximates a long sweep, satisfying fitting-pattern rules for drainage direction changes.",
@@ -226,9 +226,9 @@
    "id": "pm-018",
    "q": "OSHA requires which basic protection when using a powder-actuated tool for fastening to concrete?",
    "choices": [
-    "No protection",
-    "Only gloves",
-    "A spotter only",
+    "No protection is required, since the tool is a small fastener",
+    "Only gloves, since the tool does not produce flying debris",
+    "A spotter only, who watches the work from across the room",
     "Training/certification for the tool, eye protection and correct loads for the base material"
    ],
    "answer": 3,
@@ -239,10 +239,10 @@
    "id": "pm-019",
    "q": "A plumbing inspector's approval of the rough-in allows you to:",
    "choices": [
-    "Skip the final",
-    "Remove all cleanouts",
+    "Skip the final inspection, since the rough-in covers the whole job",
+    "Remove all cleanouts, since the pipe has passed the test",
     "Conceal the piping and proceed to finish work",
-    "Stop testing"
+    "Stop testing, and leave the system in service without a final check"
    ],
    "answer": 2,
    "explanation": "Rough-in inspection (with passing tests) authorizes covering the work; the final inspection still checks fixtures and operation.",
@@ -253,9 +253,9 @@
    "q": "Reading a site plan, the invert elevation of a sewer is:",
    "choices": [
     "The elevation of the lowest inside surface of the pipe, used to set grades",
-    "The top of the manhole",
-    "The roof height",
-    "Street level"
+    "The top of the manhole cover at street level",
+    "The roof height of the building the sewer serves",
+    "The street level, measured at the curb above the pipe"
    ],
    "answer": 0,
    "explanation": "Invert elevations drive excavation depths and slopes between manholes and the building connection.",
@@ -330,9 +330,9 @@
    "id": "pm-026",
    "q": "Before starting a pressure test on a new water line you should:",
    "choices": [
-    "Open all faucets",
-    "Remove the test gauge",
-    "Only test overnight",
+    "Open all faucets, so that the pressure is released as air leaves",
+    "Remove the test gauge, so the line holds pressure by itself",
+    "Only test overnight, so temperature changes can be ignored",
     "Isolate water heaters, meters and devices not rated for the test pressure"
    ],
    "answer": 3,
@@ -343,10 +343,10 @@
    "id": "pm-027",
    "q": "An expansion tank on a closed water heater system is needed because:",
    "choices": [
-    "Water gets lighter",
+    "Water gets lighter when heated, and rises into the cold line",
     "Heated water expands and has nowhere to go",
-    "Water becomes acidic",
-    "The tank gets noisy"
+    "Water becomes acidic when heated, and attacks the tank lining",
+    "The tank gets noisy at night, so a cushion is needed"
    ],
    "answer": 1,
    "explanation": "Without room for expansion pressure rises and the T&P valve may open.",
@@ -357,9 +357,9 @@
    "q": "A plumber working in a confined space such as a manhole should:",
    "choices": [
     "Test the air, ventilate and have a standby person",
-    "Work alone",
-    "Skip air testing",
-    "Hold the breath"
+    "Work alone, to keep the number of people in the space low",
+    "Skip air testing, since a manhole has plenty of fresh air",
+    "Hold the breath whenever a smell is noticed, then continue"
    ],
    "answer": 0,
    "explanation": "Confined spaces can be oxygen-deficient or toxic.",
@@ -395,9 +395,9 @@
    "id": "pm-031",
    "q": "The proper way to cut copper tube is with:",
    "choices": [
-    "A hacksaw only",
-    "A torch",
-    "Snips",
+    "A hacksaw only, with a coarse blade, and leave the burrs",
+    "A torch, which melts through the tube in a clean line",
+    "Snips, which shear the tube and leave a flat edge",
     "A tube cutter or fine-tooth saw, then ream and deburr"
    ],
    "answer": 3,
@@ -422,9 +422,9 @@
    "q": "A GFCI is required near sinks because:",
    "choices": [
     "Water and electricity make shock risk high",
-    "Sinks need power",
-    "Pipes conduct gas",
-    "It saves water"
+    "Sinks need power for the faucet and the disposer motor",
+    "Pipes conduct gas, which can reach the outlet beside the sink",
+    "It saves water, by stopping the flow when a fault is found"
    ],
    "answer": 0,
    "explanation": "GFCI protection cuts power in milliseconds on ground faults.",
@@ -434,10 +434,10 @@
    "id": "pm-034",
    "q": "A full-open ball valve is preferred on water lines because it:",
    "choices": [
-    "Reduces pressure",
-    "Stops hammer",
+    "Reduces pressure in the line, so that it protects the fixtures",
+    "Stops water hammer, because it closes slowly under pressure",
     "Has low flow restriction and a quick quarter-turn",
-    "Cannot leak"
+    "Cannot leak, since it has no moving parts in the body"
    ],
    "answer": 2,
    "explanation": "Ball valves operate with a quarter turn and offer little friction loss.",

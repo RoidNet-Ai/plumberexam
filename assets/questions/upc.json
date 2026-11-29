@@ -18,10 +18,10 @@
    "id": "upc-002",
    "q": "A key difference between the UPC and IPC is that the UPC:",
    "choices": [
-    "Allows unvented traps",
+    "Allows unvented traps on all fixtures, and permits S-traps",
     "Generally requires every trap to be vented and prohibits S-traps, with stricter venting rules",
-    "Does not cover water supply",
-    "Only applies in Europe"
+    "Does not cover water supply, and applies to drainage only",
+    "Only applies in Europe, where it was first written and adopted"
    ],
    "answer": 1,
    "explanation": "The UPC (IAPMO, common in the western US) takes a stricter venting approach than the IPC: each trap requires a vent, and S-traps and unvented arrangements are prohibited.",
@@ -57,9 +57,9 @@
    "id": "upc-005",
    "q": "Under the UPC, a wet vent is limited because:",
    "choices": [
-    "It carries rainwater",
-    "It is always illegal",
-    "It can serve water closets freely",
+    "It carries rainwater from the roof, as well as the waste of fixtures",
+    "It is always illegal under the code, in every building",
+    "It can serve water closets freely, with no limit on the load",
     "The wet-vented section also carries waste, so its size and the fixtures allowed on it are restricted"
    ],
    "answer": 3,
@@ -71,9 +71,9 @@
    "q": "The UPC requires water heater T&P relief valves to be tested:",
    "choices": [
     "Per the manufacturer's instructions, with discharge piping full size and draining to an approved location",
-    "Never",
-    "Only every 20 years",
-    "By removing them"
+    "Never, since the valve is sealed at the factory and must not be touched",
+    "Only every 20 years, when the water heater is replaced",
+    "By removing them from the tank, so they can be checked on a bench"
    ],
    "answer": 0,
    "explanation": "UPC Section 608.5 covers relief valve discharge: full-size piping, gravity drainage, visible termination, no threads on the end.",
@@ -96,10 +96,10 @@
    "id": "upc-008",
    "q": "Water supply fixture units (WSFU) in the UPC are used to:",
    "choices": [
-    "Measure rainfall",
+    "Measure rainfall on a roof, so that storm drains can be sized",
     "Size water distribution piping by converting fixture demand to a probable flow",
-    "Size gas lines",
-    "Count permits"
+    "Size gas lines, using the demand of each appliance",
+    "Count permits issued for a project in the jurisdiction"
    ],
    "answer": 1,
    "explanation": "WSFU values from UPC Table 610.3 feed the sizing charts in Appendix A to pick meter, service and distribution pipe sizes.",
@@ -109,10 +109,10 @@
    "id": "upc-009",
    "q": "Under the UPC, island fixture venting:",
    "choices": [
-    "Is never permitted",
+    "Is never permitted, and every fixture must connect to a wall stack",
     "Is permitted with a specific loop/return vent arrangement below the flood rim",
-    "Needs no vent",
-    "Uses garden hose"
+    "Needs no vent, since the fixture is far from the wall",
+    "Uses a garden hose to carry air from the fixture to the roof"
    ],
    "answer": 1,
    "explanation": "The UPC allows island venting for sinks that cannot reach a wall vent, using a rise-and-return loop taken off below the trap arm.",
@@ -136,9 +136,9 @@
    "q": "Under the UPC, cleanouts are required:",
    "choices": [
     "At the base of stacks, at changes of direction over 45 degrees, and at set intervals in horizontal drains",
-    "Only outdoors",
-    "Never",
-    "Only for gas lines"
+    "Only outdoors, at the building sewer, and never indoors",
+    "Never, since the code relies on the vents to clear any blockage",
+    "Only for gas lines, where they are used to purge the pipe"
    ],
    "answer": 0,
    "explanation": "UPC Chapter 7 requires cleanouts at the base of each stack, at aggregate direction changes over 135 degrees, and at maximum 100-foot intervals in horizontal lines.",
@@ -148,9 +148,9 @@
    "id": "upc-012",
    "q": "The UPC requires backwater valves where:",
    "choices": [
-    "On every house",
-    "Only in flood zones",
-    "On roof vents",
+    "On every house, whether or not it is below the street level",
+    "Only in flood zones identified on the community's maps",
+    "On roof vents, to stop rain and debris entering the stack",
     "Fixtures are below the elevation of the next upstream manhole cover and subject to backflow from the public sewer"
    ],
    "answer": 3,
@@ -175,9 +175,9 @@
    "q": "Under the UPC, which material may NOT be used for gas piping inside a building?",
    "choices": [
     "Unlisted plastic tubing run through occupied space without protection",
-    "Black steel",
-    "Listed CSST per its listing",
-    "Copper where allowed with proper labeling"
+    "Black steel, which is an approved material in a building",
+    "Listed CSST installed per its listing and the code",
+    "Copper, where allowed, with proper labelling and the gas type"
    ],
    "answer": 0,
    "explanation": "Gas piping must be an approved material (steel, listed CSST, copper where permitted); unlisted plastic belongs underground only and must transition above grade with an approved riser.",
@@ -187,10 +187,10 @@
    "id": "upc-015",
    "q": "UPC rules on gas pipe sizing use:",
    "choices": [
-    "Room color",
+    "Room colour and the number of occupants of the building",
     "Length and demand in BTU/h (or cubic feet per hour) per the sizing tables",
-    "Pipe weight only",
-    "Random selection"
+    "Pipe weight only, with no regard to length or demand",
+    "Random selection by the installer, based on past work"
    ],
    "answer": 1,
    "explanation": "Chapter 12 tables size gas piping by the longest-length method: total connected BTU/h demand against the longest run to the meter.",
@@ -200,9 +200,9 @@
    "id": "upc-016",
    "q": "Under the UPC, storm drainage:",
    "choices": [
-    "Always mixes with sanitary drainage",
-    "Is unregulated",
-    "Only applies in deserts",
+    "Always mixes with sanitary drainage, to flush the building sewer",
+    "Is unregulated, and the owner may route it as they wish",
+    "Only applies in deserts, where heavy rain falls in short bursts",
     "Must not connect to the sanitary sewer and is sized by roof area and rainfall rate"
    ],
    "answer": 3,
@@ -226,9 +226,9 @@
    "id": "upc-018",
    "q": "Under the UPC, expansion tanks are required on water systems when:",
    "choices": [
-    "Never",
-    "Only on wells",
-    "Only in high-rise",
+    "Never, since the code leaves expansion to the water heater",
+    "Only on wells, where the pump creates a closed system",
+    "Only in high-rise buildings, where the pressure is the highest",
     "A closed system is created by a check valve or backflow preventer and water heating would build pressure"
    ],
    "answer": 3,
@@ -239,10 +239,10 @@
    "id": "upc-019",
    "q": "The UPC requires vacuum breakers on hose bibbs to prevent:",
    "choices": [
-    "Freezing only",
-    "High pressure",
+    "Freezing only, by letting the water drain from an outdoor bibb",
+    "High pressure at the hose, by dropping the line pressure",
     "Backsiphonage of contaminated water through a submerged hose",
-    "Leaks"
+    "Leaks at the bibb handle, by sealing the stem when it is open"
    ],
    "answer": 2,
    "explanation": "Hose connections need atmospheric vacuum breakers or hose-connection backflow preventers because a hose left in a pool or bucket is a cross-connection.",
@@ -252,10 +252,10 @@
    "id": "upc-020",
    "q": "Which states commonly adopt the UPC rather than the IPC?",
    "choices": [
-    "Only Texas",
+    "Only Texas, which wrote the code as its own state standard",
     "Western states such as California, Washington and Nevada",
-    "No states",
-    "European countries only"
+    "No states, since the UPC is used only by cities",
+    "European countries only, where it was adopted as the national code"
    ],
    "answer": 1,
    "explanation": "The UPC (IAPMO) dominates in the western US - California, Washington, Oregon, Nevada and others; the IPC (ICC) dominates east of the Rockies. Know which code your jurisdiction adopts.",
@@ -356,9 +356,9 @@
    "id": "upc-028",
    "q": "What material is NOT approved for above-ground drainage under the UPC?",
    "choices": [
-    "ABS",
-    "Cast iron",
-    "Copper DWV",
+    "ABS, which is approved for above-ground drain and vent systems",
+    "Cast iron, which is approved for drains and vents inside buildings",
+    "Copper DWV, which is approved for drains, waste and vents",
     "Unlisted or non-code materials such as garden hose or thin-wall tubing"
    ],
    "answer": 3,

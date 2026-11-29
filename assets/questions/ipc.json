@@ -19,9 +19,9 @@
    "q": "A P-trap's main purpose is to:",
    "choices": [
     "Keep a water seal that blocks sewer gas from entering the building",
-    "Catch wedding rings",
-    "Increase water pressure",
-    "Slow drainage"
+    "Catch wedding rings and other items that fall into the fixture drain",
+    "Increase the water pressure at the fixture it serves",
+    "Slow the drainage, so that the pipe stays full of water"
    ],
    "answer": 0,
    "explanation": "Every fixture needs a trap holding a water seal that prevents sewer gas (and pests) from entering occupied space.",
@@ -44,10 +44,10 @@
    "id": "ipc-004",
    "q": "An air gap in a potable water system is:",
    "choices": [
-    "A gap in the pipe insulation",
+    "A gap in the pipe insulation that lets heat escape from the line",
     "The unobstructed vertical space between an outlet and the flood level rim of the receptor",
-    "Space above a water heater",
-    "A type of valve"
+    "The space above a water heater that allows for tank expansion",
+    "A type of valve that lets air into the line during a surge"
    ],
    "answer": 1,
    "explanation": "The air gap is the best backflow protection: a physical vertical separation, typically at least twice the diameter of the supply outlet, minimum 1 inch.",
@@ -57,10 +57,10 @@
    "id": "ipc-005",
    "q": "Under the IPC, water supply systems must be protected against backflow primarily to prevent:",
    "choices": [
-    "Low water pressure complaints",
-    "Frozen pipes",
+    "Low water pressure complaints from occupants on the upper floors",
+    "Frozen pipes in unheated areas of the building during winter",
     "Contamination of the potable water supply by backsiphonage or backpressure",
-    "Noise in pipes"
+    "Noise in the pipes, from water hammer and loose pipe straps"
    ],
    "answer": 2,
    "explanation": "Cross-connection control protects potable water from contamination by non-potable sources via backpressure or backsiphonage.",
@@ -71,9 +71,9 @@
    "q": "The IPC requires the temperature relief valve on a water heater to discharge:",
    "choices": [
     "Through a full-size drain line to a safe visible location, not directly connected to the drainage system",
-    "Into the cold water line",
-    "Into the gas flue",
-    "Anywhere hidden"
+    "Into the cold water line, so that the pressure is relieved safely",
+    "Into the gas flue, so that the steam escapes through the vent",
+    "Anywhere hidden, such as a wall cavity or a crawl space"
    ],
    "answer": 0,
    "explanation": "T&P relief discharge piping must be full size, drain by gravity, terminate visible (often 6 inches above a floor drain) and never be trapped, capped or directly connected to a drain.",
@@ -122,9 +122,9 @@
    "id": "ipc-010",
    "q": "A combination waste and vent system under the IPC:",
    "choices": [
-    "Is allowed for water closets anywhere",
-    "Needs no design approval",
-    "Combines gas and water lines",
+    "Allowed for water closets anywhere, if the drain is sized up",
+    "Needs no design approval, as the system follows standard tables",
+    "Combines gas and water lines in one pipe to save space",
     "Is designed for floor drains, sinks and similar fixtures where the drain is oversized and vented through the drain"
    ],
    "answer": 3,
@@ -135,10 +135,10 @@
    "id": "ipc-011",
    "q": "The minimum size of a building drain under the IPC is determined by:",
    "choices": [
-    "The color of the pipe",
+    "The colour of the pipe and the material it is made of",
     "Total drainage fixture units connected and the slope of the pipe",
-    "Building height only",
-    "The inspector's preference"
+    "Building height only, with no regard to fixtures or slope",
+    "The inspector's preference on the day of the inspection"
    ],
    "answer": 1,
    "explanation": "Building drains are sized from Table 710.1(1) using total connected DFU at the installed slope; steeper slope carries more DFU for the same size.",
@@ -148,10 +148,10 @@
    "id": "ipc-012",
    "q": "What does DFU stand for in plumbing sizing?",
    "choices": [
-    "Daily Flow Usage",
+    "Daily Flow Usage, a measure of the water used by a building",
     "Drainage Fixture Unit - a measure of probable discharge into the drainage system",
-    "Drain Flow Uniformity",
-    "Direct Feed Unit"
+    "Drain Flow Uniformity, a measure of the speed of waste in a drain",
+    "Direct Feed Unit, a measure of supply to a fixture on a branch"
    ],
    "answer": 1,
    "explanation": "DFU quantifies the load each fixture puts on the drainage system; one DFU equals about 7.5 gallons per minute of flow equivalent.",
@@ -162,9 +162,9 @@
    "q": "Under the IPC, horizontal drainage piping must be installed with a minimum slope of:",
    "choices": [
     "1/4 inch per foot for pipes 2-1/2 inches and smaller (1/8 inch per foot for 3 inches and larger where approved)",
-    "Level",
-    "1 inch per foot always",
-    "Any slope downhill"
+    "Level, since a drain with no slope carries waste as well as a sloped one",
+    "1 inch per foot always, whatever the size of the pipe",
+    "Any slope downhill, however slight, as long as the pipe drains"
    ],
    "answer": 0,
    "explanation": "Uniform slope keeps solids moving with the liquid: 1/4 inch per foot on smaller drains, 1/8 inch per foot allowed on 3 inch and larger with approval.",
@@ -174,10 +174,10 @@
    "id": "ipc-014",
    "q": "An indirect waste connection is required for:",
    "choices": [
-    "Every water closet",
-    "Gas piping",
+    "Every water closet in the building, so that waste never touches the drain",
+    "Gas piping, where the vent is routed to an open drain",
     "Food handling equipment, dishwashers in some setups, and other fixtures where contamination of the drain could occur",
-    "Roof drains only"
+    "Roof drains only, where rainwater enters a storm sewer"
    ],
    "answer": 2,
    "explanation": "Fixtures and equipment handling food or sterile materials discharge through an air gap or air break so drainage backup cannot reach them.",
@@ -213,10 +213,10 @@
    "id": "ipc-017",
    "q": "Water hammer arrestors are required by the IPC where:",
    "choices": [
-    "On every hose bibb",
+    "On every hose bibb, since a hose is a quick-closing valve",
     "Quick-closing valves such as solenoid valves on washers and dishwashers can cause pressure surges",
-    "Only in hospitals",
-    "Never"
+    "Only in hospitals, where pressure surges are more of a hazard",
+    "Never, as the code leaves the use of arrestors to the owner"
    ],
    "answer": 1,
    "explanation": "IPC Section 604.9 requires approved water hammer arrestors near quick-closing valves to absorb pressure surges.",
@@ -226,9 +226,9 @@
    "id": "ipc-018",
    "q": "The IPC minimum water service pipe size serving a building is typically:",
    "choices": [
-    "1/8 inch",
-    "4 inches always",
-    "1/2 inch always",
+    "1/8 inch, since the demand of one dwelling is small",
+    "4 inches always, since larger pipes keep the pressure up",
+    "1/2 inch always, whatever the number of fixtures served",
     "3/4 inch, sized up by fixture units and length"
    ],
    "answer": 3,
@@ -252,10 +252,10 @@
    "id": "ipc-020",
    "q": "A plumbing permit under the IPC is generally required for:",
    "choices": [
-    "Repainting a bathroom",
+    "Repainting a bathroom, since it changes the finish of the room",
     "New installations, alterations and replacements of plumbing systems, with listed minor-repair exceptions",
-    "Changing a faucet washer only",
-    "Nothing - plumbing is unregulated"
+    "Changing a faucet washer only, as it is an ordinary repair",
+    "Nothing at all, since plumbing work is not regulated by the code"
    ],
    "answer": 1,
    "explanation": "Section 106 requires permits for plumbing work, exempting minor repairs like clearing stoppages or fixing leaks that do not alter the system.",
@@ -370,9 +370,9 @@
    "q": "A water heater storage temperature of 140 degrees F is often recommended mainly to:",
    "choices": [
     "Limit Legionella growth in the tank",
-    "Save fuel",
-    "Reduce water hardness",
-    "Stop corrosion"
+    "Save fuel, since a higher setting uses less gas over a day",
+    "Reduce water hardness, as heat makes minerals settle out of water",
+    "Stop corrosion of the tank, by keeping the anode rod active"
    ],
    "answer": 0,
    "explanation": "Legionella bacteria grow best between about 77 and 113 degrees F. Storing at 140 F with a mixing valve at the outlet limits both growth and scald risk.",
@@ -395,10 +395,10 @@
    "id": "ipc-031",
    "q": "A water heater is installed in an attic where a leak could damage the building. The IPC requires:",
    "choices": [
-    "Nothing extra",
-    "A second T&P valve",
+    "Nothing extra, since the relief valve is enough to protect the attic",
+    "A second T&P valve, fitted on the cold water inlet",
     "A drain pan with a drain line to a safe location",
-    "A gas shutoff only"
+    "A gas shutoff only, within reach of the access opening"
    ],
    "answer": 2,
    "explanation": "Pans protect finished surfaces from leaks; the pan drain must terminate where the discharge is noticed.",
@@ -421,9 +421,9 @@
    "id": "ipc-033",
    "q": "A permit holder calls for a rough-in inspection. The inspector finds a trap installed with no vent. This most likely:",
    "choices": [
-    "Passes if it holds water",
-    "Passes if painted",
-    "Passes if the pipe is PVC",
+    "Passes if it holds water, since the trap seal is all that matters",
+    "Passes if it is painted, since the finish hides the fittings",
+    "Passes if the pipe is PVC, since plastic is accepted without a vent",
     "Fails inspection until the trap is vented as the code requires"
    ],
    "answer": 3,
@@ -434,10 +434,10 @@
    "id": "ipc-034",
    "q": "What is the minimum air gap for a backflow-preventing fixture outlet under the IPC?",
    "choices": [
-    "Half the pipe diameter",
+    "Half the pipe diameter, whatever the size of the effective opening",
     "Twice the diameter of the effective opening, but not less than 1 inch",
-    "Exactly 6 inches",
-    "No gap is needed"
+    "Exactly 6 inches in all cases, for every size of opening",
+    "No gap is needed, since a check valve gives the same protection"
    ],
    "answer": 1,
    "explanation": "An air gap is the most reliable backflow protection, since there is no physical connection.",
@@ -448,9 +448,9 @@
    "q": "An atmospheric vacuum breaker must be installed:",
    "choices": [
     "Above the highest downstream outlet, with no shutoff valve downstream",
-    "Below the fixture",
-    "Behind a shutoff valve",
-    "On a drain line"
+    "Below the fixture, so that gravity closes the vent on each use",
+    "Behind a shutoff valve, so the device can be isolated for repair",
+    "On a drain line, so that it lets air into the waste system"
    ],
    "answer": 0,
    "explanation": "It cannot hold pressure, so it is not used under continuous pressure.",
@@ -460,10 +460,10 @@
    "id": "ipc-036",
    "q": "A potable water system test, if not otherwise stated, is commonly done at:",
    "choices": [
-    "5 psi for 1 minute",
+    "5 psi for 1 minute, which is a quick check for obvious leaks",
     "Working pressure or 50 psi, whichever is greater, for 15 minutes",
-    "5 psi air for a day",
-    "No test is required"
+    "5 psi of air held for a day, with a gauge fitted to the line",
+    "No test is required, since the water meter shows a leak"
    ],
    "answer": 1,
    "explanation": "Local code can set a different value.",
@@ -473,10 +473,10 @@
    "id": "ipc-037",
    "q": "Which fitting change in direction is preferred on horizontal drainage to reduce stoppage?",
    "choices": [
-    "Short-turn elbows",
-    "Sanitary tee on its back",
+    "Short-turn elbows, which change direction in the shortest space",
+    "A sanitary tee on its back, which gives a smooth path to waste",
     "Long-sweep or wye and 1/8 bend fittings",
-    "Close nipple"
+    "A close nipple with a coupling, which joins pipes at an angle"
    ],
    "answer": 2,
    "explanation": "Sweeping turns keep solids moving.",
