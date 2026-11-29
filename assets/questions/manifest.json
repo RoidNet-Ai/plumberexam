@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "id": "ipc",
+      "title": "IPC essentials",
+      "subtitle": "Traps, vents, cleanouts, backflow, permits",
+      "icon": "description",
+      "weight": 20.0
+    },
+    {
+      "id": "upc",
+      "title": "UPC essentials",
+      "subtitle": "Venting rules, fixture units, western-state code",
+      "icon": "balance",
+      "weight": 15.0
+    },
+    {
+      "id": "dwv",
+      "title": "Drainage, waste & vent",
+      "subtitle": "DFU sizing, fittings, vents, stack rules",
+      "icon": "alt_route",
+      "weight": 20.0
+    },
+    {
+      "id": "water",
+      "title": "Water supply & distribution",
+      "subtitle": "WSFU sizing, pressure, backflow, materials",
+      "icon": "link",
+      "weight": 20.0
+    },
+    {
+      "id": "gas",
+      "title": "Gas piping",
+      "subtitle": "Sizing, pressure, vents, safety, testing",
+      "icon": "warning",
+      "weight": 15.0
+    },
+    {
+      "id": "practice",
+      "title": "Trade math & practice",
+      "subtitle": "Grade math, joints, safety, licensing",
+      "icon": "checklist",
+      "weight": 10.0
+    }
+  ]
+}

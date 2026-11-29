@@ -1,0 +1,265 @@
+{
+ "category": "water",
+ "questions": [
+  {
+   "id": "ws-001",
+   "q": "Water supply fixture units (WSFU) differ from DFU because WSFU:",
+   "choices": [
+    "Convert fixture demand into probable simultaneous flow for sizing supply piping",
+    "Measure drainage only",
+    "Measure gas flow",
+    "Are used only outdoors"
+   ],
+   "answer": 0,
+   "explanation": "WSFU values feed sizing charts that account for the probability that not all fixtures flow at once; flushometer valves dominate demand.",
+   "source": "IPC 2021 Appendix E; UPC 2021 Chapter 6"
+  },
+  {
+   "id": "ws-002",
+   "q": "Minimum water pressure required at a fixture outlet under the IPC is typically:",
+   "choices": [
+    "8 psi for most fixtures (15 psi for flushometer valves)",
+    "100 psi",
+    "2 psi",
+    "0 psi"
+   ],
+   "answer": 0,
+   "explanation": "IPC Section 604.7 requires enough residual pressure for proper fixture operation - about 8 psi at most fixtures and 15 psi at flushometer valves.",
+   "source": "IPC 2021 Section 604.7 (verify adopted edition)"
+  },
+  {
+   "id": "ws-003",
+   "q": "Maximum static water pressure allowed in a building distribution system under the IPC is:",
+   "choices": [
+    "80 psi without an approved pressure-reducing valve",
+    "200 psi",
+    "40 psi",
+    "There is no limit"
+   ],
+   "answer": 0,
+   "explanation": "Above 80 psi static, Section 604.8 requires a pressure-reducing valve set at 80 psi or less to protect fixtures and piping.",
+   "source": "IPC 2021 Section 604.8"
+  },
+  {
+   "id": "ws-004",
+   "q": "A reduced pressure zone (RPZ) backflow preventer is required for:",
+   "choices": [
+    "High-hazard cross-connections where backsiphonage or backpressure could contaminate potable water",
+    "Every kitchen faucet",
+    "Only decorative fountains indoors",
+    "Gas lines"
+   ],
+   "answer": 0,
+   "explanation": "RPZ assemblies protect against both backpressure and backsiphonage in high-hazard uses (boilers, irrigation with chemicals, medical equipment) and are testable.",
+   "source": "IPC 2021 Table 608.1"
+  },
+  {
+   "id": "ws-005",
+   "q": "Piping must be supported per code mainly to:",
+   "choices": [
+    "Prevent sagging, stress on joints and noise; intervals are set by material and pipe size",
+    "Look tidy only",
+    "Raise water pressure",
+    "Slow corrosion to zero"
+   ],
+   "answer": 0,
+   "explanation": "Table 308.5 sets hanger spacing (e.g. copper 1-1/4 inch and smaller at 6 feet horizontally, PEX closer) so weight and water hammer do not damage the system.",
+   "source": "IPC 2021 Table 308.5"
+  },
+  {
+   "id": "ws-006",
+   "q": "The developed length of water piping for sizing is:",
+   "choices": [
+    "The measured length of pipe from the meter or source to the most remote outlet, plus fitting allowances",
+    "Only vertical pipe",
+    "The shortest pipe",
+    "The perimeter of the building"
+   ],
+   "answer": 0,
+   "explanation": "Sizing uses the longest run to the most remote outlet; fitting friction is accounted for in the sizing method.",
+   "source": "IPC 2021 Appendix E"
+  },
+  {
+   "id": "ws-007",
+   "q": "Hot water distribution to a fixture should deliver within a reasonable time; codes address this with:",
+   "choices": [
+    "Maximum developed length or volume limits, recirculation systems or demand systems",
+    "Banning hot water",
+    "Requiring two water heaters always",
+    "Larger drains"
+   ],
+   "answer": 0,
+   "explanation": "Recent IPC editions limit the volume between the hot water source and fixture (or require recirculation) to cut water and energy waste.",
+   "source": "IPC 2021 Section 607 (verify adopted edition)"
+  },
+  {
+   "id": "ws-008",
+   "q": "A tempering or thermostatic mixing valve at a water heater is used to:",
+   "choices": [
+    "Limit delivered hot water temperature to prevent scalding while allowing hotter storage against bacteria",
+    "Save gas only",
+    "Increase tank size",
+    "Filter water"
+   ],
+   "answer": 0,
+   "explanation": "Storing water hot (around 140F) controls Legionella while mixing valves deliver safe 120F water at fixtures - the scald/anti-bacteria tradeoff.",
+   "source": "IPC 2021 Section 501 and ASSE 1017"
+  },
+  {
+   "id": "ws-009",
+   "q": "Scald risk: water at 140F can cause a serious burn in about:",
+   "choices": [
+    "5 seconds",
+    "5 minutes",
+    "1 hour",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "Burn charts show roughly 5 seconds at 140F and 1-2 seconds at 150F versus minutes at 120F - the basis for temperature limits at fixtures.",
+   "source": "CPSC/ASHRAE burn guidance cited in plumbing texts"
+  },
+  {
+   "id": "ws-010",
+   "q": "Copper tube Type L versus Type M differ by:",
+   "choices": [
+    "Wall thickness - Type L is thicker and rated for more demanding service",
+    "Color of the copper ore",
+    "Diameter only",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "Type L has a thicker wall than Type M of the same nominal size; codes approve each for specific above/below ground uses.",
+   "source": "ASTM B88; IPC Table 605.3"
+  },
+  {
+   "id": "ws-011",
+   "q": "PEX water piping must be protected where:",
+   "choices": [
+    "It passes through framing near nails (steel plates) and is kept away from UV and excessive heat",
+    "Never - PEX is bulletproof",
+    "Only outdoors",
+    "Only under slabs"
+   ],
+   "answer": 0,
+   "explanation": "Shield plates protect piping within about 1-1/2 inches of framing edges; PEX degrades in sunlight and needs clearance from flues and recessed lights.",
+   "source": "IPC 2021 Section 305.6; PEX manufacturer instructions"
+  },
+  {
+   "id": "ws-012",
+   "q": "An air chamber or listed water hammer arrestor belongs:",
+   "choices": [
+    "As close as practical to quick-closing valves",
+    "At the meter only",
+    "In the attic",
+    "On the drain"
+   ],
+   "answer": 0,
+   "explanation": "Arrestors absorb the pressure spike at the point it is created; Section 604.9 places them near the quick-closing valve.",
+   "source": "IPC 2021 Section 604.9"
+  },
+  {
+   "id": "ws-013",
+   "q": "The minimum depth for burying a water service pipe is governed by:",
+   "choices": [
+    "The local frost depth - the pipe must be below it to avoid freezing",
+    "Aesthetics",
+    "Exactly 6 inches everywhere",
+    "The sewer depth only"
+   ],
+   "answer": 0,
+   "explanation": "Section 305.4 requires water services below the local frost line; the jurisdiction publishes the required depth.",
+   "source": "IPC 2021 Section 305.4"
+  },
+  {
+   "id": "ws-014",
+   "q": "A water meter is typically sized using:",
+   "choices": [
+    "Total WSFU demand and available pressure per the sizing charts",
+    "Its color",
+    "Building square footage only",
+    "Number of floors only"
+   ],
+   "answer": 0,
+   "explanation": "Meter and service sizes come from the total supply demand in fixture units against the pressure available after losses.",
+   "source": "IPC 2021 Appendix E"
+  },
+  {
+   "id": "ws-015",
+   "q": "Dielectric unions are required where:",
+   "choices": [
+    "Dissimilar metals such as copper and galvanized steel join, to prevent galvanic corrosion",
+    "All PVC joints",
+    "Only outdoors",
+    "On gas vents"
+   ],
+   "answer": 0,
+   "explanation": "Joining dissimilar metals sets up galvanic corrosion; dielectric fittings electrically separate them.",
+   "source": "IPC 2021 Section 605.24"
+  },
+  {
+   "id": "ws-016",
+   "q": "The potable water system test under the IPC is typically:",
+   "choices": [
+    "Water test at working pressure or an air test at 50 psi (plastic systems water only), with no leaks",
+    "A visual glance",
+    "A taste test",
+    "Testing is optional"
+   ],
+   "answer": 0,
+   "explanation": "Section 312.5: rough piping tested at not less than working pressure with water (air testing is prohibited on plastic pipe).",
+   "source": "IPC 2021 Section 312.5"
+  },
+  {
+   "id": "ws-017",
+   "q": "Gray water recycling systems under the code:",
+   "choices": [
+    "Collect subsurface-irrigated bath/laundry water under strict separation from potable piping",
+    "Are potable",
+    "Are banned everywhere",
+    "Use sewer gas"
+   ],
+   "answer": 0,
+   "explanation": "Chapter 13 governs nonpotable gray water: purple pipe identification, backflow protection on makeup water and subsurface discharge.",
+   "source": "IPC 2021 Chapter 13"
+  },
+  {
+   "id": "ws-018",
+   "q": "Cross-linked polyethylene (PEX) fitting standards commonly referenced include:",
+   "choices": [
+    "ASTM F1807/F1960 crimp and expansion fittings listed for the system",
+    "Duct tape",
+    "Any garden fitting",
+    "Welding"
+   ],
+   "answer": 0,
+   "explanation": "PEX joins with listed fittings per its standard - crimp, clamp or expansion systems - installed per the manufacturer's instructions.",
+   "source": "ASTM F876/F1807; manufacturer instructions"
+  },
+  {
+   "id": "ws-019",
+   "q": "A booster pump is needed when:",
+   "choices": [
+    "Available street pressure cannot deliver the required residual pressure at the highest fixture",
+    "Water is too clean",
+    "Only for pools",
+    "Never allowed"
+   ],
+   "answer": 0,
+   "explanation": "Where sizing calculations show insufficient pressure, a booster pump with low-pressure cut-off provides the required flow pressure.",
+   "source": "IPC 2021 Section 606.5"
+  },
+  {
+   "id": "ws-020",
+   "q": "Shower head flow is federally limited in the US to:",
+   "choices": [
+    "2.5 gpm at 80 psi, with WaterSense models at 2.0 gpm or less",
+    "10 gpm",
+    "No limit",
+    "0.1 gpm"
+   ],
+   "answer": 0,
+   "explanation": "Federal law (EPAct 1992) caps shower heads at 2.5 gpm; codes adopt these limits and WaterSense labels efficient models.",
+   "source": "IPC Table 604.4; 42 USC 6295"
+  }
+ ]
+}
