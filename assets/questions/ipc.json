@@ -572,6 +572,344 @@
       "answer": 0,
       "explanation": "Relief valves are set at no more than 210 degrees F and no more than 150 psi or the heater rated pressure, whichever is less.",
       "source": "IPC 2021 Section 504.5 (up.codes/s/relief-valve-approval)"
+    },
+    {
+      "id": "ipc-045",
+      "q": "What is the maximum temperature setting allowed for a water heater temperature relief valve under IPC 504.5?",
+      "choices": [
+        "210°F (99°C)",
+        "180°F (82°C) for residential",
+        "200°F (93°C) for all heaters",
+        "250°F (121°C) at the tank"
+      ],
+      "answer": 0,
+      "explanation": "Section 504.5 limits the temperature setting to not more than 210°F (99°C).",
+      "source": "IPC 2021 Chapter 5, https://up.codes/viewer/colorado/ipc-2021/chapter/5/water-heaters (Section 504.5; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-046",
+      "q": "Under IPC 504.5, the pressure setting of a water heater relief valve may not exceed the manufacturer's rated working pressure or what limit, whichever is less?",
+      "choices": [
+        "125 psi (862 kPa)",
+        "150 psi (1035 kPa)",
+        "100 psi (689 kPa)",
+        "200 psi (1380 kPa)"
+      ],
+      "answer": 1,
+      "explanation": "Section 504.5 caps the pressure setting at the rated working pressure or 150 psi, whichever is less.",
+      "source": "IPC 2021 Chapter 5, https://up.codes/viewer/colorado/ipc-2021/chapter/5/water-heaters (Section 504.5; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-047",
+      "q": "Where must a water heater temperature relief valve be located so it senses the water temperature?",
+      "choices": [
+        "In the bottom 6 inches of tank",
+        "On the cold water inlet piping",
+        "In the top 6 inches of the tank",
+        "Within 12 inches of the drain valve"
+      ],
+      "answer": 2,
+      "explanation": "Section 504.4 requires the temperature relief valve to be actuated by water in the top 6 inches (152 mm) of the tank served.",
+      "source": "IPC 2021 Chapter 5, https://up.codes/viewer/colorado/ipc-2021/chapter/5/water-heaters (Section 504.4; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-048",
+      "q": "What is not permitted between a water heater relief valve and the tank it serves?",
+      "choices": [
+        "A union fitting of any type",
+        "A brass nipple of any length",
+        "A dielectric fitting of any type",
+        "A check valve or a shutoff valve"
+      ],
+      "answer": 3,
+      "explanation": "Section 504.4: there shall not be a check valve or shutoff valve between a relief valve and the heater or tank served.",
+      "source": "IPC 2021 Chapter 5, https://up.codes/viewer/colorado/ipc-2021/chapter/5/water-heaters (Section 504.4; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-049",
+      "q": "Relief valve discharge piping from a water heater may terminate no more than how far above the floor or flood level rim of a waste receptor?",
+      "choices": [
+        "6 inches (152 mm)",
+        "12 inches (305 mm) above it",
+        "18 inches (457 mm) above it",
+        "24 inches (610 mm) above it"
+      ],
+      "answer": 0,
+      "explanation": "Section 504.6 item 10: terminate not more than 6 inches above and not less than two times the pipe diameter above the floor or flood level rim.",
+      "source": "IPC 2021 Chapter 5, https://up.codes/viewer/colorado/ipc-2021/chapter/5/water-heaters (Section 504.6; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-050",
+      "q": "Which end connection is prohibited on relief valve discharge piping under IPC 504.6?",
+      "choices": [
+        "A copper pipe with a soldered joint",
+        "A threaded connection at the end of the pipe",
+        "A full size pipe run to the air gap",
+        "A termination over a floor drain"
+      ],
+      "answer": 1,
+      "explanation": "Section 504.6 item 11: discharge piping shall not have a threaded connection at the end of such piping. Valves and tee fittings are also prohibited.",
+      "source": "IPC 2021 Chapter 5, https://up.codes/viewer/colorado/ipc-2021/chapter/5/water-heaters (Section 504.6; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-051",
+      "q": "A relief valve discharge pipe must discharge through an air gap located where?",
+      "choices": [
+        "In the nearest mechanical room",
+        "At the building sanitary sewer",
+        "In the same room as the water heater",
+        "Within the garage or crawl space"
+      ],
+      "answer": 2,
+      "explanation": "Section 504.6 item 2 requires the air gap to be in the same room as the water heater, and the pipe may not connect directly to the drainage system.",
+      "source": "IPC 2021 Chapter 5, https://up.codes/viewer/colorado/ipc-2021/chapter/5/water-heaters (Section 504.6; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-052",
+      "q": "Which pan material is not permitted beneath a gas-fired water heater under IPC 504.7?",
+      "choices": [
+        "Galvanized steel of 0.0236 in",
+        "Aluminum of 0.0236 in thickness",
+        "Other approved materials",
+        "Plastic"
+      ],
+      "answer": 3,
+      "explanation": "Section 504.7: a plastic pan shall not be installed beneath a gas-fired water heater.",
+      "source": "IPC 2021 Chapter 5, https://up.codes/viewer/colorado/ipc-2021/chapter/5/water-heaters (Section 504.7; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-053",
+      "q": "At what static pressure inside a building does the IPC require a pressure-reducing valve?",
+      "choices": [
+        "Over 80 psi (552 kPa)",
+        "Over 60 psi (414 kPa)",
+        "Over 100 psi (689 kPa)",
+        "Over 125 psi (862 kPa)"
+      ],
+      "answer": 0,
+      "explanation": "Section 604.8: where pressure exceeds 80 psi static, an approved pressure-reducing valve with strainer must reduce it to not more than 80 psi.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 604.8; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-054",
+      "q": "How must a water pressure-reducing valve be designed to behave if the valve fails?",
+      "choices": [
+        "To close and stop all water flow",
+        "To remain open so water keeps flowing",
+        "To bypass flow to the building drain",
+        "To vent excess pressure outdoors"
+      ],
+      "answer": 1,
+      "explanation": "Section 604.8.1: the valve shall be designed to remain open to permit uninterrupted water flow in case of valve failure.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 604.8.1; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-055",
+      "q": "Under IPC 604.9, when must a water-hammer arrestor be installed?",
+      "choices": [
+        "On every fixture supply line",
+        "Only on the water heater inlet",
+        "Where quick-closing valves are used",
+        "Only where pressure exceeds 80 psi"
+      ],
+      "answer": 2,
+      "explanation": "Section 604.9 requires an arrestor where quick-closing valves are utilized, conforming to ASSE 1010.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 604.9; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-056",
+      "q": "Which joint is prohibited for water distribution piping under IPC 605.9?",
+      "choices": [
+        "Brazed joints on copper tube",
+        "Press-connect joints on copper",
+        "Mechanical joints made per directions",
+        "Saddle-type fittings"
+      ],
+      "answer": 3,
+      "explanation": "Section 605.9 prohibits cement or concrete joints, unapproved fittings, solvent-cement joints between different plastics, and saddle-type fittings.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 605.9; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-057",
+      "q": "Joints between copper tubing and galvanized steel pipe must be made with what, per IPC 605.23.1?",
+      "choices": [
+        "A copper-alloy or dielectric fitting or union",
+        "A solvent-cement transition fitting",
+        "A plain brass nipple with no sealant",
+        "Any threaded fitting of either metal"
+      ],
+      "answer": 0,
+      "explanation": "Section 605.23.1 requires a copper-alloy or dielectric fitting or a dielectric union conforming to ASSE 1079.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 605.23.1; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-058",
+      "q": "Where must a full-open valve be installed on a water supply, per IPC 606.1?",
+      "choices": [
+        "On each fixture supply to a lavatory",
+        "On the supply pipe to every water heater",
+        "On each sillcock supply pipe only",
+        "On each gravity tank overflow pipe"
+      ],
+      "answer": 1,
+      "explanation": "Section 606.1 item 8 lists the water supply pipe to every water heater. Fixture and sillcock supplies fall under shutoff valves in Section 606.2.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 606.1; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-059",
+      "q": "Which fixture supplies are exempt from a required shutoff valve in one- and two-family dwellings (IPC 606.2)?",
+      "choices": [
+        "Kitchen sinks and lavatories",
+        "Water closets and bidets",
+        "Bathtubs and showers",
+        "Clothes washer supplies only"
+      ],
+      "answer": 2,
+      "explanation": "Section 606.2 item 1 requires a shutoff on each fixture supply other than bathtubs and showers in one- and two-family residential occupancies.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 606.2; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-060",
+      "q": "What must be provided for all full-open and shutoff valves under IPC 606.3?",
+      "choices": [
+        "A tamper-resistant cover",
+        "A lockable handle on each valve",
+        "A pressure gauge at each valve",
+        "Access"
+      ],
+      "answer": 3,
+      "explanation": "Section 606.3: access shall be provided to all full-open valves and shutoff valves.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 606.3; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-061",
+      "q": "A gravity water supply tank overflow must discharge not less than how far above a roof, floor or open fixture (IPC 606.5.4)?",
+      "choices": [
+        "6 inches (152 mm)",
+        "2 inches (51 mm) above it",
+        "12 inches (305 mm) above it",
+        "24 inches (610 mm) above it"
+      ],
+      "answer": 0,
+      "explanation": "Section 606.5.4 requires the overflow outlet to discharge at a point not less than 6 inches above the roof, floor drain or open water-supplied fixture, with a screen.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 606.5.4; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-062",
+      "q": "Under IPC Table 606.5.4, what overflow pipe diameter is listed for a tank supply of 0 to 50 gpm?",
+      "choices": [
+        "1 inch",
+        "2 inches",
+        "1-1/2 inches",
+        "3 inches"
+      ],
+      "answer": 1,
+      "explanation": "Table 606.5.4 lists 2 inches for 0 to 50 gpm and 2-1/2 inches for 50 to 150 gpm.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section Table 606.5.4; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-063",
+      "q": "A completed section of the water supply system is tested under which IPC section, per 606.6?",
+      "choices": [
+        "Section 305",
+        "Section 705",
+        "Section 312",
+        "Section 1002"
+      ],
+      "answer": 2,
+      "explanation": "Section 606.6: the system or portion completed shall be tested in accordance with Section 312.",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 606.6; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-064",
+      "q": "Tempered water limiting devices under IPC 607.1.2 must be set to not more than what temperature?",
+      "choices": [
+        "100°F (38°C)",
+        "120°F (49°C)",
+        "140°F (60°C)",
+        "110°F (43°C)"
+      ],
+      "answer": 3,
+      "explanation": "Section 607.1.2 item 1: a limiting device conforming to ASSE 1070 set to not greater than 110°F (43°C).",
+      "source": "IPC 2021 Chapter 6, https://up.codes/viewer/colorado/ipc-2021/chapter/6/water-supply-and-distribution (Section 607.1.2; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-065",
+      "q": "What is the vertical distance limit from a fixture outlet to the trap weir under IPC 1002.1?",
+      "choices": [
+        "24 inches (610 mm)",
+        "12 inches (305 mm)",
+        "18 inches (457 mm)",
+        "36 inches (914 mm)"
+      ],
+      "answer": 0,
+      "explanation": "Section 1002.1: the vertical distance shall not exceed 24 inches and the horizontal distance shall not exceed 30 inches.",
+      "source": "IPC 2021 Chapter 10, https://up.codes/viewer/texas/ipc-2021/chapter/10/traps-interceptors-and-separators (Section 1002.1; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-066",
+      "q": "What is the maximum horizontal distance from the fixture outlet centerline to the trap inlet centerline (IPC 1002.1)?",
+      "choices": [
+        "24 inches (610 mm)",
+        "30 inches (762 mm)",
+        "36 inches (914 mm)",
+        "48 inches (1219 mm)"
+      ],
+      "answer": 1,
+      "explanation": "Section 1002.1 sets 30 inches horizontally and 24 inches vertically.",
+      "source": "IPC 2021 Chapter 10, https://up.codes/viewer/texas/ipc-2021/chapter/10/traps-interceptors-and-separators (Section 1002.1; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-067",
+      "q": "What liquid seal depth range does IPC 1002.4 require for a fixture trap?",
+      "choices": [
+        "Not less than 1 inch nor more than 3 inches",
+        "Not less than 3 inches nor more than 6 inches",
+        "Not less than 2 inches nor more than 4 inches",
+        "Not less than 2 inches with no maximum"
+      ],
+      "answer": 2,
+      "explanation": "Section 1002.4: each fixture trap shall have a liquid seal of not less than 2 inches (51 mm) and not more than 4 inches (102 mm).",
+      "source": "IPC 2021 Chapter 10, https://up.codes/viewer/texas/ipc-2021/chapter/10/traps-interceptors-and-separators (Section 1002.4; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-068",
+      "q": "Which of these traps is prohibited under IPC 1002.3?",
+      "choices": [
+        "A P trap with slip joints",
+        "A running trap in a fixture drain",
+        "A trap integral with a fixture",
+        "An S trap"
+      ],
+      "answer": 3,
+      "explanation": "Section 1002.3 prohibits S traps, bell traps, crown-vented traps, drum traps (with exceptions), and traps that depend on moving parts.",
+      "source": "IPC 2021 Chapter 10, https://up.codes/viewer/texas/ipc-2021/chapter/10/traps-interceptors-and-separators (Section 1002.3; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-069",
+      "q": "What does IPC 1002.6 say about building (house) traps?",
+      "choices": [
+        "They are prohibited",
+        "They are required on every sewer",
+        "They are required only in cold climates",
+        "They are allowed with a cleanout"
+      ],
+      "answer": 0,
+      "explanation": "Section 1002.6: building (house) traps shall be prohibited.",
+      "source": "IPC 2021 Chapter 10, https://up.codes/viewer/texas/ipc-2021/chapter/10/traps-interceptors-and-separators (Section 1002.6; verify against your adopted edition)"
+    },
+    {
+      "id": "ipc-070",
+      "q": "Which device standard applies to a potable water-supplied trap seal primer valve (IPC 1002.4.1.1)?",
+      "choices": [
+        "ASSE 1010",
+        "ASSE 1018",
+        "ASSE 1003",
+        "ASSE 1070"
+      ],
+      "answer": 1,
+      "explanation": "Section 1002.4.1.1: water-supplied trap seal primer valves shall conform to ASSE 1018.",
+      "source": "IPC 2021 Chapter 10, https://up.codes/viewer/texas/ipc-2021/chapter/10/traps-interceptors-and-separators (Section 1002.4.1.1; verify against your adopted edition)"
     }
   ]
 }
