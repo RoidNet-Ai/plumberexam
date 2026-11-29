@@ -1,10 +1,12 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
+import '../quiz/session.dart';
 
 class StatsPage extends ConsumerWidget {
   const StatsPage({super.key});
@@ -46,6 +48,7 @@ class StatsPage extends ConsumerWidget {
               ),
             ],
           ),
+          _WeakestCard(cats: cats, progress: progress),
           const SizedBox(height: 16),
           Text(context.tr('statsByCategory'),
               style: Theme.of(context).textTheme.titleMedium),
@@ -132,6 +135,72 @@ class _CategoryStatTile extends ConsumerWidget {
               value: acc,
               minHeight: 6,
               borderRadius: BorderRadius.circular(3),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _WeakestCard extends ConsumerWidget {
+  const _WeakestCard({required this.cats, required this.progress});
+  final List<QuizCategory> cats;
+  final ProgressData progress;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    QuizCategory? worst;
+    List<Question> worstQs = const [];
+    var worstAcc = 2.0;
+    for (final c in cats) {
+      final qs = ref.watch(categoryQuestionsProvider(c.id)).value ?? const [];
+      var attempts = 0;
+      var correct = 0;
+      for (final q in qs) {
+        attempts += progress.attempts[q.id] ?? 0;
+        correct += progress.correct[q.id] ?? 0;
+      }
+      if (attempts == 0) continue;
+      final acc = correct / attempts;
+      if (acc < worstAcc) {
+        worstAcc = acc;
+        worst = c;
+        worstQs = qs;
+      }
+    }
+    final w = worst;
+    if (w == null) return const SizedBox.shrink();
+    final missed = worstQs.where((q) => progress.missed.contains(q.id)).toList();
+    final pool = missed.isNotEmpty ? missed : worstQs;
+    final title = context.cat(w.id, w.title);
+    return Card(
+      color: Theme.of(context).colorScheme.secondaryContainer,
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(context.tr('statsWeakestTitle'),
+                style: Theme.of(context).textTheme.titleMedium),
+            const SizedBox(height: 4),
+            Text('${context.tr('statsWeakestBody')}$title (${(worstAcc * 100).round()}%)'),
+            const SizedBox(height: 12),
+            FilledButton.icon(
+              icon: const Icon(Icons.fitness_center),
+              label: Text(context.tr('statsPracticeNow')),
+              onPressed: () {
+                ref.read(progressProvider.notifier).setLastCategory(w.id);
+                context.push(
+                  '/quiz',
+                  extra: QuizConfig(
+                    title: title,
+                    questions: List.of(pool)..shuffle(),
+                    mode: QuizMode.practice,
+                    categoryId: w.id,
+                  ),
+                );
+              },
             ),
           ],
         ),
