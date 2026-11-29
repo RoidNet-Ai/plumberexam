@@ -5,12 +5,12 @@
    "id": "pm-001",
    "q": "A 3 inch drain runs 40 feet at 1/4 inch per foot. What is the total fall?",
    "choices": [
-    "10 inches",
     "4 inches",
+    "10 inches",
     "40 inches",
     "1 inch"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Fall = length x slope: 40 ft x 0.25 in/ft = 10 inches. Grade math appears on every journeyman exam.",
    "source": "Standard trade math for plumbing codes"
   },
@@ -18,12 +18,12 @@
    "id": "pm-002",
    "q": "The volume of a cylindrical tank (in cubic inches) is found by:",
    "choices": [
+    "Pi x radius squared x height",
     "Diameter x height",
     "2 x pi x radius",
-    "Length x width",
-    "Pi x radius squared x height"
+    "Length x width"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "V = pi r^2 h. Converting cubic inches to gallons uses 231 cubic inches per gallon - a classic exam calculation.",
    "source": "Standard trade math"
   },
@@ -57,12 +57,12 @@
    "id": "pm-005",
    "q": "When cutting threads on steel pipe, the purpose of cutting oil is to:",
    "choices": [
-    "Add weight",
     "Cool and lubricate the dies for clean threads and longer die life",
+    "Add weight",
     "Color the pipe",
     "Nothing"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Dry threading tears metal and overheats dies; generous cutting oil gives full, sharp threads that seal.",
    "source": "Trade practice (pipe threading)"
   },
@@ -83,14 +83,14 @@
    "id": "pm-007",
    "q": "Purple pipe universally identifies:",
    "choices": [
-    "Reclaimed/nonpotable water systems",
     "Gas",
     "Potable hot water",
+    "Reclaimed/nonpotable water systems",
     "Electrical conduit"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Reclaimed water distribution uses purple pipe and labeling so nonpotable lines are never confused with drinking water.",
-   "source": "IPC 2021 Chapter 13; IAPMO guidance"
+   "source": "IPC 2021 Chapter 13; IAPMO guidance (verify adopted edition)"
   },
   {
    "id": "pm-008",
@@ -98,10 +98,10 @@
    "choices": [
     "Remove smoke detectors permanently",
     "Work with your eyes closed",
-    "Have a fire extinguisher at hand, protect combustibles, and follow hot-work permit rules",
-    "Nothing special"
+    "Nothing special",
+    "Have a fire extinguisher at hand, protect combustibles, and follow hot-work permit rules"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Torch work is hot work: shield combustibles, keep an extinguisher ready and watch the area afterward for smoldering.",
    "source": "NFPA 51B hot work practice"
   },
@@ -122,12 +122,12 @@
    "id": "pm-010",
    "q": "Trench safety for plumbing excavation requires protection (shoring, shielding or sloping) at depths of:",
    "choices": [
+    "5 feet or more (4 feet under OSHA where a hazard exists), or less if soil conditions demand",
     "20 feet only",
     "Never",
-    "5 feet or more (4 feet under OSHA where a hazard exists), or less if soil conditions demand",
     "1 foot"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "OSHA 1926 Subpart P requires protective systems in trenches 5 feet deep or more unless in stable rock, and a competent person inspection daily.",
    "source": "OSHA 29 CFR 1926.651-.652"
   },
@@ -135,12 +135,12 @@
    "id": "pm-011",
    "q": "A plumbing riser diagram shows:",
    "choices": [
-    "A vertical schematic of the DWV and supply systems with pipe sizes and fixture connections",
     "The site plan",
+    "A vertical schematic of the DWV and supply systems with pipe sizes and fixture connections",
     "The electrical panel",
     "Roof framing"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Riser diagrams communicate stack, vent and supply layouts for plan review and field installation.",
    "source": "Trade documentation practice"
   },
@@ -161,27 +161,27 @@
    "id": "pm-013",
    "q": "A septic system's two main parts are:",
    "choices": [
+    "The septic tank (settling/treatment) and the disposal field (soil absorption)",
     "Two pumps",
     "A meter and a vent",
-    "The septic tank (settling/treatment) and the disposal field (soil absorption)",
     "A filter and a faucet"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Solids settle in the tank while effluent flows to the drain field for soil treatment; both must be sized to the soil and load.",
-   "source": "IPC 2021 Chapter 10; state onsite sewage rules"
+   "source": "IPC 2021 Chapter 10; state onsite sewage rules (verify adopted edition)"
   },
   {
    "id": "pm-014",
    "q": "CPVC differs from PVC in that CPVC:",
    "choices": [
-    "Is chlorinated for higher temperature rating, so it is listed for hot and cold water distribution",
     "Is only for gas",
     "Cannot carry water",
+    "Is chlorinated for higher temperature rating, so it is listed for hot and cold water distribution",
     "Is metal"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "CPVC (cream/tan, ASTM F441/D2846) is rated to about 180F and approved for water distribution; PVC DWV is drainage-only.",
-   "source": "IPC Tables 605.3 and 702; ASTM standards"
+   "source": "IPC Tables 605.3 and 702; ASTM standards (verify adopted edition)"
   },
   {
    "id": "pm-015",
@@ -189,10 +189,10 @@
    "choices": [
     "Normal behavior always",
     "Too much pipe",
-    "The gauge is decorative",
-    "A leak or a temperature change - investigate joints before assuming temperature is the cause"
+    "A leak or a temperature change - investigate joints before assuming temperature is the cause",
+    "The gauge is decorative"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Temperature shifts move readings slightly, but sustained loss means a leak; locate and repair before concealment.",
    "source": "Trade practice; IPC Section 312"
   },
@@ -207,20 +207,20 @@
    ],
    "answer": 1,
    "explanation": "Double fixture fittings must suit the flow direction; Table 706.3 governs which double patterns are allowed.",
-   "source": "IPC 2021 Table 706.3"
+   "source": "IPC 2021 Table 706.3 (verify adopted edition)"
   },
   {
    "id": "pm-017",
    "q": "The uniform plumbing exam often asks about a wye and 1/8 bend combination because together they form:",
    "choices": [
     "A cross connection",
-    "A long-sweep 90 for vertical-to-horizontal drainage changes",
     "A gas valve",
-    "A vent cap"
+    "A vent cap",
+    "A long-sweep 90 for vertical-to-horizontal drainage changes"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A wye plus eighth bend approximates a long sweep, satisfying fitting-pattern rules for drainage direction changes.",
-   "source": "IPC 2021 Table 706.3 notes"
+   "source": "IPC 2021 Table 706.3 notes (verify adopted edition)"
   },
   {
    "id": "pm-018",
@@ -239,14 +239,14 @@
    "id": "pm-019",
    "q": "A plumbing inspector's approval of the rough-in allows you to:",
    "choices": [
+    "Conceal the piping and proceed to finish work",
     "Skip the final",
     "Remove all cleanouts",
-    "Conceal the piping and proceed to finish work",
     "Stop testing"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Rough-in inspection (with passing tests) authorizes covering the work; the final inspection still checks fixtures and operation.",
-   "source": "IPC 2021 Section 107"
+   "source": "IPC 2021 Section 107 (verify adopted edition)"
   },
   {
    "id": "pm-020",
@@ -254,12 +254,194 @@
    "choices": [
     "The top of the manhole",
     "The roof height",
-    "Street level",
-    "The elevation of the lowest inside surface of the pipe, used to set grades"
+    "The elevation of the lowest inside surface of the pipe, used to set grades",
+    "Street level"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Invert elevations drive excavation depths and slopes between manholes and the building connection.",
    "source": "Trade documentation practice"
+  },
+  {
+   "id": "pm-021",
+   "q": "A 22.5 degree offset has a travel multiplier of about:",
+   "choices": [
+    "1.414",
+    "2.613 times the offset",
+    "1.155",
+    "5.126"
+   ],
+   "answer": 1,
+   "explanation": "For 22.5 degrees, travel = offset x 2.613.",
+   "source": "Standard trade math"
+  },
+  {
+   "id": "pm-022",
+   "q": "A 60 degree offset has a travel multiplier of about:",
+   "choices": [
+    "2.0",
+    "1.414",
+    "2.613",
+    "1.155 times the offset"
+   ],
+   "answer": 3,
+   "explanation": "Travel = offset / sin(60 degrees) = offset x 1.155.",
+   "source": "Standard trade math"
+  },
+  {
+   "id": "pm-023",
+   "q": "A 30 degree offset has a travel multiplier of:",
+   "choices": [
+    "1.155",
+    "1.414",
+    "2.0 times the offset",
+    "5.0"
+   ],
+   "answer": 2,
+   "explanation": "Travel = offset / sin(30 degrees) = offset x 2.",
+   "source": "Standard trade math"
+  },
+  {
+   "id": "pm-024",
+   "q": "To convert a slope of 1/4 inch per foot to percent grade:",
+   "choices": [
+    "About 2.1 percent",
+    "10 percent",
+    "0.25 percent",
+    "25 percent"
+   ],
+   "answer": 0,
+   "explanation": "1/4 inch / 12 inches = 0.0208 = 2.08 percent.",
+   "source": "Trade math"
+  },
+  {
+   "id": "pm-025",
+   "q": "A water pipe loses 10 psi through friction at a given flow. Starting at 60 psi static the residual is about:",
+   "choices": [
+    "70 psi",
+    "6 psi",
+    "600 psi",
+    "50 psi"
+   ],
+   "answer": 3,
+   "explanation": "Residual pressure is static pressure minus friction loss.",
+   "source": "Trade math"
+  },
+  {
+   "id": "pm-026",
+   "q": "Before starting a pressure test on a new water line you should:",
+   "choices": [
+    "Open all faucets",
+    "Isolate water heaters, meters and devices not rated for the test pressure",
+    "Remove the test gauge",
+    "Only test overnight"
+   ],
+   "answer": 1,
+   "explanation": "Equipment not rated for test pressure can be damaged.",
+   "source": "IPC 2021 Section 312.5 (verify adopted edition)"
+  },
+  {
+   "id": "pm-027",
+   "q": "An expansion tank on a closed water heater system is needed because:",
+   "choices": [
+    "Water gets lighter",
+    "Heated water expands and has nowhere to go",
+    "Water becomes acidic",
+    "The tank gets noisy"
+   ],
+   "answer": 1,
+   "explanation": "Without room for expansion pressure rises and the T&P valve may open.",
+   "source": "IPC 2021 Section 607.3.2 (verify adopted edition)"
+  },
+  {
+   "id": "pm-028",
+   "q": "A plumber working in a confined space such as a manhole should:",
+   "choices": [
+    "Test the air, ventilate and have a standby person",
+    "Work alone",
+    "Skip air testing",
+    "Hold the breath"
+   ],
+   "answer": 0,
+   "explanation": "Confined spaces can be oxygen-deficient or toxic.",
+   "source": "OSHA 29 CFR 1910.146"
+  },
+  {
+   "id": "pm-029",
+   "q": "The standard color for hot-water lines on many job drawings is:",
+   "choices": [
+    "Blue",
+    "Green",
+    "Red",
+    "Purple"
+   ],
+   "answer": 2,
+   "explanation": "Red is hot; blue is cold; purple is reclaimed. Check local standards.",
+   "source": "Trade drawing conventions"
+  },
+  {
+   "id": "pm-030",
+   "q": "Cast iron no-hub clamp bolts are tightened to a torque of about:",
+   "choices": [
+    "5 inch-pounds",
+    "600 inch-pounds",
+    "6,000 inch-pounds",
+    "60 inch-pounds with a torque wrench for standard couplings"
+   ],
+   "answer": 3,
+   "explanation": "CISPI-style couplings use 60 inch-pounds unless the manufacturer says otherwise.",
+   "source": "CISPI 310; manufacturer instructions"
+  },
+  {
+   "id": "pm-031",
+   "q": "The proper way to cut copper tube is with:",
+   "choices": [
+    "A hacksaw only",
+    "A tube cutter or fine-tooth saw, then ream and deburr",
+    "A torch",
+    "Snips"
+   ],
+   "answer": 1,
+   "explanation": "A clean square cut and reamed edges make better joints and less turbulence.",
+   "source": "Trade practice; ASTM B88"
+  },
+  {
+   "id": "pm-032",
+   "q": "A fixture that drains slowly with gurgling often indicates:",
+   "choices": [
+    "A venting problem or partial blockage",
+    "Perfect operation",
+    "Too high water pressure",
+    "A bad meter"
+   ],
+   "answer": 0,
+   "explanation": "Gurgling signals air struggling to enter the drain.",
+   "source": "Trade troubleshooting"
+  },
+  {
+   "id": "pm-033",
+   "q": "A GFCI is required near sinks because:",
+   "choices": [
+    "Sinks need power",
+    "Pipes conduct gas",
+    "It saves water",
+    "Water and electricity make shock risk high"
+   ],
+   "answer": 3,
+   "explanation": "GFCI protection cuts power in milliseconds on ground faults.",
+   "source": "NFPA 70 Section 210.8"
+  },
+  {
+   "id": "pm-034",
+   "q": "A full-open ball valve is preferred on water lines because it:",
+   "choices": [
+    "Reduces pressure",
+    "Stops hammer",
+    "Has low flow restriction and a quick quarter-turn",
+    "Cannot leak"
+   ],
+   "answer": 2,
+   "explanation": "Ball valves operate with a quarter turn and offer little friction loss.",
+   "source": "Trade practice"
   }
  ]
 }

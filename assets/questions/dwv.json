@@ -12,7 +12,7 @@
    ],
    "answer": 1,
    "explanation": "The DWV system removes sewage and grey water and vents sewer gas while admitting air so traps keep their seals.",
-   "source": "IPC 2021 Chapter 7 / UPC 2021 Chapter 7"
+   "source": "IPC 2021 Chapter 7 / UPC 2021 Chapter 7 (verify adopted edition)"
   },
   {
    "id": "dwv-002",
@@ -38,7 +38,7 @@
    ],
    "answer": 3,
    "explanation": "Table 706.3 requires long-sweep or combination patterns for changes from vertical to horizontal so solids do not stall at the turn.",
-   "source": "IPC 2021 Table 706.3"
+   "source": "IPC 2021 Table 706.3 (verify adopted edition)"
   },
   {
    "id": "dwv-004",
@@ -51,7 +51,7 @@
    ],
    "answer": 2,
    "explanation": "The stack vent continues the stack upward through the roof, venting the highest fixtures it serves.",
-   "source": "IPC 2021 Section 202 and 905"
+   "source": "IPC 2021 Section 202 and 905 (verify adopted edition)"
   },
   {
    "id": "dwv-005",
@@ -64,7 +64,7 @@
    ],
    "answer": 2,
    "explanation": "Vents admit and release air, preventing negative pressure (siphonage) and positive pressure (back pressure) from breaking trap seals.",
-   "source": "IPC 2021 Chapter 9"
+   "source": "IPC 2021 Chapter 9 (verify adopted edition)"
   },
   {
    "id": "dwv-006",
@@ -77,7 +77,7 @@
    ],
    "answer": 1,
    "explanation": "IPC Table 710.1(1): a 3 inch horizontal branch at 1/4 inch per foot carries up to 42 DFU; a building drain at 1/8 inch carries less.",
-   "source": "IPC 2021 Table 710.1(1)"
+   "source": "IPC 2021 Table 710.1(1) (verify adopted edition)"
   },
   {
    "id": "dwv-007",
@@ -90,7 +90,7 @@
    ],
    "answer": 0,
    "explanation": "Not all fixtures run at once; DFU values encode typical discharge rate and frequency so sizing reflects realistic peak loads.",
-   "source": "IPC 2021 Section 709"
+   "source": "IPC 2021 Section 709 (verify adopted edition)"
   },
   {
    "id": "dwv-008",
@@ -103,7 +103,7 @@
    ],
    "answer": 3,
    "explanation": "Section 711 restricts connections near stack bases and offsets where suds pressure builds; fittings and distances keep foam away from lower traps.",
-   "source": "IPC 2021 Section 711"
+   "source": "IPC 2021 Section 711 (verify adopted edition)"
   },
   {
    "id": "dwv-009",
@@ -116,7 +116,7 @@
    ],
    "answer": 3,
    "explanation": "An individual vent protects one fixture trap and connects between the trap and its connection to the drain, rising to the vent system.",
-   "source": "IPC 2021 Section 907"
+   "source": "IPC 2021 Section 907 (verify adopted edition)"
   },
   {
    "id": "dwv-010",
@@ -129,7 +129,7 @@
    ],
    "answer": 1,
    "explanation": "A common vent serves two fixtures whose drains connect at the same level, like back-to-back sinks on a double sanitary tee.",
-   "source": "IPC 2021 Section 908"
+   "source": "IPC 2021 Section 908 (verify adopted edition)"
   },
   {
    "id": "dwv-011",
@@ -155,7 +155,7 @@
    ],
    "answer": 0,
    "explanation": "Vents are sloped so condensation and moisture drain back; trapped vent sections block airflow.",
-   "source": "IPC 2021 Section 904.1"
+   "source": "IPC 2021 Section 904.1 (verify adopted edition)"
   },
   {
    "id": "dwv-013",
@@ -168,7 +168,7 @@
    ],
    "answer": 3,
    "explanation": "Table 706.3 limits short-pattern fittings: horizontal-to-horizontal changes use wyes, long sweeps or combinations, not sanitary tees on their backs.",
-   "source": "IPC 2021 Table 706.3"
+   "source": "IPC 2021 Table 706.3 (verify adopted edition)"
   },
   {
    "id": "dwv-014",
@@ -181,7 +181,7 @@
    ],
    "answer": 2,
    "explanation": "Floor drains subject to seal evaporation need trap primers or listed trap seal devices so sewer gas cannot enter.",
-   "source": "IPC 2021 Section 1002.4"
+   "source": "IPC 2021 Section 1002.4 (verify adopted edition)"
   },
   {
    "id": "dwv-015",
@@ -207,7 +207,7 @@
    ],
    "answer": 0,
    "explanation": "The building drain ends and the building sewer begins at the code-defined distance outside the building wall, running to the public main or septic system.",
-   "source": "IPC 2021 Section 202"
+   "source": "IPC 2021 Section 202 (verify adopted edition)"
   },
   {
    "id": "dwv-017",
@@ -220,7 +220,7 @@
    ],
    "answer": 0,
    "explanation": "Section 312 requires a 10-foot head water test or 5 psi air test on new DWV work, held for 15 minutes with no leaks.",
-   "source": "IPC 2021 Section 312"
+   "source": "IPC 2021 Section 312 (verify adopted edition)"
   },
   {
    "id": "dwv-018",
@@ -233,7 +233,7 @@
    ],
    "answer": 1,
    "explanation": "Corrosion resistance drives material approvals in Table 702; listed plastics, cast iron and copper DWV dominate buried work.",
-   "source": "IPC 2021 Table 702"
+   "source": "IPC 2021 Table 702 (verify adopted edition)"
   },
   {
    "id": "dwv-019",
@@ -246,7 +246,7 @@
    ],
    "answer": 3,
    "explanation": "Section 910 lets one circuit vent protect a battery of fixtures on a horizontal branch, with relief vents for long runs.",
-   "source": "IPC 2021 Section 910"
+   "source": "IPC 2021 Section 910 (verify adopted edition)"
   },
   {
    "id": "dwv-020",
@@ -259,7 +259,163 @@
    ],
    "answer": 2,
    "explanation": "Trap arm length and slope are measured from the trap weir to the vent opening; it anchors the venting geometry rules.",
-   "source": "IPC 2021 Section 202; UPC definitions"
+   "source": "IPC 2021 Section 202; UPC definitions (verify adopted edition)"
+  },
+  {
+   "id": "dwv-021",
+   "q": "What minimum slope is required for horizontal drainage pipe 3 inches to 6 inches in diameter under the IPC?",
+   "choices": [
+    "1/2 inch per foot",
+    "1/16 inch per foot",
+    "1/32 inch per foot",
+    "1/8 inch per foot"
+   ],
+   "answer": 3,
+   "explanation": "Pipes 2-1/2 inches and smaller need 1/4 inch per foot; 3 to 6 inches need 1/8; 8 inches and larger need 1/16.",
+   "source": "IPC 2021 Table 704.1 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-022",
+   "q": "What is the minimum slope for a 2 inch horizontal drain?",
+   "choices": [
+    "1/8 inch per foot",
+    "1/4 inch per foot",
+    "1/16 inch per foot",
+    "1/2 inch per foot"
+   ],
+   "answer": 1,
+   "explanation": "Small drains need more slope to keep solids moving.",
+   "source": "IPC 2021 Table 704.1 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-023",
+   "q": "A drainage water test requires a head of water of at least:",
+   "choices": [
+    "2 feet",
+    "5 feet",
+    "10 feet",
+    "25 feet"
+   ],
+   "answer": 2,
+   "explanation": "A water test fills the system to a 10-foot head, or to the top of the highest vent, and holds for 15 minutes.",
+   "source": "IPC 2021 Section 312.2 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-024",
+   "q": "An air test of a DWV system is performed at:",
+   "choices": [
+    "5 psi for 15 minutes",
+    "50 psi for 1 minute",
+    "1 psi for 5 minutes",
+    "100 psi for 15 minutes"
+   ],
+   "answer": 0,
+   "explanation": "A 5 psi air test with no pressure loss for 15 minutes shows the system is tight.",
+   "source": "IPC 2021 Section 312.3 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-025",
+   "q": "What is the maximum support spacing for horizontal PVC drain pipe?",
+   "choices": [
+    "10 feet",
+    "6 feet",
+    "4 feet",
+    "15 feet"
+   ],
+   "answer": 2,
+   "explanation": "Plastic pipe sags more than metal, so it needs closer support.",
+   "source": "IPC 2021 Table 308.5 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-026",
+   "q": "Horizontal cast iron soil pipe is supported at intervals of:",
+   "choices": [
+    "Every 5 feet, or every 10 feet when 10-foot lengths are used",
+    "Every 2 feet",
+    "Every 20 feet",
+    "Every 15 feet"
+   ],
+   "answer": 0,
+   "explanation": "Support is also required at each joint on hubless pipe per the manufacturer.",
+   "source": "IPC 2021 Table 308.5; CISPI 310 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-027",
+   "q": "Cleanouts on a 6 inch drain must be:",
+   "choices": [
+    "1 inch",
+    "2 inches",
+    "Always 6 inches",
+    "At least 4 inches in size"
+   ],
+   "answer": 3,
+   "explanation": "Cleanouts match the pipe size up to 4 inches; larger pipes use 4 inch cleanouts.",
+   "source": "IPC 2021 Section 708.7 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-028",
+   "q": "How far must a vent terminate above a roof that is used only for weather protection?",
+   "choices": [
+    "1 inch",
+    "At least 6 inches",
+    "12 inches",
+    "10 feet"
+   ],
+   "answer": 1,
+   "explanation": "Terminating 6 inches above the roof keeps the vent open above normal debris.",
+   "source": "IPC 2021 Section 905.3 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-029",
+   "q": "A vent terminal must be at least how far from an air intake or openable window, unless it is above it?",
+   "choices": [
+    "1 foot",
+    "2 feet",
+    "25 feet",
+    "10 feet horizontally or 3 feet above the opening"
+   ],
+   "answer": 3,
+   "explanation": "This keeps sewer gas out of the building.",
+   "source": "IPC 2021 Section 904.5; UPC 906.2 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-030",
+   "q": "A cleanout is generally required:",
+   "choices": [
+    "Only at the meter",
+    "At each change of direction greater than 45 degrees and at the base of each stack",
+    "At every fixture",
+    "Only on vents"
+   ],
+   "answer": 1,
+   "explanation": "Cleanouts give access to clear stoppages in the drain.",
+   "source": "IPC 2021 Section 708 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-031",
+   "q": "A wye fitting used for a horizontal-to-horizontal change of direction:",
+   "choices": [
+    "Gives a smooth path for flow and is allowed in drainage",
+    "Is prohibited",
+    "Is used only on vents",
+    "Is only for supply"
+   ],
+   "answer": 0,
+   "explanation": "Wyes and long-sweep bends are the preferred drainage fittings.",
+   "source": "IPC 2021 Table 706.3 (verify adopted edition)"
+  },
+  {
+   "id": "dwv-032",
+   "q": "The vertical drop of a 40-foot run of drain at 1/4 inch per foot is:",
+   "choices": [
+    "4 inches",
+    "20 inches",
+    "10 inches",
+    "40 inches"
+   ],
+   "answer": 2,
+   "explanation": "40 ft x 1/4 inch = 10 inches.",
+   "source": "Trade math; IPC 2021 Table 704.1"
   }
  ]
 }

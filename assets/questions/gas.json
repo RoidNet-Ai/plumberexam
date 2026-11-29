@@ -7,25 +7,25 @@
    "choices": [
     "The color of the appliance",
     "The age of the building",
-    "Random choice",
-    "The longest-length method: total connected BTU/h demand and the longest run from the meter"
+    "The longest-length method: total connected BTU/h demand and the longest run from the meter",
+    "Random choice"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "IFGC/UPC Chapter 12 tables give capacities in cubic feet per hour or BTU/h for each pipe size at the longest developed length.",
-   "source": "IFGC 2021 Chapter 4 sizing tables"
+   "source": "IFGC 2021 Chapter 4 sizing tables (verify adopted edition)"
   },
   {
    "id": "gas-002",
    "q": "One therm of natural gas equals approximately:",
    "choices": [
-    "1,000 BTU",
     "100,000 BTU",
+    "1,000 BTU",
     "1,000,000 BTU",
     "10 BTU"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Gas is billed in therms: one therm is 100,000 BTU, roughly 100 cubic feet of natural gas at typical heating value.",
-   "source": "IFGC 2021 definitions; utility billing standards"
+   "source": "IFGC 2021 definitions; utility billing standards (verify adopted edition)"
   },
   {
    "id": "gas-003",
@@ -33,25 +33,25 @@
    "choices": [
     "100 psi",
     "50 psi",
-    "7 inches water column (about 1/4 psi)",
-    "0.01 psi"
+    "0.01 psi",
+    "7 inches water column (about 1/4 psi)"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Low-pressure systems run around 5-14 inches water column; 7 in. w.c. is the common design pressure with appliance regulators at 3.5 in. w.c. manifold pressure.",
-   "source": "IFGC 2021 Section 402"
+   "source": "IFGC 2021 Section 402 (verify adopted edition)"
   },
   {
    "id": "gas-004",
    "q": "A sediment trap (drip leg) on gas piping is installed:",
    "choices": [
-    "At the bottom of a vertical drop to an appliance to catch debris and moisture before the valve",
     "On the roof",
+    "At the bottom of a vertical drop to an appliance to catch debris and moisture before the valve",
     "Only on water heaters outdoors",
     "Never used"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "IFGC Section 407 requires a sediment trap downstream of the shutoff, as close as practical to the appliance inlet, where not incorporated in the appliance.",
-   "source": "IFGC 2021 Section 407"
+   "source": "IFGC 2021 Section 407 (verify adopted edition)"
   },
   {
    "id": "gas-005",
@@ -64,20 +64,20 @@
    ],
    "answer": 2,
    "explanation": "Direct bonding of CSST systems with a minimum 6 AWG conductor reduces arc-through risk from lightning; listed protective plates shield concealed runs.",
-   "source": "IFGC 2021 Section 310.1.1; manufacturer instructions"
+   "source": "IFGC 2021 Section 310.1.1; manufacturer instructions (verify adopted edition)"
   },
   {
    "id": "gas-006",
    "q": "Gas piping installed under a building slab is:",
    "choices": [
-    "Generally prohibited inside buildings except vented conduit methods; underground lines must be outside or in approved casing",
     "Always fine",
+    "Generally prohibited inside buildings except vented conduit methods; underground lines must be outside or in approved casing",
     "Required",
     "Done with garden hose"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "IFGC Section 404 restricts gas piping under buildings; underground piping runs outside the foundation or inside a ventilated conduit.",
-   "source": "IFGC 2021 Section 404"
+   "source": "IFGC 2021 Section 404 (verify adopted edition)"
   },
   {
    "id": "gas-007",
@@ -90,33 +90,33 @@
    ],
    "answer": 3,
    "explanation": "IFGC Section 406 requires an air test at least 1.5 times maximum working pressure, minimum 3 psig, held long enough to detect leaks (10 minutes typical per size/length).",
-   "source": "IFGC 2021 Section 406.4"
+   "source": "IFGC 2021 Section 406.4 (verify adopted edition)"
   },
   {
    "id": "gas-008",
    "q": "An appliance shutoff valve for gas must be located:",
    "choices": [
-    "On the roof",
     "In the same room, within 6 feet of the appliance and upstream of the union/connector",
+    "On the roof",
     "In another building",
     "Buried"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "IFGC Section 409 places the shutoff in the same room, accessible, within 6 feet of the appliance.",
-   "source": "IFGC 2021 Section 409.5"
+   "source": "IFGC 2021 Section 409.5 (verify adopted edition)"
   },
   {
    "id": "gas-009",
    "q": "Flexible gas connectors may NOT:",
    "choices": [
+    "Pass through walls, floors or ceilings, or be concealed - they connect in the open only",
     "Connect to a range in the open",
     "Be listed",
-    "Be yellow",
-    "Pass through walls, floors or ceilings, or be concealed - they connect in the open only"
+    "Be yellow"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Listed appliance connectors serve a single appliance in the same room, exposed; they never substitute for piping through construction.",
-   "source": "IFGC 2021 Section 411.1"
+   "source": "IFGC 2021 Section 411.1 (verify adopted edition)"
   },
   {
    "id": "gas-010",
@@ -129,20 +129,20 @@
    ],
    "answer": 1,
    "explanation": "Double-wall Type B vents handle the flue gases of listed gas appliances; clearances to combustibles are typically 1 inch.",
-   "source": "IFGC 2021 Chapter 5"
+   "source": "IFGC 2021 Chapter 5 (verify adopted edition)"
   },
   {
    "id": "gas-011",
    "q": "Combustion air for a gas appliance in a confined space must come from:",
    "choices": [
-    "Openings to adjacent spaces or outdoors sized per code (e.g. 1 square inch per 4,000 BTU/h for vertical ducts)",
     "Nowhere - sealed rooms are fine",
     "A fish tank",
+    "Openings to adjacent spaces or outdoors sized per code (e.g. 1 square inch per 4,000 BTU/h for vertical ducts)",
     "The drain system"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Chapter 3 sizes combustion air openings; starved appliances produce carbon monoxide. Direct-vent appliances take air from outside.",
-   "source": "IFGC 2021 Chapter 3"
+   "source": "IFGC 2021 Chapter 3 (verify adopted edition)"
   },
   {
    "id": "gas-012",
@@ -150,10 +150,10 @@
    "choices": [
     "Bright green",
     "Only found outdoors",
-    "Colorless and odorless, produced by incomplete combustion, and binds blood hemoglobin",
-    "Harmless below 1000 ppm"
+    "Harmless below 1000 ppm",
+    "Colorless and odorless, produced by incomplete combustion, and binds blood hemoglobin"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Poor venting or starved combustion makes CO; alarms and correct venting/combustion air are the defenses.",
    "source": "CDC/IFGC combustion safety guidance"
   },
@@ -181,7 +181,7 @@
    ],
    "answer": 0,
    "explanation": "Odorization makes gas detectable well below flammable concentrations (LEL about 5% for natural gas).",
-   "source": "IFGC 2021; 49 CFR 192.625"
+   "source": "IFGC 2021; 49 CFR 192.625 (verify adopted edition)"
   },
   {
    "id": "gas-015",
@@ -207,7 +207,7 @@
    ],
    "answer": 1,
    "explanation": "Manifold and supply pressures are verified with a manometer; typical manifold setting is 3.5 in. w.c. for natural gas, 11 in. w.c. for LP.",
-   "source": "IFGC 2021 Section 402; appliance rating plates"
+   "source": "IFGC 2021 Section 402; appliance rating plates (verify adopted edition)"
   },
   {
    "id": "gas-017",
@@ -220,46 +220,215 @@
    ],
    "answer": 2,
    "explanation": "Section 404.7.3 requires shield plates protecting concealed piping near framing surfaces from penetration.",
-   "source": "IFGC 2021 Section 404.7"
+   "source": "IFGC 2021 Section 404.7 (verify adopted edition)"
   },
   {
    "id": "gas-018",
    "q": "Plastic gas pipe (PE) may be installed:",
    "choices": [
     "Anywhere indoors",
-    "Underground only, with listed transition fittings above grade and a tracer wire for locating",
     "Through walls exposed",
-    "As vent piping"
+    "As vent piping",
+    "Underground only, with listed transition fittings above grade and a tracer wire for locating"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Polyethylene gas piping is for outside underground service; it transitions to metal above ground with a listed riser, and tracer wire aids locating.",
-   "source": "IFGC 2021 Section 404.17"
+   "source": "IFGC 2021 Section 404.17 (verify adopted edition)"
   },
   {
    "id": "gas-019",
    "q": "An appliance rated 80,000 BTU/h on a 30-foot longest run with other appliances sharing the line is sized by:",
    "choices": [
+    "Summing connected loads and reading the capacity table row for 30 feet",
     "Guessing 1/2 inch",
     "Using water tables",
-    "Measuring with a ruler only",
-    "Summing connected loads and reading the capacity table row for 30 feet"
+    "Measuring with a ruler only"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Add all connected BTU/h demands, take the longest developed length from meter to farthest appliance, then size each segment from the IFGC table.",
-   "source": "IFGC 2021 Table 402.4 series"
+   "source": "IFGC 2021 Table 402.4 series (verify adopted edition)"
   },
   {
    "id": "gas-020",
    "q": "Who may legally perform gas piping work under most licensing laws?",
    "choices": [
-    "Licensed plumbers/gas fitters (or under their supervision) with required permits and inspection",
     "Anyone with a wrench",
+    "Licensed plumbers/gas fitters (or under their supervision) with required permits and inspection",
     "Only electricians",
     "Nobody"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Fuel gas work is licensed trade work requiring permits and pressure-test inspection before the gas is turned on.",
    "source": "State licensing laws; IFGC 2021 Section 106"
+  },
+  {
+   "id": "gas-021",
+   "q": "Natural gas is lighter than air with a specific gravity near:",
+   "choices": [
+    "0.6",
+    "1.0",
+    "1.5",
+    "2.0"
+   ],
+   "answer": 0,
+   "explanation": "Natural gas rises and collects high; propane (about 1.5) sinks and collects low.",
+   "source": "IFGC 2021 definitions; NFPA 54 (verify adopted edition)"
+  },
+  {
+   "id": "gas-022",
+   "q": "Propane has a specific gravity of about:",
+   "choices": [
+    "0.6",
+    "1.5",
+    "0.1",
+    "0.9"
+   ],
+   "answer": 1,
+   "explanation": "Propane is heavier than air and collects in low spots such as basements.",
+   "source": "NFPA 58"
+  },
+  {
+   "id": "gas-023",
+   "q": "Natural gas contains about how many BTU per cubic foot?",
+   "choices": [
+    "500",
+    "2,500",
+    "1,000",
+    "10,000"
+   ],
+   "answer": 2,
+   "explanation": "Propane contains about 2,500 BTU per cubic foot.",
+   "source": "IFGC 2021; utility tariff references (verify adopted edition)"
+  },
+  {
+   "id": "gas-024",
+   "q": "The lower explosive limit of natural gas in air is about:",
+   "choices": [
+    "0.5 percent",
+    "15 percent",
+    "25 percent",
+    "5 percent"
+   ],
+   "answer": 3,
+   "explanation": "Below about 5 percent gas in air a mixture is too lean to burn; propane's lower limit is about 2.1 percent.",
+   "source": "NFPA 54 annex; CGA references"
+  },
+  {
+   "id": "gas-025",
+   "q": "OSHA's permissible exposure limit for carbon monoxide over an 8-hour shift is:",
+   "choices": [
+    "1 ppm",
+    "50 ppm",
+    "500 ppm",
+    "1,000 ppm"
+   ],
+   "answer": 1,
+   "explanation": "OSHA PEL for CO is 50 ppm. Detectors alarm much lower for homes.",
+   "source": "OSHA 29 CFR 1910.1000 Table Z-1"
+  },
+  {
+   "id": "gas-026",
+   "q": "A draft hood on a natural-draft appliance is used to:",
+   "choices": [
+    "Add combustion air",
+    "Trap condensate",
+    "Measure gas pressure",
+    "Relieve updraft and downdraft effects on the burner and vent"
+   ],
+   "answer": 3,
+   "explanation": "The draft hood breaks the draft so the burner flame is not affected by vent conditions.",
+   "source": "IFGC 2021 Chapter 5 (verify adopted edition)"
+  },
+  {
+   "id": "gas-027",
+   "q": "A gas vent connector must rise toward the chimney at least:",
+   "choices": [
+    "1/4 inch per foot",
+    "1 inch per foot",
+    "1/16 inch per foot",
+    "No slope"
+   ],
+   "answer": 0,
+   "explanation": "Upward pitch helps flue gases flow into the vent.",
+   "source": "IFGC 2021 Section 503.6 (verify adopted edition)"
+  },
+  {
+   "id": "gas-028",
+   "q": "New gas piping must be pressure tested to not less than:",
+   "choices": [
+    "0.5 psi",
+    "The working pressure only",
+    "1-1/2 times the working pressure and at least 3 psig",
+    "100 times the working pressure"
+   ],
+   "answer": 2,
+   "explanation": "Testing above operating pressure proves joints are tight.",
+   "source": "IFGC 2021 Section 406.4 (verify adopted edition)"
+  },
+  {
+   "id": "gas-029",
+   "q": "Gas pipe sizing tables use which length?",
+   "choices": [
+    "The longest run from the meter to the farthest appliance",
+    "The shortest run",
+    "The average run",
+    "Only the first branch"
+   ],
+   "answer": 0,
+   "explanation": "The longest-length method is conservative and widely used.",
+   "source": "IFGC 2021 Section 402 (verify adopted edition)"
+  },
+  {
+   "id": "gas-030",
+   "q": "A shutoff valve is required on gas piping to each appliance:",
+   "choices": [
+    "Only at the meter",
+    "In the attic",
+    "At the meter and the roof",
+    "Within 6 feet of the appliance and in the same room"
+   ],
+   "answer": 3,
+   "explanation": "A close shutoff lets the appliance be isolated for service.",
+   "source": "IFGC 2021 Section 409.5 (verify adopted edition)"
+  },
+  {
+   "id": "gas-031",
+   "q": "When testing a gas joint for leaks, an acceptable method is:",
+   "choices": [
+    "An open flame",
+    "Approved leak-detection solution or a combustible gas detector",
+    "A lighter",
+    "A cigarette"
+   ],
+   "answer": 1,
+   "explanation": "Never use a flame to find a gas leak.",
+   "source": "IFGC 2021; NFPA 54 (verify adopted edition)"
+  },
+  {
+   "id": "gas-032",
+   "q": "Black iron gas pipe threads are sealed with:",
+   "choices": [
+    "Plumber's putty",
+    "Silicone caulk",
+    "Pipe dope or tape listed for gas",
+    "Epoxy"
+   ],
+   "answer": 2,
+   "explanation": "Use a thread sealant rated for fuel gas.",
+   "source": "IFGC 2021 Section 403 (verify adopted edition)"
+  },
+  {
+   "id": "gas-033",
+   "q": "A yellow, lazy burner flame on a gas appliance usually indicates:",
+   "choices": [
+    "Perfect combustion",
+    "Incomplete combustion and not enough primary air",
+    "Too much air",
+    "Pilot problems only"
+   ],
+   "answer": 1,
+   "explanation": "Properly adjusted burners show a steady blue flame; yellow flame makes carbon monoxide and soot.",
+   "source": "Appliance manufacturer guidance; NFPA 54"
   }
  ]
 }
