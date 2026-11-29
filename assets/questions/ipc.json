@@ -1,486 +1,577 @@
 {
- "category": "ipc",
- "questions": [
-  {
-   "id": "ipc-001",
-   "q": "Under the IPC, what is the minimum trap size for a kitchen sink?",
-   "choices": [
-    "1-1/4 inches",
-    "2 inches",
-    "3 inches",
-    "1-1/2 inches"
-   ],
-   "answer": 3,
-   "explanation": "IPC Table 709.1 assigns a kitchen sink 2 DFU and a minimum trap size of 1-1/2 inches. Bathroom lavatories use 1-1/4 inch traps.",
-   "source": "IPC 2021 Table 709.1 (verify against your adopted edition before the exam)"
-  },
-  {
-   "id": "ipc-002",
-   "q": "A P-trap's main purpose is to:",
-   "choices": [
-    "Keep a water seal that blocks sewer gas from entering the building",
-    "Catch wedding rings and other items that fall into the fixture drain",
-    "Increase the water pressure at the fixture it serves",
-    "Slow the drainage, so that the pipe stays full of water"
-   ],
-   "answer": 0,
-   "explanation": "Every fixture needs a trap holding a water seal that prevents sewer gas (and pests) from entering occupied space.",
-   "source": "IPC 2021 Section 1002 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-003",
-   "q": "What is the maximum trap arm length (trap to vent) for a 1-1/2 inch drain at 1/4 inch per foot slope under the IPC?",
-   "choices": [
-    "3 feet 6 inches",
-    "8 feet",
-    "6 feet",
-    "12 feet"
-   ],
-   "answer": 2,
-   "explanation": "IPC Table 909.1 limits a 1-1/2 inch trap arm to 6 feet at 1/4 inch per foot slope; beyond that the trap seal can siphon.",
-   "source": "IPC 2021 Table 909.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-004",
-   "q": "An air gap in a potable water system is:",
-   "choices": [
-    "A gap in the pipe insulation that lets heat escape from the line",
-    "The vertical open space between an outlet and the flood rim",
-    "The space above a water heater that allows for tank expansion",
-    "A type of valve that lets air into the line during a surge"
-   ],
-   "answer": 1,
-   "explanation": "The air gap is the best backflow protection: a physical vertical separation, typically at least twice the diameter of the supply outlet, minimum 1 inch.",
-   "source": "IPC 2021 Section 608 and Table 608.15.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-005",
-   "q": "Under the IPC, water supply systems must be protected against backflow primarily to prevent:",
-   "choices": [
-    "Low water pressure complaints from the occupants on the upper floors of the building",
-    "Frozen pipes in unheated areas of the building during winter",
-    "Contamination of the potable water supply by backsiphonage or backpressure",
-    "Noise in the pipes, from water hammer and loose pipe straps"
-   ],
-   "answer": 2,
-   "explanation": "Cross-connection control protects potable water from contamination by non-potable sources via backpressure or backsiphonage.",
-   "source": "IPC 2021 Section 608.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-006",
-   "q": "The IPC requires the temperature relief valve on a water heater to discharge:",
-   "choices": [
-    "Through a full-size drain line to a safe visible location",
-    "Into the cold water line, so that the pressure is relieved safely",
-    "Into the gas flue, so that the steam escapes through the vent",
-    "Anywhere hidden, such as a wall cavity or a crawl space"
-   ],
-   "answer": 0,
-   "explanation": "T&P relief discharge piping must be full size, drain by gravity, terminate visible (often 6 inches above a floor drain) and never be trapped, capped or directly connected to a drain.",
-   "source": "IPC 2021 Section 504.6 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-007",
-   "q": "How many water closets does the IPC generally require for an office occupancy of 25 people?",
-   "choices": [
-    "Six",
-    "None",
-    "Ten",
-    "At least one per sex for up to 50 occupants (per the minimum fixture table)"
-   ],
-   "answer": 3,
-   "explanation": "IPC Table 403.1 (merged into the IBC plumbing fixture table in recent editions) sets minimum fixture counts by occupancy; offices need 1 water closet per sex for 1-50 occupants.",
-   "source": "IPC 2021 Table 403.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-008",
-   "q": "Under the IPC, a standpipe must extend above the trap weir by:",
-   "choices": [
-    "6 inches",
-    "48 inches",
-    "18 inches and not more than 42 inches above the trap weir",
-    "10 feet"
-   ],
-   "answer": 2,
-   "explanation": "IPC Section 802.4.3 requires standpipes to extend not less than 18 inches and not more than 42 inches above the trap weir (the UPC uses 18 to 30 inches).",
-   "source": "IPC 2021 Section 802.4.3"
-  },
-  {
-   "id": "ipc-009",
-   "q": "Cleanouts on horizontal drainage piping 4 inches and smaller must be installed at intervals not exceeding:",
-   "choices": [
-    "100 feet",
-    "25 feet",
-    "300 feet",
-    "500 feet"
-   ],
-   "answer": 0,
-   "explanation": "IPC Section 708 requires cleanouts in horizontal drains at not more than 100-foot intervals for pipes 4 inches and smaller.",
-   "source": "IPC 2021 Section 708.3.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-010",
-   "q": "A combination waste and vent system under the IPC:",
-   "choices": [
-    "Allowed for water closets anywhere, if the drain is sized up",
-    "Needs no design approval, as the system follows standard tables",
-    "Combines gas and water lines in one pipe to save space",
-    "Is for floor drains and sinks where the drain is oversized and vented"
-   ],
-   "answer": 3,
-   "explanation": "Combination waste and vent systems use oversized horizontal drains as both drain and vent, limited to fixtures like floor sinks and standpipes, not water closets or urinals.",
-   "source": "IPC 2021 Section 915 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-011",
-   "q": "The minimum size of a building drain under the IPC is determined by:",
-   "choices": [
-    "The colour of the pipe and the material it is made of",
-    "Total drainage fixture units connected and the slope of the pipe",
-    "The colour and the material of the pipe, with no regard to the slope",
-    "The inspector's preference on the day of the inspection"
-   ],
-   "answer": 1,
-   "explanation": "Building drains are sized from Table 710.1(1) using total connected DFU at the installed slope; steeper slope carries more DFU for the same size.",
-   "source": "IPC 2021 Table 710.1(1) (verify adopted edition)"
-  },
-  {
-   "id": "ipc-012",
-   "q": "What does DFU stand for in plumbing sizing?",
-   "choices": [
-    "Daily Flow Usage, a measure of the water used by a building",
-    "Drainage Fixture Unit - a measure of probable discharge into the drainage system",
-    "Drain Flow Uniformity, a measure of the speed of waste in a drain",
-    "Direct Feed Unit, a measure of supply to a fixture on a branch"
-   ],
-   "answer": 1,
-   "explanation": "DFU quantifies the load each fixture puts on the drainage system; one DFU equals about 7.5 gallons per minute of flow equivalent.",
-   "source": "IPC 2021 Section 202 and Table 709.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-013",
-   "q": "Under the IPC, horizontal drainage piping must be installed with a minimum slope of:",
-   "choices": [
-    "1/4 inch per foot for 2-1/2 inch and smaller pipes",
-    "Level, since a drain with no slope carries waste as well as a sloped one",
-    "1 inch per foot always, whatever the size of the pipe",
-    "Any slope downhill, however slight, as long as the pipe drains"
-   ],
-   "answer": 0,
-   "explanation": "Uniform slope keeps solids moving with the liquid: 1/4 inch per foot on smaller drains, 1/8 inch per foot allowed on 3 inch and larger with approval.",
-   "source": "IPC 2021 Section 704.1 and Table 704.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-014",
-   "q": "An indirect waste connection is required for:",
-   "choices": [
-    "Every water closet in the building, so that waste never touches the drain",
-    "Gas piping, where the vent is routed to an open drain",
-    "Food handling equipment and other fixtures needing a gap to the drain",
-    "Roof drains only, where rainwater enters a storm sewer"
-   ],
-   "answer": 2,
-   "explanation": "Fixtures and equipment handling food or sterile materials discharge through an air gap or air break so drainage backup cannot reach them.",
-   "source": "IPC 2021 Chapter 8 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-015",
-   "q": "Under the IPC, a vent stack must extend above the roof at least:",
-   "choices": [
-    "1 inch",
-    "3 feet",
-    "12 inches, measured from the roof surface",
-    "6 inches"
-   ],
-   "answer": 3,
-   "explanation": "Vent terminals extend at least 6 inches above the roof (more where snow loads apply), sized per Table 906.1 and located away from openings.",
-   "source": "IPC 2021 Section 905.3 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-016",
-   "q": "Prohibited trap types under the IPC include:",
-   "choices": [
-    "S-traps and bell traps, which can siphon their seals",
-    "P-traps",
-    "P-traps and drum traps, which always hold a deep and reliable water seal",
-    "Running traps in approved locations"
-   ],
-   "answer": 0,
-   "explanation": "S-traps lose their seal by self-siphonage and are prohibited; P-traps with proper venting are the standard.",
-   "source": "IPC 2021 Section 1002.3 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-017",
-   "q": "Water hammer arrestors are required by the IPC where:",
-   "choices": [
-    "On every hose bibb, since a hose is a quick-closing valve",
-    "Quick-closing valves such as washer solenoids cause surges",
-    "Only in hospitals, where pressure surges are more of a hazard",
-    "Never, as the code leaves the use of arrestors to the owner"
-   ],
-   "answer": 1,
-   "explanation": "IPC Section 604.9 requires approved water hammer arrestors near quick-closing valves to absorb pressure surges.",
-   "source": "IPC 2021 Section 604.9 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-018",
-   "q": "The IPC minimum water service pipe size serving a building is typically:",
-   "choices": [
-    "1/8 inch, since the demand of one dwelling is small",
-    "4 inches always, since larger pipes keep the pressure up",
-    "1/2 inch always, whatever the number of fixtures served",
-    "3/4 inch, sized up by fixture units and length"
-   ],
-   "answer": 3,
-   "explanation": "Water services are commonly minimum 3/4 inch and must be sized per Section 603 and Appendix E methods using water supply fixture units, pressure and developed length.",
-   "source": "IPC 2021 Section 603 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-019",
-   "q": "Which piping material is NOT approved by the IPC for sanitary drainage inside a building?",
-   "choices": [
-    "Schedule 40 PVC DWV",
-    "Cast iron",
-    "Garden hose",
-    "ABS DWV"
-   ],
-   "answer": 2,
-   "explanation": "Chapter 7 approves listed materials such as cast iron, copper DWV, PVC DWV and ABS; non-listed flexible hose is never a drainage material.",
-   "source": "IPC 2021 Chapter 7 and Table 702.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-020",
-   "q": "A plumbing permit under the IPC is generally required for:",
-   "choices": [
-    "Repainting a bathroom, since it changes the finish of the room",
-    "New work, alterations and replacements, with minor-repair exceptions",
-    "Changing a faucet washer only, as it is an ordinary repair",
-    "Nothing at all, since plumbing work is not regulated by the code"
-   ],
-   "answer": 1,
-   "explanation": "Section 106 requires permits for plumbing work, exempting minor repairs like clearing stoppages or fixing leaks that do not alter the system.",
-   "source": "IPC 2021 Section 106 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-021",
-   "q": "What is the federal maximum flush volume for a residential water closet?",
-   "choices": [
-    "1.6 gallons per flush",
-    "3.5 gallons per flush",
-    "2.5 gallons per flush",
-    "0.5 gallon per flush"
-   ],
-   "answer": 0,
-   "explanation": "Federal energy rules set the maximum for toilets at 1.6 gallons per flush; WaterSense models use 1.28.",
-   "source": "Energy Policy Act 1992; IPC 2021 Table 604.4"
-  },
-  {
-   "id": "ipc-022",
-   "q": "What is the federal maximum flush volume for a urinal?",
-   "choices": [
-    "1.6 gallons per flush",
-    "2.0 gallons per flush",
-    "1.0 gallon per flush",
-    "3.0 gallons per flush"
-   ],
-   "answer": 2,
-   "explanation": "Urinals are limited to 1.0 gallon per flush under the federal standard and IPC Table 604.4.",
-   "source": "IPC 2021 Table 604.4 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-023",
-   "q": "What is the maximum flow rate for a residential lavatory faucet at 60 psi under IPC 2021?",
-   "choices": [
-    "4.0 gpm",
-    "3.0 gpm",
-    "1.0 gpm",
-    "2.2 gpm"
-   ],
-   "answer": 3,
-   "explanation": "Lavatory and kitchen faucets are limited to 2.2 gpm at 60 psi in Table 604.4.",
-   "source": "IPC 2021 Table 604.4 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-024",
-   "q": "Under IPC fixture clearances, what is the minimum distance from the centerline of a water closet to a side wall or obstruction?",
-   "choices": [
-    "10 inches",
-    "12 inches",
-    "24 inches",
-    "15 inches"
-   ],
-   "answer": 3,
-   "explanation": "The water closet must be at least 15 inches from its centerline to a wall or fixture, and have 21 inches clear in front.",
-   "source": "IPC 2021 Section 405.3.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-025",
-   "q": "Under IPC fixture clearances, how much clear space is required in front of a water closet?",
-   "choices": [
-    "12 inches",
-    "15 inches",
-    "21 inches",
-    "36 inches"
-   ],
-   "answer": 2,
-   "explanation": "The IPC requires at least 21 inches of clearance in front of the bowl.",
-   "source": "IPC 2021 Section 405.3.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-026",
-   "q": "What is the maximum vertical distance from a fixture outlet to its trap weir under the IPC?",
-   "choices": [
-    "24 inches",
-    "12 inches",
-    "36 inches",
-    "48 inches"
-   ],
-   "answer": 0,
-   "explanation": "Fixture outlet to trap must not exceed 24 inches vertically, so the trap seal stays close to the fixture.",
-   "source": "IPC 2021 Section 1002.2 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-027",
-   "q": "What water seal depth is required in a fixture trap under the IPC?",
-   "choices": [
-    "Not less than 1 inch",
-    "Not less than 2 inches and not more than 4 inches",
-    "Not less than 6 inches",
-    "Exactly 3 inches"
-   ],
-   "answer": 1,
-   "explanation": "A deep seal resists evaporation and siphoning, but over 4 inches slows drainage and clogs.",
-   "source": "IPC 2021 Section 1002.4 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-028",
-   "q": "What is the maximum hot water temperature a shower or tub-shower valve must allow under the IPC?",
-   "choices": [
-    "140 degrees F",
-    "100 degrees F",
-    "160 degrees F",
-    "120 degrees F"
-   ],
-   "answer": 3,
-   "explanation": "Shower and tub-shower valves are limited to 120 degrees F to reduce scalding.",
-   "source": "IPC 2021 Section 424.4 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-029",
-   "q": "A water heater storage temperature of 140 degrees F is often recommended mainly to:",
-   "choices": [
-    "Limit Legionella growth in the tank",
-    "Save fuel, since a higher setting uses less gas over a day",
-    "Reduce water hardness, as heat makes minerals settle out of water",
-    "Stop corrosion of the tank, by keeping the anode rod active"
-   ],
-   "answer": 0,
-   "explanation": "Legionella bacteria grow best between about 77 and 113 degrees F. Storing at 140 F with a mixing valve at the outlet limits both growth and scald risk.",
-   "source": "CDC Legionella guidance; IPC 2021 Section 501"
-  },
-  {
-   "id": "ipc-030",
-   "q": "The temperature and pressure relief valve on a water heater is usually rated to open at:",
-   "choices": [
-    "120 degrees F",
-    "210 degrees F or the tank's rated pressure, whichever comes first",
-    "140 degrees F or 20 psi",
-    "300 degrees F only"
-   ],
-   "answer": 1,
-   "explanation": "T&P valves open at 210 F or at the tank's rated working pressure (commonly 150 psi).",
-   "source": "ANSI Z21.22; IPC 2021 Section 504"
-  },
-  {
-   "id": "ipc-031",
-   "q": "A water heater is installed in an attic where a leak could damage the building. The IPC requires:",
-   "choices": [
-    "Nothing extra, since the relief valve is enough to protect the attic",
-    "A second T&P valve, fitted on the cold water inlet",
-    "A drain pan with a drain line to a safe location",
-    "A gas shutoff only, within reach of the access opening"
-   ],
-   "answer": 2,
-   "explanation": "Pans protect finished surfaces from leaks; the pan drain must terminate where the discharge is noticed.",
-   "source": "IPC 2021 Section 504.7 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-032",
-   "q": "Which of these piping materials is identified by its black color and used for drainage?",
-   "choices": [
-    "PVC",
-    "CPVC",
-    "ABS",
-    "PEX"
-   ],
-   "answer": 2,
-   "explanation": "ABS is black; PVC DWV is white; CPVC is cream or tan. Local code decides which is allowed.",
-   "source": "ASTM D2661; IPC 2021 Table 702.1"
-  },
-  {
-   "id": "ipc-033",
-   "q": "A permit holder calls for a rough-in inspection. The inspector finds a trap installed with no vent. This most likely:",
-   "choices": [
-    "Passes if it holds water, since the trap seal is all that matters",
-    "Passes if it is painted, since the finish hides the fittings",
-    "Passes if the pipe is PVC, since plastic is accepted without a vent",
-    "Fails inspection until the trap is vented as the code requires"
-   ],
-   "answer": 3,
-   "explanation": "Unvented traps can siphon dry and let sewer gas enter the building.",
-   "source": "IPC 2021 Chapter 9 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-034",
-   "q": "What is the minimum air gap for a backflow-preventing fixture outlet under the IPC?",
-   "choices": [
-    "Half the diameter of the effective opening, but never less than 6 inches in any case",
-    "Twice the diameter of the effective opening, but not less than 1 inch",
-    "Exactly 6 inches in all cases, for every size of opening",
-    "No gap is needed, since a check valve gives the same protection"
-   ],
-   "answer": 1,
-   "explanation": "An air gap is the most reliable backflow protection, since there is no physical connection.",
-   "source": "IPC 2021 Section 608.15.1 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-035",
-   "q": "An atmospheric vacuum breaker must be installed:",
-   "choices": [
-    "Above the highest downstream outlet, with no shutoff valve downstream",
-    "Below the fixture, so that gravity closes the vent on each use",
-    "Below the lowest downstream outlet, with a shutoff valve downstream of it",
-    "On a drain line, so that it lets air into the waste system"
-   ],
-   "answer": 0,
-   "explanation": "It cannot hold pressure, so it is not used under continuous pressure.",
-   "source": "ASSE 1001; IPC 2021 Section 608.13.6 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-036",
-   "q": "A potable water system test, if not otherwise stated, is commonly done at:",
-   "choices": [
-    "Working pressure or 20 psi, whichever is less, held for only 1 minute at the fixtures",
-    "Working pressure or 50 psi, whichever is greater, for 15 minutes",
-    "5 psi of air held for a day, with a gauge fitted to the line",
-    "No test is required, since the water meter shows a leak"
-   ],
-   "answer": 1,
-   "explanation": "Local code can set a different value.",
-   "source": "IPC 2021 Section 312.6 (verify adopted edition)"
-  },
-  {
-   "id": "ipc-037",
-   "q": "Which fitting change in direction is preferred on horizontal drainage to reduce stoppage?",
-   "choices": [
-    "Short-turn elbows, which change direction in the shortest space",
-    "A sanitary tee on its back, which gives a smooth path to waste",
-    "Long-sweep or wye and 1/8 bend fittings",
-    "A close nipple with a coupling, which joins pipes at an angle"
-   ],
-   "answer": 2,
-   "explanation": "Sweeping turns keep solids moving.",
-   "source": "IPC 2021 Section 706 (verify adopted edition)"
-  }
- ]
+  "category": "ipc",
+  "questions": [
+    {
+      "id": "ipc-001",
+      "q": "Under the IPC, what is the minimum trap size for a kitchen sink?",
+      "choices": [
+        "1-1/4 inches",
+        "2 inches",
+        "3 inches",
+        "1-1/2 inches"
+      ],
+      "answer": 3,
+      "explanation": "IPC Table 709.1 assigns a kitchen sink 2 DFU and a minimum trap size of 1-1/2 inches. Bathroom lavatories use 1-1/4 inch traps.",
+      "source": "IPC 2021 Table 709.1 (verify against your adopted edition before the exam)"
+    },
+    {
+      "id": "ipc-002",
+      "q": "A P-trap's main purpose is to:",
+      "choices": [
+        "Keep a water seal that blocks sewer gas from entering the building",
+        "Catch wedding rings and other items that fall into the fixture drain",
+        "Increase the water pressure at the fixture it serves",
+        "Slow the drainage, so that the pipe stays full of water"
+      ],
+      "answer": 0,
+      "explanation": "Every fixture needs a trap holding a water seal that prevents sewer gas (and pests) from entering occupied space.",
+      "source": "IPC 2021 Section 1002 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-003",
+      "q": "What is the maximum trap arm length (trap to vent) for a 1-1/2 inch drain at 1/4 inch per foot slope under the IPC?",
+      "choices": [
+        "3 feet 6 inches",
+        "8 feet",
+        "6 feet",
+        "12 feet"
+      ],
+      "answer": 2,
+      "explanation": "IPC Table 909.1 limits a 1-1/2 inch trap arm to 6 feet at 1/4 inch per foot slope; beyond that the trap seal can siphon.",
+      "source": "IPC 2021 Table 909.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-004",
+      "q": "An air gap in a potable water system is:",
+      "choices": [
+        "A gap in the pipe insulation that lets heat escape from the line",
+        "The vertical open space between an outlet and the flood rim",
+        "The space above a water heater that allows for tank expansion",
+        "A type of valve that lets air into the line during a surge"
+      ],
+      "answer": 1,
+      "explanation": "The air gap is the best backflow protection: a physical vertical separation, typically at least twice the diameter of the supply outlet, minimum 1 inch.",
+      "source": "IPC 2021 Section 608 and Table 608.15.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-005",
+      "q": "Under the IPC, water supply systems must be protected against backflow primarily to prevent:",
+      "choices": [
+        "Low water pressure complaints from the occupants on the upper floors of the building",
+        "Frozen pipes in unheated areas of the building during winter",
+        "Contamination of the potable water supply by backsiphonage or backpressure",
+        "Noise in the pipes, from water hammer and loose pipe straps"
+      ],
+      "answer": 2,
+      "explanation": "Cross-connection control protects potable water from contamination by non-potable sources via backpressure or backsiphonage.",
+      "source": "IPC 2021 Section 608.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-006",
+      "q": "The IPC requires the temperature relief valve on a water heater to discharge:",
+      "choices": [
+        "Through a full-size drain line to a safe visible location",
+        "Into the cold water line, so that the pressure is relieved safely",
+        "Into the gas flue, so that the steam escapes through the vent",
+        "Anywhere hidden, such as a wall cavity or a crawl space"
+      ],
+      "answer": 0,
+      "explanation": "T&P relief discharge piping must be full size, drain by gravity, terminate visible (often 6 inches above a floor drain) and never be trapped, capped or directly connected to a drain.",
+      "source": "IPC 2021 Section 504.6 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-007",
+      "q": "How many water closets does the IPC generally require for an office occupancy of 25 people?",
+      "choices": [
+        "Six",
+        "None",
+        "Ten",
+        "At least one per sex for up to 50 occupants (per the minimum fixture table)"
+      ],
+      "answer": 3,
+      "explanation": "IPC Table 403.1 (merged into the IBC plumbing fixture table in recent editions) sets minimum fixture counts by occupancy; offices need 1 water closet per sex for 1-50 occupants.",
+      "source": "IPC 2021 Table 403.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-008",
+      "q": "Under the IPC, a standpipe must extend above the trap weir by:",
+      "choices": [
+        "6 inches",
+        "48 inches",
+        "18 inches and not more than 42 inches above the trap weir",
+        "10 feet"
+      ],
+      "answer": 2,
+      "explanation": "IPC Section 802.4.3 requires standpipes to extend not less than 18 inches and not more than 42 inches above the trap weir (the UPC uses 18 to 30 inches).",
+      "source": "IPC 2021 Section 802.4.3"
+    },
+    {
+      "id": "ipc-009",
+      "q": "Cleanouts on horizontal drainage piping 4 inches and smaller must be installed at intervals not exceeding:",
+      "choices": [
+        "100 feet",
+        "25 feet",
+        "300 feet",
+        "500 feet"
+      ],
+      "answer": 0,
+      "explanation": "IPC Section 708 requires cleanouts in horizontal drains at not more than 100-foot intervals for pipes 4 inches and smaller.",
+      "source": "IPC 2021 Section 708.3.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-010",
+      "q": "A combination waste and vent system under the IPC:",
+      "choices": [
+        "Allowed for water closets anywhere, if the drain is sized up",
+        "Needs no design approval, as the system follows standard tables",
+        "Combines gas and water lines in one pipe to save space",
+        "Is for floor drains and sinks where the drain is oversized and vented"
+      ],
+      "answer": 3,
+      "explanation": "Combination waste and vent systems use oversized horizontal drains as both drain and vent, limited to fixtures like floor sinks and standpipes, not water closets or urinals.",
+      "source": "IPC 2021 Section 915 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-011",
+      "q": "The minimum size of a building drain under the IPC is determined by:",
+      "choices": [
+        "The colour of the pipe and the material it is made of",
+        "Total drainage fixture units connected and the slope of the pipe",
+        "The colour and the material of the pipe, with no regard to the slope",
+        "The inspector's preference on the day of the inspection"
+      ],
+      "answer": 1,
+      "explanation": "Building drains are sized from Table 710.1(1) using total connected DFU at the installed slope; steeper slope carries more DFU for the same size.",
+      "source": "IPC 2021 Table 710.1(1) (verify adopted edition)"
+    },
+    {
+      "id": "ipc-012",
+      "q": "What does DFU stand for in plumbing sizing?",
+      "choices": [
+        "Daily Flow Usage, a measure of the water used by a building",
+        "Drainage Fixture Unit - a measure of probable discharge into the drainage system",
+        "Drain Flow Uniformity, a measure of the speed of waste in a drain",
+        "Direct Feed Unit, a measure of supply to a fixture on a branch"
+      ],
+      "answer": 1,
+      "explanation": "DFU quantifies the load each fixture puts on the drainage system; one DFU equals about 7.5 gallons per minute of flow equivalent.",
+      "source": "IPC 2021 Section 202 and Table 709.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-013",
+      "q": "Under the IPC, horizontal drainage piping must be installed with a minimum slope of:",
+      "choices": [
+        "1/4 inch per foot for 2-1/2 inch and smaller pipes",
+        "Level, since a drain with no slope carries waste as well as a sloped one",
+        "1 inch per foot always, whatever the size of the pipe",
+        "Any slope downhill, however slight, as long as the pipe drains"
+      ],
+      "answer": 0,
+      "explanation": "Uniform slope keeps solids moving with the liquid: 1/4 inch per foot on smaller drains, 1/8 inch per foot allowed on 3 inch and larger with approval.",
+      "source": "IPC 2021 Section 704.1 and Table 704.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-014",
+      "q": "An indirect waste connection is required for:",
+      "choices": [
+        "Every water closet in the building, so that waste never touches the drain",
+        "Gas piping, where the vent is routed to an open drain",
+        "Food handling equipment and other fixtures needing a gap to the drain",
+        "Roof drains only, where rainwater enters a storm sewer"
+      ],
+      "answer": 2,
+      "explanation": "Fixtures and equipment handling food or sterile materials discharge through an air gap or air break so drainage backup cannot reach them.",
+      "source": "IPC 2021 Chapter 8 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-015",
+      "q": "Under the IPC, a vent stack must extend above the roof at least:",
+      "choices": [
+        "1 inch",
+        "3 feet",
+        "12 inches, measured from the roof surface",
+        "6 inches"
+      ],
+      "answer": 3,
+      "explanation": "Vent terminals extend at least 6 inches above the roof (more where snow loads apply), sized per Table 906.1 and located away from openings.",
+      "source": "IPC 2021 Section 905.3 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-016",
+      "q": "Prohibited trap types under the IPC include:",
+      "choices": [
+        "S-traps and bell traps, which can siphon their seals",
+        "P-traps",
+        "P-traps and drum traps, which always hold a deep and reliable water seal",
+        "Running traps in approved locations"
+      ],
+      "answer": 0,
+      "explanation": "S-traps lose their seal by self-siphonage and are prohibited; P-traps with proper venting are the standard.",
+      "source": "IPC 2021 Section 1002.3 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-017",
+      "q": "Water hammer arrestors are required by the IPC where:",
+      "choices": [
+        "On every hose bibb, since a hose is a quick-closing valve",
+        "Quick-closing valves such as washer solenoids cause surges",
+        "Only in hospitals, where pressure surges are more of a hazard",
+        "Never, as the code leaves the use of arrestors to the owner"
+      ],
+      "answer": 1,
+      "explanation": "IPC Section 604.9 requires approved water hammer arrestors near quick-closing valves to absorb pressure surges.",
+      "source": "IPC 2021 Section 604.9 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-018",
+      "q": "The IPC minimum water service pipe size serving a building is typically:",
+      "choices": [
+        "1/8 inch, since the demand of one dwelling is small",
+        "4 inches always, since larger pipes keep the pressure up",
+        "1/2 inch always, whatever the number of fixtures served",
+        "3/4 inch, sized up by fixture units and length"
+      ],
+      "answer": 3,
+      "explanation": "Water services are commonly minimum 3/4 inch and must be sized per Section 603 and Appendix E methods using water supply fixture units, pressure and developed length.",
+      "source": "IPC 2021 Section 603 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-019",
+      "q": "Which piping material is NOT approved by the IPC for sanitary drainage inside a building?",
+      "choices": [
+        "Schedule 40 PVC DWV",
+        "Cast iron",
+        "Garden hose",
+        "ABS DWV"
+      ],
+      "answer": 2,
+      "explanation": "Chapter 7 approves listed materials such as cast iron, copper DWV, PVC DWV and ABS; non-listed flexible hose is never a drainage material.",
+      "source": "IPC 2021 Chapter 7 and Table 702.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-020",
+      "q": "A plumbing permit under the IPC is generally required for:",
+      "choices": [
+        "Repainting a bathroom, since it changes the finish of the room",
+        "New work, alterations and replacements, with minor-repair exceptions",
+        "Changing a faucet washer only, as it is an ordinary repair",
+        "Nothing at all, since plumbing work is not regulated by the code"
+      ],
+      "answer": 1,
+      "explanation": "Section 106 requires permits for plumbing work, exempting minor repairs like clearing stoppages or fixing leaks that do not alter the system.",
+      "source": "IPC 2021 Section 106 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-021",
+      "q": "What is the federal maximum flush volume for a residential water closet?",
+      "choices": [
+        "1.6 gallons per flush",
+        "3.5 gallons per flush",
+        "2.5 gallons per flush",
+        "0.5 gallon per flush"
+      ],
+      "answer": 0,
+      "explanation": "Federal energy rules set the maximum for toilets at 1.6 gallons per flush; WaterSense models use 1.28.",
+      "source": "Energy Policy Act 1992; IPC 2021 Table 604.4"
+    },
+    {
+      "id": "ipc-022",
+      "q": "What is the federal maximum flush volume for a urinal?",
+      "choices": [
+        "1.6 gallons per flush",
+        "2.0 gallons per flush",
+        "1.0 gallon per flush",
+        "3.0 gallons per flush"
+      ],
+      "answer": 2,
+      "explanation": "Urinals are limited to 1.0 gallon per flush under the federal standard and IPC Table 604.4.",
+      "source": "IPC 2021 Table 604.4 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-023",
+      "q": "What is the maximum flow rate for a residential lavatory faucet at 60 psi under IPC 2021?",
+      "choices": [
+        "4.0 gpm",
+        "3.0 gpm",
+        "1.0 gpm",
+        "2.2 gpm"
+      ],
+      "answer": 3,
+      "explanation": "Lavatory and kitchen faucets are limited to 2.2 gpm at 60 psi in Table 604.4.",
+      "source": "IPC 2021 Table 604.4 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-024",
+      "q": "Under IPC fixture clearances, what is the minimum distance from the centerline of a water closet to a side wall or obstruction?",
+      "choices": [
+        "10 inches",
+        "12 inches",
+        "24 inches",
+        "15 inches"
+      ],
+      "answer": 3,
+      "explanation": "The water closet must be at least 15 inches from its centerline to a wall or fixture, and have 21 inches clear in front.",
+      "source": "IPC 2021 Section 405.3.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-025",
+      "q": "Under IPC fixture clearances, how much clear space is required in front of a water closet?",
+      "choices": [
+        "12 inches",
+        "15 inches",
+        "21 inches",
+        "36 inches"
+      ],
+      "answer": 2,
+      "explanation": "The IPC requires at least 21 inches of clearance in front of the bowl.",
+      "source": "IPC 2021 Section 405.3.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-026",
+      "q": "What is the maximum vertical distance from a fixture outlet to its trap weir under the IPC?",
+      "choices": [
+        "24 inches",
+        "12 inches",
+        "36 inches",
+        "48 inches"
+      ],
+      "answer": 0,
+      "explanation": "Fixture outlet to trap must not exceed 24 inches vertically, so the trap seal stays close to the fixture.",
+      "source": "IPC 2021 Section 1002.2 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-027",
+      "q": "What water seal depth is required in a fixture trap under the IPC?",
+      "choices": [
+        "Not less than 1 inch",
+        "Not less than 2 inches and not more than 4 inches",
+        "Not less than 6 inches",
+        "Exactly 3 inches"
+      ],
+      "answer": 1,
+      "explanation": "A deep seal resists evaporation and siphoning, but over 4 inches slows drainage and clogs.",
+      "source": "IPC 2021 Section 1002.4 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-028",
+      "q": "What is the maximum hot water temperature a shower or tub-shower valve must allow under the IPC?",
+      "choices": [
+        "140 degrees F",
+        "100 degrees F",
+        "160 degrees F",
+        "120 degrees F"
+      ],
+      "answer": 3,
+      "explanation": "Shower and tub-shower valves are limited to 120 degrees F to reduce scalding.",
+      "source": "IPC 2021 Section 424.4 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-029",
+      "q": "A water heater storage temperature of 140 degrees F is often recommended mainly to:",
+      "choices": [
+        "Limit Legionella growth in the tank",
+        "Save fuel, since a higher setting uses less gas over a day",
+        "Reduce water hardness, as heat makes minerals settle out of water",
+        "Stop corrosion of the tank, by keeping the anode rod active"
+      ],
+      "answer": 0,
+      "explanation": "Legionella bacteria grow best between about 77 and 113 degrees F. Storing at 140 F with a mixing valve at the outlet limits both growth and scald risk.",
+      "source": "CDC Legionella guidance; IPC 2021 Section 501"
+    },
+    {
+      "id": "ipc-030",
+      "q": "The temperature and pressure relief valve on a water heater is usually rated to open at:",
+      "choices": [
+        "120 degrees F",
+        "210 degrees F or the tank's rated pressure, whichever comes first",
+        "140 degrees F or 20 psi",
+        "300 degrees F only"
+      ],
+      "answer": 1,
+      "explanation": "T&P valves open at 210 F or at the tank's rated working pressure (commonly 150 psi).",
+      "source": "ANSI Z21.22; IPC 2021 Section 504"
+    },
+    {
+      "id": "ipc-031",
+      "q": "A water heater is installed in an attic where a leak could damage the building. The IPC requires:",
+      "choices": [
+        "Nothing extra, since the relief valve is enough to protect the attic",
+        "A second T&P valve, fitted on the cold water inlet",
+        "A drain pan with a drain line to a safe location",
+        "A gas shutoff only, within reach of the access opening"
+      ],
+      "answer": 2,
+      "explanation": "Pans protect finished surfaces from leaks; the pan drain must terminate where the discharge is noticed.",
+      "source": "IPC 2021 Section 504.7 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-032",
+      "q": "Which of these piping materials is identified by its black color and used for drainage?",
+      "choices": [
+        "PVC",
+        "CPVC",
+        "ABS",
+        "PEX"
+      ],
+      "answer": 2,
+      "explanation": "ABS is black; PVC DWV is white; CPVC is cream or tan. Local code decides which is allowed.",
+      "source": "ASTM D2661; IPC 2021 Table 702.1"
+    },
+    {
+      "id": "ipc-033",
+      "q": "A permit holder calls for a rough-in inspection. The inspector finds a trap installed with no vent. This most likely:",
+      "choices": [
+        "Passes if it holds water, since the trap seal is all that matters",
+        "Passes if it is painted, since the finish hides the fittings",
+        "Passes if the pipe is PVC, since plastic is accepted without a vent",
+        "Fails inspection until the trap is vented as the code requires"
+      ],
+      "answer": 3,
+      "explanation": "Unvented traps can siphon dry and let sewer gas enter the building.",
+      "source": "IPC 2021 Chapter 9 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-034",
+      "q": "What is the minimum air gap for a backflow-preventing fixture outlet under the IPC?",
+      "choices": [
+        "Half the diameter of the effective opening, but never less than 6 inches in any case",
+        "Twice the diameter of the effective opening, but not less than 1 inch",
+        "Exactly 6 inches in all cases, for every size of opening",
+        "No gap is needed, since a check valve gives the same protection"
+      ],
+      "answer": 1,
+      "explanation": "An air gap is the most reliable backflow protection, since there is no physical connection.",
+      "source": "IPC 2021 Section 608.15.1 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-035",
+      "q": "An atmospheric vacuum breaker must be installed:",
+      "choices": [
+        "Above the highest downstream outlet, with no shutoff valve downstream",
+        "Below the fixture, so that gravity closes the vent on each use",
+        "Below the lowest downstream outlet, with a shutoff valve downstream of it",
+        "On a drain line, so that it lets air into the waste system"
+      ],
+      "answer": 0,
+      "explanation": "It cannot hold pressure, so it is not used under continuous pressure.",
+      "source": "ASSE 1001; IPC 2021 Section 608.13.6 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-036",
+      "q": "A potable water system test, if not otherwise stated, is commonly done at:",
+      "choices": [
+        "Working pressure or 20 psi, whichever is less, held for only 1 minute at the fixtures",
+        "Working pressure or 50 psi, whichever is greater, for 15 minutes",
+        "5 psi of air held for a day, with a gauge fitted to the line",
+        "No test is required, since the water meter shows a leak"
+      ],
+      "answer": 1,
+      "explanation": "Local code can set a different value.",
+      "source": "IPC 2021 Section 312.6 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-037",
+      "q": "Which fitting change in direction is preferred on horizontal drainage to reduce stoppage?",
+      "choices": [
+        "Short-turn elbows, which change direction in the shortest space",
+        "A sanitary tee on its back, which gives a smooth path to waste",
+        "Long-sweep or wye and 1/8 bend fittings",
+        "A close nipple with a coupling, which joins pipes at an angle"
+      ],
+      "answer": 2,
+      "explanation": "Sweeping turns keep solids moving.",
+      "source": "IPC 2021 Section 706 (verify adopted edition)"
+    },
+    {
+      "id": "ipc-038",
+      "q": "Under the IPC, what air test pressure is used for a drainage and vent system rough-in test?",
+      "choices": [
+        "1 psi held for 5 minutes",
+        "15 psi held for 30 minutes",
+        "5 psi held for 15 minutes",
+        "50 psi held for 60 minutes"
+      ],
+      "answer": 2,
+      "explanation": "The IPC air test is 5 psi for 15 minutes. A water test fills the system to a 10-foot head instead.",
+      "source": "IPC 2021 Section 312.3"
+    },
+    {
+      "id": "ipc-039",
+      "q": "A water test of a DWV system requires the system to be filled to what head of water?",
+      "choices": [
+        "2 feet above the lowest fixture",
+        "5 feet above the main",
+        "30 feet above the building drain",
+        "10 feet, or the highest vent opening"
+      ],
+      "answer": 3,
+      "explanation": "The water test holds a 10-foot head, or the highest vent opening, for 15 minutes with no drop.",
+      "source": "IPC 2021 Section 312.2"
+    },
+    {
+      "id": "ipc-040",
+      "q": "What is the required depth of a fixture trap seal under the IPC?",
+      "choices": [
+        "Not less than 2 inches and not more than 4 inches",
+        "Not less than 1 inch and not more than 2 inches",
+        "Not less than 4 inches and not more than 6 inches",
+        "Any depth the installer prefers"
+      ],
+      "answer": 0,
+      "explanation": "Trap seals between 2 and 4 inches keep sewer gas out without causing blockages.",
+      "source": "IPC 2021 Section 1002.1"
+    },
+    {
+      "id": "ipc-041",
+      "q": "Above what static water pressure must a pressure-reducing valve be installed under the IPC?",
+      "choices": [
+        "40 psi",
+        "80 psi",
+        "60 psi",
+        "120 psi"
+      ],
+      "answer": 1,
+      "explanation": "Where street pressure exceeds 80 psi, a pressure-reducing valve limits pressure at the building.",
+      "source": "IPC 2021 Section 604.8"
+    },
+    {
+      "id": "ipc-042",
+      "q": "What is the minimum slope for horizontal drainage pipe of 2-1/2 inches or smaller under the IPC?",
+      "choices": [
+        "1/16 inch per foot",
+        "1/8 inch per foot",
+        "1/4 inch per foot",
+        "1/2 inch per foot"
+      ],
+      "answer": 2,
+      "explanation": "Pipe of 2-1/2 inches or less is graded 1/4 inch per foot. Larger pipe may use 1/8 inch per foot in some sizes.",
+      "source": "IPC 2021 Section 704.1"
+    },
+    {
+      "id": "ipc-043",
+      "q": "A 2-inch fixture trap arm may run at most how far from its vent under IPC Table 906.1?",
+      "choices": [
+        "3 feet",
+        "5 feet",
+        "16 feet",
+        "8 feet"
+      ],
+      "answer": 3,
+      "explanation": "Table 906.1 allows 8 feet for a 2-inch trap arm at standard slope. A 3-inch arm may run 12 feet.",
+      "source": "IPC 2021 Table 906.1"
+    },
+    {
+      "id": "ipc-044",
+      "q": "Water heater temperature and pressure relief valves under the IPC must be set to open at no more than:",
+      "choices": [
+        "150 psi or 210 degrees F",
+        "75 psi or 140 degrees F",
+        "250 psi or 300 degrees F",
+        "100 psi or 180 degrees F"
+      ],
+      "answer": 0,
+      "explanation": "The relief valve opens at 150 psi or 210 degrees F, whichever comes first.",
+      "source": "IPC 2021 Section 504.4"
+    }
+  ]
 }
