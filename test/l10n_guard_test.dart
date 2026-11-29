@@ -17,7 +17,7 @@ void main() {
   final foreign = RegExp(
       r'cdl|fmcsa|forklift|nclex|asvab|hazmat|ham radio|series 7|notary|plumber|osha|motorcycle|cpt exam|dkt|commercial driver|tpl_quiz|@@',
       caseSensitive: false);
-  final own = RegExp(r'plumb|ipc|upc', caseSensitive: false);
+  final own = RegExp(r'plumb|ipc|upc|osha', caseSensitive: false);
 
   for (var i = 0; i < locales.length; i++) {
     final loc = locales[i].group(1)!;
