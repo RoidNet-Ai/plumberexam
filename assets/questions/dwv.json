@@ -5,7 +5,7 @@
    "id": "dwv-001",
    "q": "What does DWV stand for?",
    "choices": [
-    "Domestic Water Valve",
+    "Dry Water Valve system",
     "Drain, Waste and Vent",
     "Deep Well Vacuum",
     "Direct Water Volume"
@@ -31,7 +31,7 @@
    "id": "dwv-003",
    "q": "Why are quarter bends (90 degree elbows) restricted on drainage direction changes from vertical to horizontal?",
    "choices": [
-    "They cost more than long-sweep fittings and are sold only in large sizes",
+    "They cost more than long-sweep fittings and are sold only in large pipe sizes and in cast iron",
     "They make drainage pipes too quiet to be heard when water flows",
     "They are required everywhere, so the code mandates them on every stack",
     "A short-turn fitting slows flow and clogs; drainage uses long-sweep patterns"
@@ -109,7 +109,7 @@
    "id": "dwv-009",
    "q": "An individual (back) vent serves:",
    "choices": [
-    "Only roofs, where it is connected to the flashing around the stack",
+    "Only roofs and gutters, where it connects to the flashing of the stack",
     "Gas lines, where it carries fuel gas away from appliances",
     "Whole buildings at once, from a single main vent at the roof",
     "A single trap, connecting downstream of the trap to the vent system"
@@ -161,7 +161,7 @@
    "id": "dwv-013",
    "q": "A sanitary tee on its back (horizontal) is:",
    "choices": [
-    "Always required, as the code calls for it at every change of direction",
+    "Required at every horizontal change of direction in any drainage piping run by the code",
     "A vent fitting only by name, and used with a cleanout at the base",
     "Used for gas piping only, where it joins the branch lines",
     "Not permitted for drainage flow direction changes from horizontal to horizontal"
@@ -174,7 +174,7 @@
    "id": "dwv-014",
    "q": "Floor drains in toilet rooms with water closets are required by the IPC to be protected from seal loss by:",
    "choices": [
-    "Weekly mopping of the room, so that the drain is filled with water",
+    "Weekly mopping of the room, so that the drain is filled with water on a regular cycle",
     "Larger traps only, so the seal is deeper and evaporates slowly",
     "A trap primer or approved trap seal protection device where evaporation is likely",
     "Nothing, as the trap seal is never lost in a drain that is in use"
@@ -187,7 +187,7 @@
    "id": "dwv-015",
    "q": "Offsets in a drainage stack of 45 degrees or less:",
    "choices": [
-    "Are always illegal, so that all stacks must run straight with no offsets",
+    "Are always illegal, so that all stacks must run straight with no offset at all in the building",
     "Are treated as vertical; steeper offsets need additional sizing or venting provisions",
     "Double the pipe size automatically, with a vent at each offset",
     "Require a pump to lift the waste from the lower to the upper pipe"
@@ -215,7 +215,7 @@
    "choices": [
     "To prove the system holds water or air without leaks at required test pressure",
     "For fun, so that the crew has a chance to practise the procedure",
-    "To wash the pipes of dust and cutting debris before the building is occupied",
+    "To prove the pipes are clean of dust and cutting debris before the building is occupied",
     "Tests are optional, and the inspector may waive them on small jobs"
    ],
    "answer": 0,
@@ -228,7 +228,7 @@
    "choices": [
     "Lasts forever, since zinc plating protects the steel in damp soil",
     "Corrodes quickly, which is why code and practice limit buried galvanized drainage",
-    "Is required by code in all buried drainage, because of its strength",
+    "Lasts forever, since the zinc plating protects the steel in damp soil and concrete",
     "Turns to copper over time, so that it forms a stable oxide coating"
    ],
    "answer": 1,
@@ -345,7 +345,7 @@
    "choices": [
     "1 inch",
     "2 inches",
-    "Always 6 inches",
+    "At least 6 inches in size",
     "At least 4 inches in size"
    ],
    "answer": 3,
@@ -358,7 +358,7 @@
    "choices": [
     "1 inch",
     "At least 6 inches",
-    "12 inches",
+    "At least 12 inches",
     "10 feet"
    ],
    "answer": 1,
@@ -384,7 +384,7 @@
    "choices": [
     "Only at the water meter, where the supply enters the building",
     "At each change of direction greater than 45 degrees and at the base of each stack",
-    "At every fixture, whether or not there is a change of direction",
+    "Only at the water meter, where the supply enters the building from the street main",
     "Only on vent piping, and never on the drainage system"
    ],
    "answer": 1,

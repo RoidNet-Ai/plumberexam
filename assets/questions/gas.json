@@ -8,7 +8,7 @@
     "The colour of the appliance and the manufacturer's data plate",
     "The age of the building and the type of gas piping already there",
     "The longest-length method: total connected BTU/h demand and the longest run from the meter",
-    "Random choice by the installer, based on experience and the pipe on hand"
+    "The colour of the appliance and the data on the manufacturer's plate and label, plus its age"
    ],
    "answer": 2,
    "explanation": "IFGC/UPC Chapter 12 tables give capacities in cubic feet per hour or BTU/h for each pipe size at the longest developed length.",
@@ -57,7 +57,7 @@
    "id": "gas-005",
    "q": "CSST (corrugated stainless steel tubing) gas systems must be:",
    "choices": [
-    "Painted red along its full length so that it can be identified later",
+    "Painted red along its full length so that it can be identified later by inspectors",
     "Buried inside walls unprotected, since the tubing resists all impact",
     "Bonded and grounded per the manufacturer and code to reduce lightning damage risk",
     "Installed by anyone, with no training or manufacturer's instructions"
@@ -122,7 +122,7 @@
    "id": "gas-010",
    "q": "Type B gas vent is used for:",
    "choices": [
-    "Wood stoves and other solid-fuel appliances that burn at high temperature",
+    "Wood stoves and other solid-fuel appliances that burn at very high temperature",
     "Category I gas appliances such as natural-draft water heaters and furnaces",
     "Clothes dryer exhaust, which carries moist air and lint outdoors",
     "Kitchen range hoods, which exhaust smoke and grease from the cooking area"
@@ -149,7 +149,7 @@
    "q": "Carbon monoxide is dangerous because it is:",
    "choices": [
     "Bright green in colour, which makes it easy to see near a leak",
-    "Only found outdoors, and never produced by appliances in a building",
+    "Bright green in colour, which makes it easy to see near a leak, so it is easy to avoid",
     "Harmless below 1000 ppm, so that low levels need no action",
     "Colorless and odorless, produced by incomplete combustion, and binds blood hemoglobin"
    ],
@@ -175,7 +175,7 @@
    "q": "Mercaptan odorant is added to fuel gas so that:",
    "choices": [
     "Leaks are detectable by smell at one-fifth of the lower explosive limit",
-    "It burns faster, so the flame is hotter in the appliance burner",
+    "The gas burns faster, so that the flame in the appliance burner is much hotter",
     "Pipes stay clean, as the additive scours the inside of the pipe",
     "It costs more, which discourages the wasteful use of fuel gas"
    ],
@@ -242,7 +242,7 @@
     "Summing connected loads and reading the capacity table row for 30 feet",
     "Guessing 1/2 inch for every line, since it is a common size",
     "Using water supply tables, since the pipe sizes are the same",
-    "Measuring the pipe with a ruler and choosing the next size up"
+    "Guessing 1/2 inch for every line, since it is a common size and works for most loads"
    ],
    "answer": 0,
    "explanation": "Add all connected BTU/h demands, take the longest developed length from meter to farthest appliance, then size each segment from the IFGC table.",

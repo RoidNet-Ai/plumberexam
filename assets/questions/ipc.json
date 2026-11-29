@@ -57,7 +57,7 @@
    "id": "ipc-005",
    "q": "Under the IPC, water supply systems must be protected against backflow primarily to prevent:",
    "choices": [
-    "Low water pressure complaints from occupants on the upper floors",
+    "Low water pressure complaints from the occupants on the upper floors of the building",
     "Frozen pipes in unheated areas of the building during winter",
     "Contamination of the potable water supply by backsiphonage or backpressure",
     "Noise in the pipes, from water hammer and loose pipe straps"
@@ -137,7 +137,7 @@
    "choices": [
     "The colour of the pipe and the material it is made of",
     "Total drainage fixture units connected and the slope of the pipe",
-    "Building height only, with no regard to fixtures or slope",
+    "The colour and the material of the pipe, with no regard to the slope",
     "The inspector's preference on the day of the inspection"
    ],
    "answer": 1,
@@ -189,7 +189,7 @@
    "choices": [
     "1 inch",
     "3 feet",
-    "10 feet",
+    "12 inches, measured from the roof surface",
     "6 inches"
    ],
    "answer": 3,
@@ -202,7 +202,7 @@
    "choices": [
     "S-traps and bell traps, which can siphon their seals",
     "P-traps",
-    "Drum traps used on bathtubs by exception",
+    "P-traps and drum traps, which always hold a deep and reliable water seal",
     "Running traps in approved locations"
    ],
    "answer": 0,
@@ -434,7 +434,7 @@
    "id": "ipc-034",
    "q": "What is the minimum air gap for a backflow-preventing fixture outlet under the IPC?",
    "choices": [
-    "Half the pipe diameter, whatever the size of the effective opening",
+    "Half the diameter of the effective opening, but never less than 6 inches in any case",
     "Twice the diameter of the effective opening, but not less than 1 inch",
     "Exactly 6 inches in all cases, for every size of opening",
     "No gap is needed, since a check valve gives the same protection"
@@ -449,7 +449,7 @@
    "choices": [
     "Above the highest downstream outlet, with no shutoff valve downstream",
     "Below the fixture, so that gravity closes the vent on each use",
-    "Behind a shutoff valve, so the device can be isolated for repair",
+    "Below the lowest downstream outlet, with a shutoff valve downstream of it",
     "On a drain line, so that it lets air into the waste system"
    ],
    "answer": 0,
@@ -460,7 +460,7 @@
    "id": "ipc-036",
    "q": "A potable water system test, if not otherwise stated, is commonly done at:",
    "choices": [
-    "5 psi for 1 minute, which is a quick check for obvious leaks",
+    "Working pressure or 20 psi, whichever is less, held for only 1 minute at the fixtures",
     "Working pressure or 50 psi, whichever is greater, for 15 minutes",
     "5 psi of air held for a day, with a gauge fitted to the line",
     "No test is required, since the water meter shows a leak"

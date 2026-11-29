@@ -96,7 +96,7 @@
    "id": "upc-008",
    "q": "Water supply fixture units (WSFU) in the UPC are used to:",
    "choices": [
-    "Measure rainfall on a roof, so that storm drains can be sized",
+    "Measure rainfall on a roof, so that storm drains can be sized to the likely flow",
     "Size water distribution piping by converting fixture demand to a probable flow",
     "Size gas lines, using the demand of each appliance",
     "Count permits issued for a project in the jurisdiction"
@@ -109,7 +109,7 @@
    "id": "upc-009",
    "q": "Under the UPC, island fixture venting:",
    "choices": [
-    "Is never permitted, and every fixture must connect to a wall stack",
+    "Is never permitted, and every fixture must connect to a wall stack with its own vent",
     "Is permitted with a specific loop/return vent arrangement below the flood rim",
     "Needs no vent, since the fixture is far from the wall",
     "Uses a garden hose to carry air from the fixture to the roof"
@@ -177,7 +177,7 @@
     "Unlisted plastic tubing run through occupied space without protection",
     "Black steel, which is an approved material in a building",
     "Listed CSST installed per its listing and the code",
-    "Copper, where allowed, with proper labelling and the gas type"
+    "Black steel pipe with threaded joints, installed per the code in the building"
    ],
    "answer": 0,
    "explanation": "Gas piping must be an approved material (steel, listed CSST, copper where permitted); unlisted plastic belongs underground only and must transition above grade with an approved riser.",
@@ -278,7 +278,7 @@
    "id": "upc-022",
    "q": "What air test pressure does the UPC call for on drainage piping?",
    "choices": [
-    "1 psi for 1 minute",
+    "10 psi for 5 minutes, on any pipe size",
     "100 psi for 1 hour",
     "No test",
     "5 psi for 15 minutes"
@@ -307,7 +307,7 @@
     "1 inch",
     "2 feet",
     "6 inches",
-    "10 feet"
+    "12 inches, measured from the roof surface"
    ],
    "answer": 2,
    "explanation": "Vents extend at least 6 inches above the roof (more in snow areas).",
@@ -330,7 +330,7 @@
    "id": "upc-026",
    "q": "A toilet flush volume under UPC and federal rules is limited to:",
    "choices": [
-    "0.5 gallons",
+    "3.5 gallons per flush",
     "3.5 gallons",
     "1.6 gallons per flush",
     "5 gallons"
@@ -346,7 +346,7 @@
     "For kitchen sinks only",
     "Never, S-traps are prohibited",
     "For lavatories only",
-    "When the vent is oversized"
+    "Only when the vent is oversized, and with a cleanout"
    ],
    "answer": 1,
    "explanation": "S-traps can self-siphon and lose their seal.",
@@ -357,7 +357,7 @@
    "q": "What material is NOT approved for above-ground drainage under the UPC?",
    "choices": [
     "ABS, which is approved for above-ground drain and vent systems",
-    "Cast iron, which is approved for drains and vents inside buildings",
+    "ABS, which is approved for above-ground drain and vent systems in all codes",
     "Copper DWV, which is approved for drains, waste and vents",
     "Unlisted or non-code materials such as garden hose or thin-wall tubing"
    ],

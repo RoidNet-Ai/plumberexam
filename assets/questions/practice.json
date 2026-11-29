@@ -34,7 +34,7 @@
     "2 pounds",
     "20 pounds",
     "8.34 pounds",
-    "100 pounds"
+    "6.12 pounds, at the standard water temperature"
    ],
    "answer": 2,
    "explanation": "Water weighs 8.34 lb per gallon (62.4 lb per cubic foot); used for heater and pipe load questions.",
@@ -60,7 +60,7 @@
     "Add weight to the pipe, so it holds still in the vise",
     "Cool and lubricate the dies for clean threads and longer die life",
     "Colour the pipe, so the threaded area can be seen",
-    "Nothing, since oil is for show and has no effect on the threads"
+    "Add weight to the pipe, so it holds still in the vise while the dies cut it"
    ],
    "answer": 1,
    "explanation": "Dry threading tears metal and overheats dies; generous cutting oil gives full, sharp threads that seal.",
@@ -148,7 +148,7 @@
    "id": "pm-012",
    "q": "Cast iron no-hub pipe joints are made with:",
    "choices": [
-    "Lead and oakum only, poured and caulked in each hub joint",
+    "Lead and oakum only, poured and caulked in each hub joint with a hot ladle",
     "Neoprene gaskets and stainless steel shielded couplings torqued to spec",
     "Solvent cement, brushed on the pipe and the fitting",
     "Duct tape wrapped around the joint, to hold it tight"
@@ -163,7 +163,7 @@
    "choices": [
     "Two pumps, one for the inlet and one for the outlet",
     "A meter and a vent, one for flow and one for gas",
-    "A filter and a faucet, one for the supply and one for the drain",
+    "Two pumps, one for the inlet and one for the outlet, with a vent between the pair",
     "The septic tank (settling/treatment) and the disposal field (soil absorption)"
    ],
    "answer": 3,
@@ -213,7 +213,7 @@
    "id": "pm-017",
    "q": "The uniform plumbing exam often asks about a wye and 1/8 bend combination because together they form:",
    "choices": [
-    "A cross connection between potable and nonpotable water",
+    "A cross connection between the potable and the nonpotable water lines",
     "A long-sweep 90 for vertical-to-horizontal drainage changes",
     "A gas valve that shuts off the supply to an appliance",
     "A vent cap that keeps rain out of the stack at the roof"
@@ -265,7 +265,7 @@
    "id": "pm-021",
    "q": "A 22.5 degree offset has a travel multiplier of about:",
    "choices": [
-    "1.414",
+    "1.414 times the offset",
     "1.155",
     "5.126",
     "2.613 times the offset"
@@ -280,7 +280,7 @@
    "choices": [
     "2.0",
     "1.155 times the offset",
-    "1.414",
+    "2.613 times the offset",
     "2.613"
    ],
    "answer": 1,
@@ -291,7 +291,7 @@
    "id": "pm-023",
    "q": "A 30 degree offset has a travel multiplier of:",
    "choices": [
-    "1.155",
+    "1.414 times the offset",
     "2.0 times the offset",
     "1.414",
     "5.0"
@@ -306,7 +306,7 @@
    "choices": [
     "About 2.1 percent",
     "10 percent",
-    "0.25 percent",
+    "About 4.2 percent grade, from a 1/2 inch drop",
     "25 percent"
    ],
    "answer": 0,
@@ -330,7 +330,7 @@
    "id": "pm-026",
    "q": "Before starting a pressure test on a new water line you should:",
    "choices": [
-    "Open all faucets, so that the pressure is released as air leaves",
+    "Open all faucets and valves, so that the test pressure can escape as air leaves",
     "Remove the test gauge, so the line holds pressure by itself",
     "Only test overnight, so temperature changes can be ignored",
     "Isolate water heaters, meters and devices not rated for the test pressure"
@@ -410,7 +410,7 @@
    "choices": [
     "Perfect operation",
     "A venting problem or partial blockage",
-    "Too high water pressure",
+    "A faulty water meter or an overly high water pressure",
     "A bad meter"
    ],
    "answer": 1,

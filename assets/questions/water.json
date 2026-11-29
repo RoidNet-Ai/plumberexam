@@ -306,7 +306,7 @@
    "choices": [
     "1 gallon",
     "5 gallons",
-    "12 gallons",
+    "4.25 gallons, at the standard temperature",
     "7.48 gallons"
    ],
    "answer": 3,
@@ -333,7 +333,7 @@
     "Every 10 feet",
     "Every 12 feet",
     "At most every 32 inches",
-    "Every 15 inches"
+    "At most every 10 feet, as for rigid pipe"
    ],
    "answer": 2,
    "explanation": "PEX flexes easily and needs closer supports than rigid pipe.",
@@ -345,7 +345,7 @@
    "choices": [
     "At most every 6 feet",
     "Every 20 feet",
-    "Every 12 inches",
+    "At most every 12 feet",
     "Every 15 feet"
    ],
    "answer": 0,
@@ -358,7 +358,7 @@
    "choices": [
     "Lawn irrigation systems",
     "Gas piping",
-    "Drainage stacks",
+    "Gas piping systems indoors",
     "Sump pits"
    ],
    "answer": 0,
@@ -372,7 +372,7 @@
     "Outdoors",
     "With a shutoff valve downstream",
     "On a hose bibb",
-    "Above the highest outlet"
+    "With a shutoff valve upstream of it, or on a hose bibb outdoors"
    ],
    "answer": 1,
    "explanation": "A downstream valve would hold pressure on the AVB, which only works under atmospheric conditions.",
@@ -383,7 +383,7 @@
    "q": "A double check valve assembly is generally acceptable for:",
    "choices": [
     "Sewage connections",
-    "Chemical injection with toxic chemicals",
+    "High-hazard connections such as sewage or toxic chemicals",
     "Medical gas lines",
     "Low-hazard (non-health-hazard) cross-connections"
    ],
