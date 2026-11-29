@@ -429,6 +429,58 @@
    "answer": 3,
    "explanation": "Unvented traps can siphon dry and let sewer gas enter the building.",
    "source": "IPC 2021 Chapter 9 (verify adopted edition)"
+  },
+  {
+   "id": "ipc-034",
+   "q": "What is the minimum air gap for a backflow-preventing fixture outlet under the IPC?",
+   "choices": [
+    "Half the pipe diameter",
+    "Twice the diameter of the effective opening, but not less than 1 inch",
+    "Exactly 6 inches",
+    "No gap is needed"
+   ],
+   "answer": 1,
+   "explanation": "An air gap is the most reliable backflow protection, since there is no physical connection.",
+   "source": "IPC 2021 Section 608.15.1 (verify adopted edition)"
+  },
+  {
+   "id": "ipc-035",
+   "q": "An atmospheric vacuum breaker must be installed:",
+   "choices": [
+    "Above the highest downstream outlet, with no shutoff valve downstream",
+    "Below the fixture",
+    "Behind a shutoff valve",
+    "On a drain line"
+   ],
+   "answer": 0,
+   "explanation": "It cannot hold pressure, so it is not used under continuous pressure.",
+   "source": "ASSE 1001; IPC 2021 Section 608.13.6 (verify adopted edition)"
+  },
+  {
+   "id": "ipc-036",
+   "q": "A potable water system test, if not otherwise stated, is commonly done at:",
+   "choices": [
+    "5 psi for 1 minute",
+    "Working pressure or 50 psi, whichever is greater, for 15 minutes",
+    "5 psi air for a day",
+    "No test is required"
+   ],
+   "answer": 1,
+   "explanation": "Local code can set a different value.",
+   "source": "IPC 2021 Section 312.6 (verify adopted edition)"
+  },
+  {
+   "id": "ipc-037",
+   "q": "Which fitting change in direction is preferred on horizontal drainage to reduce stoppage?",
+   "choices": [
+    "Short-turn elbows",
+    "Sanitary tee on its back",
+    "Long-sweep or wye and 1/8 bend fittings",
+    "Close nipple"
+   ],
+   "answer": 2,
+   "explanation": "Sweeping turns keep solids moving.",
+   "source": "IPC 2021 Section 706 (verify adopted edition)"
   }
  ]
 }

@@ -5,12 +5,12 @@
    "id": "upc-001",
    "q": "Under the UPC, what is the minimum trap arm length from trap weir to vent for a 2 inch drain?",
    "choices": [
+    "Not less than 2 pipe diameters and up to 5 feet at 1/4 inch per foot",
     "1 inch",
     "20 feet",
-    "No limit",
-    "Not less than 2 pipe diameters and up to 5 feet at 1/4 inch per foot"
+    "No limit"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "UPC Table 1002.2 limits a 2 inch trap arm to 5 feet; all trap arms must be at least 2 pipe diameters long.",
    "source": "UPC 2021 Table 1002.2 (verify adopted edition)"
   },
@@ -31,12 +31,12 @@
    "id": "upc-003",
    "q": "Under the UPC, the minimum size of a horizontal fixture branch serving a water closet is:",
    "choices": [
-    "3 inches",
     "1-1/2 inches",
     "2 inches",
+    "3 inches",
     "6 inches"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A water closet discharges 4 DFU and needs at least a 3 inch drain under UPC Table 703.2.",
    "source": "UPC 2021 Table 703.2 (verify adopted edition)"
   },
@@ -46,10 +46,10 @@
    "choices": [
     "1 DFU",
     "10 DFU",
-    "4 DFU",
-    "2 DFU"
+    "2 DFU",
+    "4 DFU"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "UPC Table 702.1 assigns a private flush-tank water closet 4 DFU; public-use flushometer types are higher.",
    "source": "UPC 2021 Table 702.1 (verify adopted edition)"
   },
@@ -57,12 +57,12 @@
    "id": "upc-005",
    "q": "Under the UPC, a wet vent is limited because:",
    "choices": [
-    "The wet-vented section also carries waste, so its size and the fixtures allowed on it are restricted",
     "It carries rainwater",
     "It is always illegal",
-    "It can serve water closets freely"
+    "It can serve water closets freely",
+    "The wet-vented section also carries waste, so its size and the fixtures allowed on it are restricted"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "UPC Section 908 restricts wet venting to bathroom groups within limits; the wet-vented pipe must be oversized and water closets need their own vent path rules.",
    "source": "UPC 2021 Section 908 (verify adopted edition)"
   },
@@ -70,12 +70,12 @@
    "id": "upc-006",
    "q": "The UPC requires water heater T&P relief valves to be tested:",
    "choices": [
-    "Never",
     "Per the manufacturer's instructions, with discharge piping full size and draining to an approved location",
+    "Never",
     "Only every 20 years",
     "By removing them"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "UPC Section 608.5 covers relief valve discharge: full-size piping, gravity drainage, visible termination, no threads on the end.",
    "source": "UPC 2021 Chapter 6 (verify adopted edition)"
   },
@@ -97,11 +97,11 @@
    "q": "Water supply fixture units (WSFU) in the UPC are used to:",
    "choices": [
     "Measure rainfall",
+    "Size water distribution piping by converting fixture demand to a probable flow",
     "Size gas lines",
-    "Count permits",
-    "Size water distribution piping by converting fixture demand to a probable flow"
+    "Count permits"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "WSFU values from UPC Table 610.3 feed the sizing charts in Appendix A to pick meter, service and distribution pipe sizes.",
    "source": "UPC 2021 Chapter 6 and Appendix A (verify adopted edition)"
   },
@@ -110,11 +110,11 @@
    "q": "Under the UPC, island fixture venting:",
    "choices": [
     "Is never permitted",
+    "Is permitted with a specific loop/return vent arrangement below the flood rim",
     "Needs no vent",
-    "Uses garden hose",
-    "Is permitted with a specific loop/return vent arrangement below the flood rim"
+    "Uses garden hose"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The UPC allows island venting for sinks that cannot reach a wall vent, using a rise-and-return loop taken off below the trap arm.",
    "source": "UPC 2021 Section 909 (verify adopted edition)"
   },
@@ -122,12 +122,12 @@
    "id": "upc-010",
    "q": "The UPC minimum trap size for a shower is:",
    "choices": [
-    "2 inches",
     "1-1/4 inches",
     "1-1/2 inches",
+    "2 inches",
     "4 inches"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "UPC Table 702.1 requires 2 inch traps and drains for showers (3 inches for multiple-head showers), stricter than some IPC allowances.",
    "source": "UPC 2021 Table 702.1 (verify adopted edition)"
   },
@@ -135,12 +135,12 @@
    "id": "upc-011",
    "q": "Under the UPC, cleanouts are required:",
    "choices": [
+    "At the base of stacks, at changes of direction over 45 degrees, and at set intervals in horizontal drains",
     "Only outdoors",
     "Never",
-    "At the base of stacks, at changes of direction over 45 degrees, and at set intervals in horizontal drains",
     "Only for gas lines"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "UPC Chapter 7 requires cleanouts at the base of each stack, at aggregate direction changes over 135 degrees, and at maximum 100-foot intervals in horizontal lines.",
    "source": "UPC 2021 Section 707 (verify adopted edition)"
   },
@@ -149,11 +149,11 @@
    "q": "The UPC requires backwater valves where:",
    "choices": [
     "On every house",
-    "Fixtures are below the elevation of the next upstream manhole cover and subject to backflow from the public sewer",
     "Only in flood zones",
-    "On roof vents"
+    "On roof vents",
+    "Fixtures are below the elevation of the next upstream manhole cover and subject to backflow from the public sewer"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "UPC Section 710.3 protects low fixtures from sewage backup with an accessible backwater valve on the building drain branch.",
    "source": "UPC 2021 Section 710.3 (verify adopted edition)"
   },
@@ -162,11 +162,11 @@
    "q": "Under the UPC, an air gap for a water inlet must be at least:",
    "choices": [
     "1/4 inch always",
-    "Twice the diameter of the effective opening, but never less than 1 inch",
     "10 feet",
+    "Twice the diameter of the effective opening, but never less than 1 inch",
     "Zero - air gaps are banned"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "UPC Table 603.3.1 sets minimum air gaps: at least 1 inch and twice the supply opening diameter where not near a wall.",
    "source": "UPC 2021 Table 603.3.1 (verify adopted edition)"
   },
@@ -174,12 +174,12 @@
    "id": "upc-014",
    "q": "Under the UPC, which material may NOT be used for gas piping inside a building?",
    "choices": [
+    "Unlisted plastic tubing run through occupied space without protection",
     "Black steel",
     "Listed CSST per its listing",
-    "Unlisted plastic tubing run through occupied space without protection",
     "Copper where allowed with proper labeling"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Gas piping must be an approved material (steel, listed CSST, copper where permitted); unlisted plastic belongs underground only and must transition above grade with an approved riser.",
    "source": "UPC 2021 Chapter 12 (verify adopted edition)"
   },
@@ -187,12 +187,12 @@
    "id": "upc-015",
    "q": "UPC rules on gas pipe sizing use:",
    "choices": [
-    "Length and demand in BTU/h (or cubic feet per hour) per the sizing tables",
     "Room color",
+    "Length and demand in BTU/h (or cubic feet per hour) per the sizing tables",
     "Pipe weight only",
     "Random selection"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Chapter 12 tables size gas piping by the longest-length method: total connected BTU/h demand against the longest run to the meter.",
    "source": "UPC 2021 Chapter 12 sizing tables (verify adopted edition)"
   },
@@ -213,12 +213,12 @@
    "id": "upc-017",
    "q": "The UPC minimum depth of the water seal in a trap is:",
    "choices": [
+    "2 inches and not more than 4 inches",
     "1/8 inch",
     "12 inches",
-    "2 inches and not more than 4 inches",
     "No seal needed"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "UPC Section 1005 requires trap seals of at least 2 and at most 4 inches deep.",
    "source": "UPC 2021 Section 1005 (verify adopted edition)"
   },
@@ -226,12 +226,12 @@
    "id": "upc-018",
    "q": "Under the UPC, expansion tanks are required on water systems when:",
    "choices": [
-    "A closed system is created by a check valve or backflow preventer and water heating would build pressure",
     "Never",
     "Only on wells",
-    "Only in high-rise"
+    "Only in high-rise",
+    "A closed system is created by a check valve or backflow preventer and water heating would build pressure"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Thermal expansion in closed systems must be controlled with an approved expansion device to protect the water heater and piping.",
    "source": "UPC 2021 Section 608.3 (verify adopted edition)"
   },
@@ -240,11 +240,11 @@
    "q": "The UPC requires vacuum breakers on hose bibbs to prevent:",
    "choices": [
     "Freezing only",
-    "Backsiphonage of contaminated water through a submerged hose",
     "High pressure",
+    "Backsiphonage of contaminated water through a submerged hose",
     "Leaks"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Hose connections need atmospheric vacuum breakers or hose-connection backflow preventers because a hose left in a pool or bucket is a cross-connection.",
    "source": "UPC 2021 Section 603.5 (verify adopted edition)"
   },
@@ -253,11 +253,11 @@
    "q": "Which states commonly adopt the UPC rather than the IPC?",
    "choices": [
     "Only Texas",
+    "Western states such as California, Washington and Nevada",
     "No states",
-    "European countries only",
-    "Western states such as California, Washington and Nevada"
+    "European countries only"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The UPC (IAPMO) dominates in the western US - California, Washington, Oregon, Nevada and others; the IPC (ICC) dominates east of the Rockies. Know which code your jurisdiction adopts.",
    "source": "IAPMO and ICC adoption maps (verify your jurisdiction)"
   },
@@ -292,11 +292,11 @@
    "q": "A UPC water test of drainage piping requires a head of at least:",
    "choices": [
     "2 feet",
-    "5 feet",
     "10 feet",
+    "5 feet",
     "50 feet"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The system is filled to a 10-foot head or to the top of the highest vent.",
    "source": "UPC 2021 Section 723.1 (verify adopted edition)"
   },
@@ -305,11 +305,11 @@
    "q": "Under the UPC a vent must terminate at least how far above the roof?",
    "choices": [
     "1 inch",
-    "6 inches",
     "2 feet",
+    "6 inches",
     "10 feet"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Vents extend at least 6 inches above the roof (more in snow areas).",
    "source": "UPC 2021 Section 906.1 (verify adopted edition)"
   },
@@ -332,10 +332,10 @@
    "choices": [
     "0.5 gallons",
     "3.5 gallons",
-    "5 gallons",
-    "1.6 gallons per flush"
+    "1.6 gallons per flush",
+    "5 gallons"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Federal standards cap toilets at 1.6 gpf, with some states and WaterSense at 1.28.",
    "source": "UPC 2021 Table 402.1; federal rules (verify adopted edition)"
   },
@@ -358,10 +358,10 @@
    "choices": [
     "ABS",
     "Cast iron",
-    "Unlisted or non-code materials such as garden hose or thin-wall tubing",
-    "Copper DWV"
+    "Copper DWV",
+    "Unlisted or non-code materials such as garden hose or thin-wall tubing"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Only listed materials are allowed for drain, waste and vent systems.",
    "source": "UPC 2021 Chapter 7 (verify adopted edition)"
   },
@@ -369,12 +369,12 @@
    "id": "upc-029",
    "q": "Under the UPC a water heater T&P relief valve discharge must:",
    "choices": [
-    "Terminate to a safe point with a full-size, unthreaded, unvalved line",
     "Be capped",
     "Run to a sump with a valve",
+    "Terminate to a safe point with a full-size, unthreaded, unvalved line",
     "Be reduced to 1/2 inch"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Discharge lines must not be reduced, capped or valved.",
    "source": "UPC 2021 Section 504.6 (verify adopted edition)"
   },
@@ -382,14 +382,53 @@
    "id": "upc-030",
    "q": "Under the UPC a backwater valve is installed to prevent:",
    "choices": [
+    "Sewage backflowing into fixtures below the street sewer",
     "Water hammer",
     "Gas leaks",
-    "Sewage backflowing into fixtures below the street sewer",
     "Vent freezing"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Fixtures lower than the next upstream manhole cover need a backwater valve.",
    "source": "UPC 2021 Section 710.1 (verify adopted edition)"
+  },
+  {
+   "id": "upc-031",
+   "q": "What is the UPC minimum clearance in front of a water closet?",
+   "choices": [
+    "15 inches",
+    "24 inches",
+    "12 inches",
+    "6 inches"
+   ],
+   "answer": 1,
+   "explanation": "The UPC requires 15 inches from the centerline to a side wall and 24 inches in front.",
+   "source": "UPC 2021 Section 402.5 (verify adopted edition)"
+  },
+  {
+   "id": "upc-032",
+   "q": "What maximum temperature must a UPC shower control limit water to?",
+   "choices": [
+    "140 degrees F",
+    "100 degrees F",
+    "160 degrees F",
+    "120 degrees F"
+   ],
+   "answer": 3,
+   "explanation": "Pressure-balance, thermostatic or combination valves are used to limit scalding.",
+   "source": "UPC 2021 Section 408.3 (verify adopted edition)"
+  },
+  {
+   "id": "upc-033",
+   "q": "An air gap is best described as:",
+   "choices": [
+    "A pipe fitting",
+    "A sealed valve",
+    "A vent",
+    "A vertical, unobstructed distance between a water outlet and the flood rim of a fixture"
+   ],
+   "answer": 3,
+   "explanation": "It prevents backsiphonage and backpressure by physical separation.",
+   "source": "UPC 2021 Chapter 2 definitions (verify adopted edition)"
   }
  ]
 }
