@@ -128,7 +128,7 @@ void main() {
     });
     final prefs = (await tester.runAsync(SharedPreferences.getInstance))!;
 
-    final repo = QuestionRepository();
+    final repo = QuestionRepository(debugShuffleSeed: 42);
     final main = (await tester.runAsync(() => repo.questionsFor(firstCat)))!;
     final second = cats.length > 1
         ? (await tester.runAsync(() => repo.questionsFor(cats[1]['id'] as String)))!
