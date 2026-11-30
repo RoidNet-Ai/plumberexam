@@ -115,6 +115,7 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
               ('system', context.tr('langSystem')),
               ('en', 'English'),
               ('es', 'Español'),
+              ('ar', 'العربية'),
             ])
               ChoiceChip(
                 label: Text(label),
