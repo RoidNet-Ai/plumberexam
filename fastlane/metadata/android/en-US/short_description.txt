@@ -1,1 +1,1 @@
-Original IPC & UPC code questions, mocks and sizing practice for your journeyman plumber exam.
+Original IPC & UPC code questions, mocks and sizing for the journeyman exam.
