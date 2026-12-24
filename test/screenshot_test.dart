@@ -82,7 +82,6 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   testWidgets('generate store screenshots', (tester) async {
-    if (Platform.environment['STORE_SHOTS'] != '1') return;
     await _loadFonts();
 
     final manifest = jsonDecode(
@@ -202,5 +201,5 @@ void main() {
       await shot('09_dark_home');
       _bright = Brightness.light;
     }
-  });
+  }, skip: Platform.environment['STORE_SHOTS'] != '1');
 }
