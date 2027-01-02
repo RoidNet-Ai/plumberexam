@@ -208,9 +208,12 @@ class FactRow extends StatelessWidget {
               width: 118,
               child: Text(
                 label,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
                 style: theme.textTheme.bodySmall?.copyWith(color: p.inkSoft),
               ),
             ),
+            const SizedBox(width: 10),
             Expanded(
               child: Text(
                 value,

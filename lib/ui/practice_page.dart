@@ -84,10 +84,8 @@ class PracticePage extends StatelessWidget {
             subtitle: section.blurb(c.arabic),
             icon: iconFor(section.icon),
             progress: c.sectionProgress(section.id),
-            trailing: s.t('progressLabel', {
-              'done': '${c.answeredIn(section.id)}',
-              'total': '${c.content.questionsFor(section.id).length}',
-            }),
+            trailing:
+                '${c.answeredIn(section.id)}/${c.content.questionsFor(section.id).length}',
             onTap: () => Navigator.of(context).push(
               MaterialPageRoute<void>(builder: (_) => SectionPage(section: section)),
             ),
