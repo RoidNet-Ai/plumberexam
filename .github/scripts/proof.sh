@@ -107,8 +107,13 @@ for LANG_CODE in en ar; do
   adb uninstall "$PKG"
 done
 
-# The build a person installs: no forced language, so it follows the phone.
-echo "=== store build"
+# The builds a person installs.
+#
+# The universal APK is what a store would take; it is ~55 MB and the delivery
+# channel to Mohammed caps a file at 50 MB. So the file he actually receives is
+# the arm64 one, which is the architecture every phone he tests on uses, at
+# about a fifth of the size.
+echo "=== store build (universal)"
 flutter build apk --release \
   --build-name="$VERSION_NAME" \
   --build-number="$VERSION_CODE" \
@@ -116,3 +121,13 @@ flutter build apk --release \
 cp build/app/outputs/flutter-apk/app-release.apk \
   "proof/plumberexam-$VERSION_NAME+$VERSION_CODE.apk"
 sha256sum "proof/plumberexam-$VERSION_NAME+$VERSION_CODE.apk"
+
+echo "=== delivery build (arm64)"
+flutter build apk --release \
+  --target-platform android-arm64 \
+  --build-name="$VERSION_NAME" \
+  --build-number="$VERSION_CODE" \
+  -PallowDebugSigning=true
+cp build/app/outputs/flutter-apk/app-release.apk \
+  "proof/plumberexam-$VERSION_NAME-arm64.apk"
+sha256sum "proof/plumberexam-$VERSION_NAME-arm64.apk"
