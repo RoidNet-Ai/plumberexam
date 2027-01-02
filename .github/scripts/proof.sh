@@ -1,8 +1,12 @@
 #!/usr/bin/env bash
 # Build the release twice, once per language, install each on the emulator,
-# launch it, and keep a screenshot and the logcat. Called by the emulator
-# runner's single-line script, because that runner flattens a multi-line
-# script into one line and a shell loop does not survive that.
+# launch it, prove the first-run page, the home screen and the double-back
+# guard, and keep the screenshots and the logcat. Then build one plain release
+# APK, the one a person installs, and keep that too.
+#
+# Called by the emulator runner's single-line script, because that runner
+# flattens a multi-line script into one line and a shell loop does not survive
+# that.
 set -euo pipefail
 
 VERSION_NAME="${VERSION_NAME:-1.0.0}"
@@ -10,6 +14,21 @@ VERSION_CODE="${VERSION_CODE:-1}"
 PKG="com.roidnet.plumberexam"
 
 mkdir -p proof
+
+# Screen size in pixels, so a tap lands where the button is on any emulator.
+screen_size() {
+  adb shell wm size | tr -d '\r' | awk -F'[: ]+' '{print $3}'
+}
+
+# tap_fraction X Y : tap at a fraction of the screen width and height.
+tap_fraction() {
+  local size w h
+  size=$(screen_size)
+  w=${size%x*}
+  h=${size#*x}
+  adb shell input tap "$((w * $1 / 100))" "$((h * $2 / 100))"
+}
+
 for LANG_CODE in en ar; do
   echo "=== $LANG_CODE"
   flutter pub get
@@ -29,24 +48,58 @@ for LANG_CODE in en ar; do
   adb logcat -c
   adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1
   sleep 25
+  adb shell screencap -p "/sdcard/intro-$LANG_CODE.png"
+  adb pull "/sdcard/intro-$LANG_CODE.png" "proof/intro-$LANG_CODE.png"
+
+  # The first-run page: Skip is in the leading corner for Arabic and the
+  # trailing corner for English, because the whole layout mirrors.
+  if [ "$LANG_CODE" = "ar" ]; then
+    tap_fraction 12 6
+  else
+    tap_fraction 88 6
+  fi
+  sleep 4
+  # The paywall opens once after the first-run pages, and closing it opens the
+  # discount. Back dismisses a sheet, so two backs reach home without guessing
+  # where a button is.
+  adb shell input keyevent KEYCODE_BACK
+  sleep 3
+  adb shell input keyevent KEYCODE_BACK
+  sleep 3
   adb shell screencap -p "/sdcard/home-$LANG_CODE.png"
   adb pull "/sdcard/home-$LANG_CODE.png" "proof/home-$LANG_CODE.png"
+
+  # The double-back guard: the first press on home must leave the app running
+  # and say what the second press does.
+  adb shell input keyevent KEYCODE_BACK
+  sleep 1
+  adb shell screencap -p "/sdcard/back-$LANG_CODE.png"
+  adb pull "/sdcard/back-$LANG_CODE.png" "proof/back-$LANG_CODE.png"
+  PID_AFTER_FIRST=$(adb shell pidof "$PKG" 2>/dev/null | tr -d '\r' || true)
+  echo "pid_after_first_back=${PID_AFTER_FIRST:-none}"
+  if [ -z "$PID_AFTER_FIRST" ]; then echo "the app exited on one back press"; exit 1; fi
+
+  adb shell input keyevent KEYCODE_BACK
+  sleep 2
+  PID_AFTER_SECOND=$(adb shell pidof "$PKG" 2>/dev/null | tr -d '\r' || true)
+  echo "pid_after_second_back=${PID_AFTER_SECOND:-none}"
+  if [ -n "$PID_AFTER_SECOND" ]; then echo "the app did not exit on the second back press"; exit 1; fi
+
   adb logcat -d > "proof/logcat-$LANG_CODE.txt"
 
   # Read the state before judging it: a check that prints nothing and exits 1
   # says nothing about which of the two conditions failed.
-  PID=$(adb shell pidof "$PKG" 2>/dev/null | tr -d '\r' || true)
-  # The pid is the proof that matters: the process is alive 25 seconds after
-  # launch. The window line is printed as a second signal, but it is not a
-  # gate, because its shape differs between API levels and a gate that cannot
-  # find its own line fails a build that worked.
   FOCUS=$(adb shell dumpsys window 2>/dev/null | grep -m1 mCurrentFocus || true)
-  echo "pid=${PID:-none}"
   echo "focus=${FOCUS:-none}"
-  if [ -z "$PID" ]; then echo "the app is not running after launch"; exit 1; fi
-  case "$FOCUS" in
-    *airfryerrecipes*) echo "the app has the focused window" ;;
-    *) echo "note: focus line did not name the app; the pid and the screenshot are the proof" ;;
-  esac
   adb uninstall "$PKG"
 done
+
+# The build a person installs: no forced language, so it follows the phone.
+echo "=== store build"
+flutter build apk --release \
+  --build-name="$VERSION_NAME" \
+  --build-number="$VERSION_CODE" \
+  -PallowDebugSigning=true
+cp build/app/outputs/flutter-apk/app-release.apk \
+  "proof/plumberexam-$VERSION_NAME+$VERSION_CODE.apk"
+sha256sum "proof/plumberexam-$VERSION_NAME+$VERSION_CODE.apk"
