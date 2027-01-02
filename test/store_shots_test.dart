@@ -72,7 +72,7 @@ Future<void> _capture(WidgetTester tester, String name) async {
   // toImage needs the real raster, and the fake clock of a widget test does
   // not run one. Without runAsync it never returns.
   await tester.runAsync(() async {
-    image = await boundary.toImage(pixelRatio: 1);
+    image = await boundary.toImage(pixelRatio: 3);
     bytes = await image.toByteData(format: ui.ImageByteFormat.png);
   });
   final dir = Directory('store/captures');
@@ -103,7 +103,9 @@ void main() {
     testWidgets('capture $lang', (tester) async {
       await tester.runAsync(_loadFonts);
       tester.view.physicalSize = const Size(_width, _height);
-      tester.view.devicePixelRatio = 1;
+      // A real phone, not a 1080 dp tablet: the logical size is 360x640 and the
+      // pixels come from the ratio, so a capture is the same layout a person sees.
+      tester.view.devicePixelRatio = 3;
       addTearDown(tester.view.reset);
 
       // A store shot of an empty screen is a shot of nothing: the captures run
