@@ -40,21 +40,25 @@ computed rather than typed. `python3 content_src/build.py` writes
 
 ## Products
 
-RevenueCat project `plumberexam` (`proj930c4cf2`), one `pro` entitlement, two
-offerings. Read back from the API on 2 January 2027.
+**A documented proposal, not created records.** Musa's instruction on issue #73
+(2 January 2027 12:41) is that no agent creates a product or a price in Google
+Play, App Store Connect or RevenueCat; the matrix is documented and the paywall
+reads the real price from the store. `store/products-proposal.md` holds the
+matrix, the competitor evidence and the exact state of the RevenueCat project
+that already existed before that instruction.
 
 | Product (Play) | Product (App Store) | Offering | Intended price | Trial |
 |---|---|---|---|---|
-| `pro_weekly:weekly` | `com.roidnet.plumberexam.pro_weekly` | default | $6.99 / week | none |
+| `pro_weekly:weekly` | `...pro_weekly` | default | $6.99 / week | none |
 | `pro_monthly:monthly` | `...pro_monthly` | default | $12.99 / month | 3 days |
 | `pro_yearly:yearly` | `...pro_yearly` | default | $34.99 / year | 7 days |
 | `pro_lifetime` | `...pro_lifetime` | default | $49.99 once | none |
 | `pro_yrdisc:yearly-discount` | `...pro_yrdisc` | welcome | $24.99 first year | — |
 | `pro_lifetime_discount` | `...pro_lifetime_discount` | welcome | $39.99 once | — |
 
-The trials are a proposal: a trial lives on the store product, and the store
-products do not exist until the app records do. The app never mentions a trial
-unless the store product carries one.
+The app shows the store's price whenever the store answers, and says the store
+has not answered when it has not. A trial is only mentioned when the store
+product itself carries one.
 
 ## Build and check
 
