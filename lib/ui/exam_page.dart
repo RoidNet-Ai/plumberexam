@@ -34,14 +34,8 @@ class ExamIntroPage extends StatelessWidget {
             child: ListView(
               padding: const EdgeInsets.all(20),
               children: [
-                Text(s.t('kickerExam').toUpperCase(),
-                    style: theme.textTheme.labelMedium?.copyWith(
-                      color: p.primary,
-                      letterSpacing: 1,
-                    )),
-                const SizedBox(height: 6),
-                Text(s.t('examTitle'), style: theme.textTheme.headlineMedium),
-                const SizedBox(height: 8),
+                // The app bar already names the page; the body opens with what
+                // the paper is, not with the same title again.
                 Text(s.t('examSub'), style: theme.textTheme.bodyLarge),
                 const SizedBox(height: 18),
                 Container(

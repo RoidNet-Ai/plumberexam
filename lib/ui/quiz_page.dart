@@ -9,7 +9,6 @@ import '../core/theme.dart';
 import '../data/models.dart';
 import '../data/store.dart';
 import 'parts.dart';
-import 'widgets.dart';
 import 'paywall.dart';
 
 /// One practice session: ten questions, the explanation after each answer, and
@@ -104,7 +103,6 @@ class _QuizPageState extends State<QuizPage> {
     final q = _question;
     final text = q.text(c.arabic);
     final total = widget.questions.length;
-    final section = c.content.section(q.sectionId);
 
     return Scaffold(
       appBar: AppBar(
@@ -139,8 +137,6 @@ class _QuizPageState extends State<QuizPage> {
                         ),
                       ),
                     ),
-                    if (section != null)
-                      Pill(text: section.label(c.arabic), tone: PillTone.quiet),
                   ],
                 ),
                 const SizedBox(height: 8),

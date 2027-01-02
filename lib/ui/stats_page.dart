@@ -81,32 +81,31 @@ class StatsPage extends StatelessWidget {
               children: [
                 for (final section in c.content.sections)
                   Padding(
-                    padding: const EdgeInsets.only(bottom: 12),
-                    child: Row(
+                    padding: const EdgeInsets.only(bottom: 14),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Icon(iconFor(section.icon), size: 18, color: p.primary),
-                        const SizedBox(width: 10),
-                        Expanded(
-                          child: Text(
-                            section.label(c.arabic),
-                            style: theme.textTheme.bodyMedium,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                          ),
+                        Row(
+                          children: [
+                            Icon(iconFor(section.icon), size: 18, color: p.primary),
+                            const SizedBox(width: 10),
+                            // The topic name gets the whole line: a name cut to
+                            // an ellipsis tells the reader nothing.
+                            Expanded(
+                              child: Text(
+                                section.label(c.arabic),
+                                style: theme.textTheme.bodyMedium,
+                              ),
+                            ),
+                            const SizedBox(width: 8),
+                            Text(
+                              '${c.answeredIn(section.id)}/${c.content.questionsFor(section.id).length}',
+                              style: theme.textTheme.labelSmall,
+                            ),
+                          ],
                         ),
-                        const SizedBox(width: 8),
-                        SizedBox(
-                          width: 90,
-                          child: ProgressLine(
-                            value: c.sectionProgress(section.id),
-                            height: 6,
-                          ),
-                        ),
-                        const SizedBox(width: 8),
-                        Text(
-                          '${c.answeredIn(section.id)}/${c.content.questionsFor(section.id).length}',
-                          style: theme.textTheme.labelSmall,
-                        ),
+                        const SizedBox(height: 6),
+                        ProgressLine(value: c.sectionProgress(section.id), height: 6),
                       ],
                     ),
                   ),
