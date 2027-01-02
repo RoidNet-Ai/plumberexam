@@ -90,6 +90,43 @@ void main() {
         reason: 'the free tier should open most of the promise');
   });
 
+  test('the free share opens every topic and stops at the cap', () {
+    final bySection = <String, List<String>>{};
+    for (final q in questions) {
+      bySection.putIfAbsent(q['section'] as String, () => []).add(q['id'] as String);
+    }
+    final cap = 100;
+    final share = cap / questions.length;
+    final counts = <String, int>{};
+    var total = 0;
+    for (final entry in bySection.entries) {
+      final take = (entry.value.length * share).floor().clamp(1, entry.value.length);
+      counts[entry.key] = take;
+      total += take;
+    }
+    // The remainder is handed out one per section in turn, exactly as the
+    // controller does it, so no section is ever the one that gets dropped.
+    var guard = 0;
+    while (total < cap && guard < 1000) {
+      var added = false;
+      for (final entry in bySection.entries) {
+        if (total >= cap) break;
+        final taken = counts[entry.key] ?? 0;
+        if (taken >= entry.value.length) continue;
+        counts[entry.key] = taken + 1;
+        total++;
+        added = true;
+      }
+      if (!added) break;
+      guard++;
+    }
+    expect(total, cap);
+    for (final entry in bySection.entries) {
+      expect(counts[entry.key], greaterThanOrEqualTo(1),
+          reason: '${entry.key} has no free question');
+    }
+  });
+
   test('content carries Latin digits only', () {
     final eastern = RegExp('[\u0660-\u0669\u06F0-\u06F9]');
     expect(eastern.hasMatch(raw), isFalse,

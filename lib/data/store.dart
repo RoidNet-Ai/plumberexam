@@ -210,42 +210,55 @@ class AppController extends ChangeNotifier {
   /// The free questions are spread across the sections, so every section shows
   /// something usable instead of the first section being free and the rest
   /// locked.
-  late final Set<String> _freeQuestions = _buildFreeQuestions();
+  late final Set<String> _freeQuestions =
+      _buildFree(content.questions, (q) => q.sectionId, (q) => q.id, freeQuestionCap);
 
-  Set<String> _buildFreeQuestions() {
+  late final Set<String> _freeLessons =
+      _buildFree(content.lessons, (l) => l.sectionId, (l) => l.id, freeLessonCap);
+
+  /// The free set: a share of every section, trimmed to the cap without ever
+  /// emptying a section.
+  ///
+  /// Trimming a per-section set by id is how the last sections in alphabetical
+  /// order end up entirely locked, which is the one thing the promise says
+  /// cannot happen. So the share is a budget: every section takes its floor
+  /// share, then the remainder is handed out one per section in turn.
+  Set<String> _buildFree<T>(
+    List<T> items,
+    String Function(T) sectionOf,
+    String Function(T) idOf,
+    int cap,
+  ) {
+    if (items.isEmpty) return {};
+    final bySection = <String, List<T>>{};
+    for (final item in items) {
+      bySection.putIfAbsent(sectionOf(item), () => []).add(item);
+    }
+    final share = cap / items.length;
     final out = <String>{};
-    for (final section in content.sections) {
-      final list = content.questionsFor(section.id);
-      final take = (list.length * 0.35).ceil();
-      for (var i = 0; i < take && i < list.length; i++) {
-        out.add(list[i].id);
+    final counts = <String, int>{};
+    for (final entry in bySection.entries) {
+      final take = (entry.value.length * share).floor().clamp(1, entry.value.length);
+      counts[entry.key] = take;
+      for (var i = 0; i < take; i++) {
+        out.add(idOf(entry.value[i]));
       }
     }
-    if (out.length > freeQuestionCap) {
-      final keep = out.toList()..sort();
-      out
-        ..clear()
-        ..addAll(keep.take(freeQuestionCap));
-    }
-    return out;
-  }
-
-  late final Set<String> _freeLessons = _buildFreeLessons();
-
-  Set<String> _buildFreeLessons() {
-    final out = <String>{};
-    for (final section in content.sections) {
-      final list = content.lessonsFor(section.id);
-      final take = (list.length * 0.35).ceil();
-      for (var i = 0; i < take && i < list.length; i++) {
-        out.add(list[i].id);
+    // Hand the remainder out one per section, in order, until the budget is
+    // spent or every section is fully open.
+    final order = bySection.keys.toList();
+    while (out.length < cap) {
+      var added = false;
+      for (final id in order) {
+        if (out.length >= cap) break;
+        final list = bySection[id]!;
+        final taken = counts[id] ?? 0;
+        if (taken >= list.length) continue;
+        out.add(idOf(list[taken]));
+        counts[id] = taken + 1;
+        added = true;
       }
-    }
-    if (out.length > freeLessonCap) {
-      final keep = out.toList()..sort();
-      out
-        ..clear()
-        ..addAll(keep.take(freeLessonCap));
+      if (!added) break;
     }
     return out;
   }
