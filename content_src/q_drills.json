@@ -1,0 +1,5202 @@
+[
+ {
+  "id": "drill-001",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 15 foot run. How much does it drop in total?",
+   "choices": [
+    "2.75",
+    "5.75",
+    "3.75",
+    "4.75"
+   ],
+   "why": "The rate times the run: 15 times 0.25 is 3.75 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 15 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "2.75",
+    "5.75",
+    "3.75",
+    "4.75"
+   ],
+   "why": "المعدل في الطول: 15 في 0.25 تساوي 3.75 بوصة."
+  }
+ },
+ {
+  "id": "drill-002",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 30 foot run. How much does it drop in total?",
+   "choices": [
+    "7.5",
+    "6.5",
+    "8.5",
+    "9.5"
+   ],
+   "why": "The rate times the run: 30 times 0.25 is 7.5 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 30 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "7.5",
+    "6.5",
+    "8.5",
+    "9.5"
+   ],
+   "why": "المعدل في الطول: 30 في 0.25 تساوي 7.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-003",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 8 foot run. How much does it drop in total?",
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "why": "The rate times the run: 8 times 0.25 is 2 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 8 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "why": "المعدل في الطول: 8 في 0.25 تساوي 2 بوصة."
+  }
+ },
+ {
+  "id": "drill-004",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/8 inch per foot over a 25 foot run. How much does it drop in total?",
+   "choices": [
+    "4.12",
+    "5.12",
+    "3.12",
+    "2.12"
+   ],
+   "why": "The rate times the run: 25 times 0.125 is 3.12 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ثمن بوصة لكل قدم على مسافة 25 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "4.12",
+    "5.12",
+    "3.12",
+    "2.12"
+   ],
+   "why": "المعدل في الطول: 25 في 0.125 تساوي 3.12 بوصة."
+  }
+ },
+ {
+  "id": "drill-005",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/8 inch per foot over a 12 foot run. How much does it drop in total?",
+   "choices": [
+    "1.5",
+    "3.5",
+    "0.5",
+    "2.5"
+   ],
+   "why": "The rate times the run: 12 times 0.125 is 1.5 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ثمن بوصة لكل قدم على مسافة 12 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "1.5",
+    "3.5",
+    "0.5",
+    "2.5"
+   ],
+   "why": "المعدل في الطول: 12 في 0.125 تساوي 1.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-006",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 16 foot run. How much does it drop in total?",
+   "choices": [
+    "4",
+    "5",
+    "3",
+    "6"
+   ],
+   "why": "The rate times the run: 16 times 0.25 is 4 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 16 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "4",
+    "5",
+    "3",
+    "6"
+   ],
+   "why": "المعدل في الطول: 16 في 0.25 تساوي 4 بوصة."
+  }
+ },
+ {
+  "id": "drill-007",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 50 foot run. How much does it drop in total?",
+   "choices": [
+    "13.5",
+    "12.5",
+    "11.5",
+    "14.5"
+   ],
+   "why": "The rate times the run: 50 times 0.25 is 12.5 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 50 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "13.5",
+    "12.5",
+    "11.5",
+    "14.5"
+   ],
+   "why": "المعدل في الطول: 50 في 0.25 تساوي 12.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-008",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 32 foot run. How much does it drop in total?",
+   "choices": [
+    "9",
+    "8",
+    "10",
+    "7"
+   ],
+   "why": "The rate times the run: 32 times 0.25 is 8 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 32 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "9",
+    "8",
+    "10",
+    "7"
+   ],
+   "why": "المعدل في الطول: 32 في 0.25 تساوي 8 بوصة."
+  }
+ },
+ {
+  "id": "drill-009",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 10 foot run. How much does it drop in total?",
+   "choices": [
+    "1.5",
+    "3.5",
+    "4.5",
+    "2.5"
+   ],
+   "why": "The rate times the run: 10 times 0.25 is 2.5 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 10 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "1.5",
+    "3.5",
+    "4.5",
+    "2.5"
+   ],
+   "why": "المعدل في الطول: 10 في 0.25 تساوي 2.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-010",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 40 foot run. How much does it drop in total?",
+   "choices": [
+    "10",
+    "11",
+    "12",
+    "9"
+   ],
+   "why": "The rate times the run: 40 times 0.25 is 10 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 40 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "10",
+    "11",
+    "12",
+    "9"
+   ],
+   "why": "المعدل في الطول: 40 في 0.25 تساوي 10 بوصة."
+  }
+ },
+ {
+  "id": "drill-011",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/8 inch per foot over a 45 foot run. How much does it drop in total?",
+   "choices": [
+    "4.62",
+    "7.62",
+    "5.62",
+    "6.62"
+   ],
+   "why": "The rate times the run: 45 times 0.125 is 5.62 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ثمن بوصة لكل قدم على مسافة 45 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "4.62",
+    "7.62",
+    "5.62",
+    "6.62"
+   ],
+   "why": "المعدل في الطول: 45 في 0.125 تساوي 5.62 بوصة."
+  }
+ },
+ {
+  "id": "drill-012",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/8 inch per foot over a 24 foot run. How much does it drop in total?",
+   "choices": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "why": "The rate times the run: 24 times 0.125 is 3 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ثمن بوصة لكل قدم على مسافة 24 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "why": "المعدل في الطول: 24 في 0.125 تساوي 3 بوصة."
+  }
+ },
+ {
+  "id": "drill-013",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 45 foot run. How much does it drop in total?",
+   "choices": [
+    "10.25",
+    "11.25",
+    "12.25",
+    "13.25"
+   ],
+   "why": "The rate times the run: 45 times 0.25 is 11.25 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 45 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "10.25",
+    "11.25",
+    "12.25",
+    "13.25"
+   ],
+   "why": "المعدل في الطول: 45 في 0.25 تساوي 11.25 بوصة."
+  }
+ },
+ {
+  "id": "drill-014",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/8 inch per foot over a 24 foot run. How much does it drop in total?",
+   "choices": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "why": "The rate times the run: 24 times 0.125 is 3 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ثمن بوصة لكل قدم على مسافة 24 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "why": "المعدل في الطول: 24 في 0.125 تساوي 3 بوصة."
+  }
+ },
+ {
+  "id": "drill-015",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/8 inch per foot over a 10 foot run. How much does it drop in total?",
+   "choices": [
+    "1.25",
+    "0.25",
+    "2.25",
+    "3.25"
+   ],
+   "why": "The rate times the run: 10 times 0.125 is 1.25 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ثمن بوصة لكل قدم على مسافة 10 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "1.25",
+    "0.25",
+    "2.25",
+    "3.25"
+   ],
+   "why": "المعدل في الطول: 10 في 0.125 تساوي 1.25 بوصة."
+  }
+ },
+ {
+  "id": "drill-016",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 25 foot run. How much does it drop in total?",
+   "choices": [
+    "8.25",
+    "7.25",
+    "6.25",
+    "5.25"
+   ],
+   "why": "The rate times the run: 25 times 0.25 is 6.25 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 25 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "8.25",
+    "7.25",
+    "6.25",
+    "5.25"
+   ],
+   "why": "المعدل في الطول: 25 في 0.25 تساوي 6.25 بوصة."
+  }
+ },
+ {
+  "id": "drill-017",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 12 foot run. How much does it drop in total?",
+   "choices": [
+    "4",
+    "2",
+    "5",
+    "3"
+   ],
+   "why": "The rate times the run: 12 times 0.25 is 3 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 12 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "4",
+    "2",
+    "5",
+    "3"
+   ],
+   "why": "المعدل في الطول: 12 في 0.25 تساوي 3 بوصة."
+  }
+ },
+ {
+  "id": "drill-018",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 24 foot run. How much does it drop in total?",
+   "choices": [
+    "8",
+    "5",
+    "7",
+    "6"
+   ],
+   "why": "The rate times the run: 24 times 0.25 is 6 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 24 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "8",
+    "5",
+    "7",
+    "6"
+   ],
+   "why": "المعدل في الطول: 24 في 0.25 تساوي 6 بوصة."
+  }
+ },
+ {
+  "id": "drill-019",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/4 inch per foot over a 16 foot run. How much does it drop in total?",
+   "choices": [
+    "6",
+    "5",
+    "3",
+    "4"
+   ],
+   "why": "The rate times the run: 16 times 0.25 is 4 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ربع بوصة لكل قدم على مسافة 16 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "6",
+    "5",
+    "3",
+    "4"
+   ],
+   "why": "المعدل في الطول: 16 في 0.25 تساوي 4 بوصة."
+  }
+ },
+ {
+  "id": "drill-020",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A drain falls at 1/8 inch per foot over a 40 foot run. How much does it drop in total?",
+   "choices": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "why": "The rate times the run: 40 times 0.125 is 5 inches."
+  },
+  "ar": {
+   "q": "خط صرف بميل ثمن بوصة لكل قدم على مسافة 40 قدمًا. كم يهبط إجمالًا بالبوصة؟",
+   "choices": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "why": "المعدل في الطول: 40 في 0.125 تساوي 5 بوصة."
+  }
+ },
+ {
+  "id": "drill-021",
+  "section": "pipes",
+  "answer": 0,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 4 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "5.7",
+    "9.7",
+    "3.7",
+    "7.7"
+   ],
+   "why": "Travel is 1.414 times the offset: 4 times 1.414 is about 5.7 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 4 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "5.7",
+    "9.7",
+    "3.7",
+    "7.7"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 4 في 1.414 تساوي نحو 5.7 بوصة."
+  }
+ },
+ {
+  "id": "drill-022",
+  "section": "pipes",
+  "answer": 3,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 10 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "12.1",
+    "18.1",
+    "16.1",
+    "14.1"
+   ],
+   "why": "Travel is 1.414 times the offset: 10 times 1.414 is about 14.1 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 10 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "12.1",
+    "18.1",
+    "16.1",
+    "14.1"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 10 في 1.414 تساوي نحو 14.1 بوصة."
+  }
+ },
+ {
+  "id": "drill-023",
+  "section": "pipes",
+  "answer": 1,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 4 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "9.7",
+    "5.7",
+    "7.7",
+    "3.7"
+   ],
+   "why": "Travel is 1.414 times the offset: 4 times 1.414 is about 5.7 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 4 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "9.7",
+    "5.7",
+    "7.7",
+    "3.7"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 4 في 1.414 تساوي نحو 5.7 بوصة."
+  }
+ },
+ {
+  "id": "drill-024",
+  "section": "pipes",
+  "answer": 1,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 18 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "29.5",
+    "25.5",
+    "23.5",
+    "27.5"
+   ],
+   "why": "Travel is 1.414 times the offset: 18 times 1.414 is about 25.5 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 18 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "29.5",
+    "25.5",
+    "23.5",
+    "27.5"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 18 في 1.414 تساوي نحو 25.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-025",
+  "section": "pipes",
+  "answer": 3,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 16 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "24.6",
+    "20.6",
+    "26.6",
+    "22.6"
+   ],
+   "why": "Travel is 1.414 times the offset: 16 times 1.414 is about 22.6 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 16 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "24.6",
+    "20.6",
+    "26.6",
+    "22.6"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 16 في 1.414 تساوي نحو 22.6 بوصة."
+  }
+ },
+ {
+  "id": "drill-026",
+  "section": "pipes",
+  "answer": 3,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 18 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "23.5",
+    "29.5",
+    "27.5",
+    "25.5"
+   ],
+   "why": "Travel is 1.414 times the offset: 18 times 1.414 is about 25.5 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 18 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "23.5",
+    "29.5",
+    "27.5",
+    "25.5"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 18 في 1.414 تساوي نحو 25.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-027",
+  "section": "pipes",
+  "answer": 2,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 6 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "12.5",
+    "6.5",
+    "8.5",
+    "10.5"
+   ],
+   "why": "Travel is 1.414 times the offset: 6 times 1.414 is about 8.5 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 6 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "12.5",
+    "6.5",
+    "8.5",
+    "10.5"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 6 في 1.414 تساوي نحو 8.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-028",
+  "section": "pipes",
+  "answer": 2,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 6 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "12.5",
+    "10.5",
+    "8.5",
+    "6.5"
+   ],
+   "why": "Travel is 1.414 times the offset: 6 times 1.414 is about 8.5 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 6 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "12.5",
+    "10.5",
+    "8.5",
+    "6.5"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 6 في 1.414 تساوي نحو 8.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-029",
+  "section": "pipes",
+  "answer": 2,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 18 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "27.5",
+    "23.5",
+    "25.5",
+    "29.5"
+   ],
+   "why": "Travel is 1.414 times the offset: 18 times 1.414 is about 25.5 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 18 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "27.5",
+    "23.5",
+    "25.5",
+    "29.5"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 18 في 1.414 تساوي نحو 25.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-030",
+  "section": "pipes",
+  "answer": 1,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 16 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "20.6",
+    "22.6",
+    "26.6",
+    "24.6"
+   ],
+   "why": "Travel is 1.414 times the offset: 16 times 1.414 is about 22.6 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 16 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "20.6",
+    "22.6",
+    "26.6",
+    "24.6"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 16 في 1.414 تساوي نحو 22.6 بوصة."
+  }
+ },
+ {
+  "id": "drill-031",
+  "section": "pipes",
+  "answer": 3,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 14 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "21.8",
+    "17.8",
+    "23.8",
+    "19.8"
+   ],
+   "why": "Travel is 1.414 times the offset: 14 times 1.414 is about 19.8 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 14 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "21.8",
+    "17.8",
+    "23.8",
+    "19.8"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 14 في 1.414 تساوي نحو 19.8 بوصة."
+  }
+ },
+ {
+  "id": "drill-032",
+  "section": "pipes",
+  "answer": 3,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 14 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "17.8",
+    "23.8",
+    "21.8",
+    "19.8"
+   ],
+   "why": "Travel is 1.414 times the offset: 14 times 1.414 is about 19.8 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 14 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "17.8",
+    "23.8",
+    "21.8",
+    "19.8"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 14 في 1.414 تساوي نحو 19.8 بوصة."
+  }
+ },
+ {
+  "id": "drill-033",
+  "section": "pipes",
+  "answer": 2,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 4 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "7.7",
+    "3.7",
+    "5.7",
+    "9.7"
+   ],
+   "why": "Travel is 1.414 times the offset: 4 times 1.414 is about 5.7 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 4 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "7.7",
+    "3.7",
+    "5.7",
+    "9.7"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 4 في 1.414 تساوي نحو 5.7 بوصة."
+  }
+ },
+ {
+  "id": "drill-034",
+  "section": "pipes",
+  "answer": 0,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 10 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "14.1",
+    "12.1",
+    "16.1",
+    "18.1"
+   ],
+   "why": "Travel is 1.414 times the offset: 10 times 1.414 is about 14.1 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 10 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "14.1",
+    "12.1",
+    "16.1",
+    "18.1"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 10 في 1.414 تساوي نحو 14.1 بوصة."
+  }
+ },
+ {
+  "id": "drill-035",
+  "section": "pipes",
+  "answer": 1,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 16 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "26.6",
+    "22.6",
+    "20.6",
+    "24.6"
+   ],
+   "why": "Travel is 1.414 times the offset: 16 times 1.414 is about 22.6 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 16 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "26.6",
+    "22.6",
+    "20.6",
+    "24.6"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 16 في 1.414 تساوي نحو 22.6 بوصة."
+  }
+ },
+ {
+  "id": "drill-036",
+  "section": "pipes",
+  "answer": 1,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 12 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "21.0",
+    "17.0",
+    "15.0",
+    "19.0"
+   ],
+   "why": "Travel is 1.414 times the offset: 12 times 1.414 is about 17.0 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 12 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "21.0",
+    "17.0",
+    "15.0",
+    "19.0"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 12 في 1.414 تساوي نحو 17.0 بوصة."
+  }
+ },
+ {
+  "id": "drill-037",
+  "section": "pipes",
+  "answer": 0,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 10 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "14.1",
+    "16.1",
+    "18.1",
+    "12.1"
+   ],
+   "why": "Travel is 1.414 times the offset: 10 times 1.414 is about 14.1 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 10 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "14.1",
+    "16.1",
+    "18.1",
+    "12.1"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 10 في 1.414 تساوي نحو 14.1 بوصة."
+  }
+ },
+ {
+  "id": "drill-038",
+  "section": "pipes",
+  "answer": 3,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 10 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "18.1",
+    "12.1",
+    "16.1",
+    "14.1"
+   ],
+   "why": "Travel is 1.414 times the offset: 10 times 1.414 is about 14.1 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 10 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "18.1",
+    "12.1",
+    "16.1",
+    "14.1"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 10 في 1.414 تساوي نحو 14.1 بوصة."
+  }
+ },
+ {
+  "id": "drill-039",
+  "section": "pipes",
+  "answer": 0,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 6 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "8.5",
+    "6.5",
+    "10.5",
+    "12.5"
+   ],
+   "why": "Travel is 1.414 times the offset: 6 times 1.414 is about 8.5 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 6 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "8.5",
+    "6.5",
+    "10.5",
+    "12.5"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 6 في 1.414 تساوي نحو 8.5 بوصة."
+  }
+ },
+ {
+  "id": "drill-040",
+  "section": "pipes",
+  "answer": 3,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe offsets 12 inches on a 45 degree angle. How long is the travel piece, in inches?",
+   "choices": [
+    "19.0",
+    "21.0",
+    "15.0",
+    "17.0"
+   ],
+   "why": "Travel is 1.414 times the offset: 12 times 1.414 is about 17.0 inches."
+  },
+  "ar": {
+   "q": "أنبوب يُزيح 12 بوصات بزاوية 45 درجة. كم طول القطعة المائلة بالبوصة؟",
+   "choices": [
+    "19.0",
+    "21.0",
+    "15.0",
+    "17.0"
+   ],
+   "why": "القطعة المائلة تساوي 1.414 ضرب الإزاحة: 12 في 1.414 تساوي نحو 17.0 بوصة."
+  }
+ },
+ {
+  "id": "drill-041",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 20 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "6.7",
+    "8.7",
+    "12.7",
+    "10.7"
+   ],
+   "why": "0.433 psi per foot: 20 times 0.433 is about 8.7 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 20 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "6.7",
+    "8.7",
+    "12.7",
+    "10.7"
+   ],
+   "why": "0.433 psi لكل قدم: 20 في 0.433 تساوي نحو 8.7 psi."
+  }
+ },
+ {
+  "id": "drill-042",
+  "section": "water",
+  "answer": 3,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 35 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "17.2",
+    "19.2",
+    "13.2",
+    "15.2"
+   ],
+   "why": "0.433 psi per foot: 35 times 0.433 is about 15.2 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 35 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "17.2",
+    "19.2",
+    "13.2",
+    "15.2"
+   ],
+   "why": "0.433 psi لكل قدم: 35 في 0.433 تساوي نحو 15.2 psi."
+  }
+ },
+ {
+  "id": "drill-043",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 12 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "9.2",
+    "5.2",
+    "7.2",
+    "3.2"
+   ],
+   "why": "0.433 psi per foot: 12 times 0.433 is about 5.2 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 12 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "9.2",
+    "5.2",
+    "7.2",
+    "3.2"
+   ],
+   "why": "0.433 psi لكل قدم: 12 في 0.433 تساوي نحو 5.2 psi."
+  }
+ },
+ {
+  "id": "drill-044",
+  "section": "water",
+  "answer": 3,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 12 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "9.2",
+    "3.2",
+    "7.2",
+    "5.2"
+   ],
+   "why": "0.433 psi per foot: 12 times 0.433 is about 5.2 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 12 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "9.2",
+    "3.2",
+    "7.2",
+    "5.2"
+   ],
+   "why": "0.433 psi لكل قدم: 12 في 0.433 تساوي نحو 5.2 psi."
+  }
+ },
+ {
+  "id": "drill-045",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 40 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "21.3",
+    "19.3",
+    "17.3",
+    "15.3"
+   ],
+   "why": "0.433 psi per foot: 40 times 0.433 is about 17.3 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 40 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "21.3",
+    "19.3",
+    "17.3",
+    "15.3"
+   ],
+   "why": "0.433 psi لكل قدم: 40 في 0.433 تساوي نحو 17.3 psi."
+  }
+ },
+ {
+  "id": "drill-046",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 40 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "17.3",
+    "19.3",
+    "15.3",
+    "21.3"
+   ],
+   "why": "0.433 psi per foot: 40 times 0.433 is about 17.3 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 40 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "17.3",
+    "19.3",
+    "15.3",
+    "21.3"
+   ],
+   "why": "0.433 psi لكل قدم: 40 في 0.433 تساوي نحو 17.3 psi."
+  }
+ },
+ {
+  "id": "drill-047",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 12 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "5.2",
+    "9.2",
+    "7.2",
+    "3.2"
+   ],
+   "why": "0.433 psi per foot: 12 times 0.433 is about 5.2 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 12 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "5.2",
+    "9.2",
+    "7.2",
+    "3.2"
+   ],
+   "why": "0.433 psi لكل قدم: 12 في 0.433 تساوي نحو 5.2 psi."
+  }
+ },
+ {
+  "id": "drill-048",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 25 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "10.8",
+    "12.8",
+    "8.8",
+    "14.8"
+   ],
+   "why": "0.433 psi per foot: 25 times 0.433 is about 10.8 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 25 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "10.8",
+    "12.8",
+    "8.8",
+    "14.8"
+   ],
+   "why": "0.433 psi لكل قدم: 25 في 0.433 تساوي نحو 10.8 psi."
+  }
+ },
+ {
+  "id": "drill-049",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 50 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "25.6",
+    "21.6",
+    "19.6",
+    "23.6"
+   ],
+   "why": "0.433 psi per foot: 50 times 0.433 is about 21.6 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 50 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "25.6",
+    "21.6",
+    "19.6",
+    "23.6"
+   ],
+   "why": "0.433 psi لكل قدم: 50 في 0.433 تساوي نحو 21.6 psi."
+  }
+ },
+ {
+  "id": "drill-050",
+  "section": "water",
+  "answer": 3,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 50 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "23.6",
+    "19.6",
+    "25.6",
+    "21.6"
+   ],
+   "why": "0.433 psi per foot: 50 times 0.433 is about 21.6 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 50 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "23.6",
+    "19.6",
+    "25.6",
+    "21.6"
+   ],
+   "why": "0.433 psi لكل قدم: 50 في 0.433 تساوي نحو 21.6 psi."
+  }
+ },
+ {
+  "id": "drill-051",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 50 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "21.6",
+    "23.6",
+    "25.6",
+    "19.6"
+   ],
+   "why": "0.433 psi per foot: 50 times 0.433 is about 21.6 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 50 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "21.6",
+    "23.6",
+    "25.6",
+    "19.6"
+   ],
+   "why": "0.433 psi لكل قدم: 50 في 0.433 تساوي نحو 21.6 psi."
+  }
+ },
+ {
+  "id": "drill-052",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 35 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "17.2",
+    "13.2",
+    "15.2",
+    "19.2"
+   ],
+   "why": "0.433 psi per foot: 35 times 0.433 is about 15.2 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 35 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "17.2",
+    "13.2",
+    "15.2",
+    "19.2"
+   ],
+   "why": "0.433 psi لكل قدم: 35 في 0.433 تساوي نحو 15.2 psi."
+  }
+ },
+ {
+  "id": "drill-053",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 50 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "21.6",
+    "25.6",
+    "23.6",
+    "19.6"
+   ],
+   "why": "0.433 psi per foot: 50 times 0.433 is about 21.6 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 50 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "21.6",
+    "25.6",
+    "23.6",
+    "19.6"
+   ],
+   "why": "0.433 psi لكل قدم: 50 في 0.433 تساوي نحو 21.6 psi."
+  }
+ },
+ {
+  "id": "drill-054",
+  "section": "water",
+  "answer": 3,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 35 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "13.2",
+    "17.2",
+    "19.2",
+    "15.2"
+   ],
+   "why": "0.433 psi per foot: 35 times 0.433 is about 15.2 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 35 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "13.2",
+    "17.2",
+    "19.2",
+    "15.2"
+   ],
+   "why": "0.433 psi لكل قدم: 35 في 0.433 تساوي نحو 15.2 psi."
+  }
+ },
+ {
+  "id": "drill-055",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 15 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "6.5",
+    "10.5",
+    "4.5",
+    "8.5"
+   ],
+   "why": "0.433 psi per foot: 15 times 0.433 is about 6.5 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 15 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "6.5",
+    "10.5",
+    "4.5",
+    "8.5"
+   ],
+   "why": "0.433 psi لكل قدم: 15 في 0.433 تساوي نحو 6.5 psi."
+  }
+ },
+ {
+  "id": "drill-056",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 12 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "7.2",
+    "9.2",
+    "5.2",
+    "3.2"
+   ],
+   "why": "0.433 psi per foot: 12 times 0.433 is about 5.2 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 12 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "7.2",
+    "9.2",
+    "5.2",
+    "3.2"
+   ],
+   "why": "0.433 psi لكل قدم: 12 في 0.433 تساوي نحو 5.2 psi."
+  }
+ },
+ {
+  "id": "drill-057",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 20 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "6.7",
+    "8.7",
+    "10.7",
+    "12.7"
+   ],
+   "why": "0.433 psi per foot: 20 times 0.433 is about 8.7 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 20 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "6.7",
+    "8.7",
+    "10.7",
+    "12.7"
+   ],
+   "why": "0.433 psi لكل قدم: 20 في 0.433 تساوي نحو 8.7 psi."
+  }
+ },
+ {
+  "id": "drill-058",
+  "section": "water",
+  "answer": 3,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 45 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "17.5",
+    "23.5",
+    "21.5",
+    "19.5"
+   ],
+   "why": "0.433 psi per foot: 45 times 0.433 is about 19.5 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 45 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "17.5",
+    "23.5",
+    "21.5",
+    "19.5"
+   ],
+   "why": "0.433 psi لكل قدم: 45 في 0.433 تساوي نحو 19.5 psi."
+  }
+ },
+ {
+  "id": "drill-059",
+  "section": "water",
+  "answer": 3,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 20 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "6.7",
+    "12.7",
+    "10.7",
+    "8.7"
+   ],
+   "why": "0.433 psi per foot: 20 times 0.433 is about 8.7 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 20 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "6.7",
+    "12.7",
+    "10.7",
+    "8.7"
+   ],
+   "why": "0.433 psi لكل قدم: 20 في 0.433 تساوي نحو 8.7 psi."
+  }
+ },
+ {
+  "id": "drill-060",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 40 feet above the meter. Ignoring friction, what does the height cost in pressure, in psi?",
+   "choices": [
+    "15.3",
+    "17.3",
+    "19.3",
+    "21.3"
+   ],
+   "why": "0.433 psi per foot: 40 times 0.433 is about 17.3 psi."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 40 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع من الضغط بوحدة psi؟",
+   "choices": [
+    "15.3",
+    "17.3",
+    "19.3",
+    "21.3"
+   ],
+   "why": "0.433 psi لكل قدم: 40 في 0.433 تساوي نحو 17.3 psi."
+  }
+ },
+ {
+  "id": "drill-061",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 1 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "3.8",
+    "6.8",
+    "2.8",
+    "0.8"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 0.5 squared is about 0.8 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 1 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "3.8",
+    "6.8",
+    "2.8",
+    "0.8"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 0.5 تساوي نحو 0.8 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-062",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 6 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "34.3",
+    "31.3",
+    "28.3",
+    "26.3"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 3 squared is about 28.3 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 6 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "34.3",
+    "31.3",
+    "28.3",
+    "26.3"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 3 تساوي نحو 28.3 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-063",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 3 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "5.1",
+    "13.1",
+    "10.1",
+    "7.1"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1.5 squared is about 7.1 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 3 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "5.1",
+    "13.1",
+    "10.1",
+    "7.1"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1.5 تساوي نحو 7.1 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-064",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 2 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "6.1",
+    "9.1",
+    "3.1",
+    "1.1"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1 squared is about 3.1 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 2 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "6.1",
+    "9.1",
+    "3.1",
+    "1.1"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1 تساوي نحو 3.1 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-065",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 6 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "31.3",
+    "26.3",
+    "28.3",
+    "34.3"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 3 squared is about 28.3 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 6 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "31.3",
+    "26.3",
+    "28.3",
+    "34.3"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 3 تساوي نحو 28.3 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-066",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 1.5 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "3.8",
+    "1.8",
+    "4.8",
+    "7.8"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 0.75 squared is about 1.8 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 1.5 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "3.8",
+    "1.8",
+    "4.8",
+    "7.8"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 0.75 تساوي نحو 1.8 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-067",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 2.5 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "2.9",
+    "4.9",
+    "10.9",
+    "7.9"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1.25 squared is about 4.9 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 2.5 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "2.9",
+    "4.9",
+    "10.9",
+    "7.9"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1.25 تساوي نحو 4.9 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-068",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 6 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "31.3",
+    "28.3",
+    "34.3",
+    "26.3"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 3 squared is about 28.3 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 6 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "31.3",
+    "28.3",
+    "34.3",
+    "26.3"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 3 تساوي نحو 28.3 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-069",
+  "section": "math",
+  "answer": 0,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 2 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "3.1",
+    "1.1",
+    "6.1",
+    "9.1"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1 squared is about 3.1 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 2 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "3.1",
+    "1.1",
+    "6.1",
+    "9.1"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1 تساوي نحو 3.1 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-070",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 6 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "31.3",
+    "26.3",
+    "28.3",
+    "34.3"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 3 squared is about 28.3 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 6 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "31.3",
+    "26.3",
+    "28.3",
+    "34.3"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 3 تساوي نحو 28.3 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-071",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 2 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "1.1",
+    "6.1",
+    "9.1",
+    "3.1"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1 squared is about 3.1 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 2 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "1.1",
+    "6.1",
+    "9.1",
+    "3.1"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1 تساوي نحو 3.1 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-072",
+  "section": "math",
+  "answer": 0,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 2.5 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "4.9",
+    "10.9",
+    "2.9",
+    "7.9"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1.25 squared is about 4.9 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 2.5 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "4.9",
+    "10.9",
+    "2.9",
+    "7.9"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1.25 تساوي نحو 4.9 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-073",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 1 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "3.8",
+    "2.8",
+    "6.8",
+    "0.8"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 0.5 squared is about 0.8 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 1 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "3.8",
+    "2.8",
+    "6.8",
+    "0.8"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 0.5 تساوي نحو 0.8 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-074",
+  "section": "math",
+  "answer": 0,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 4 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "12.6",
+    "18.6",
+    "15.6",
+    "10.6"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 2 squared is about 12.6 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 4 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "12.6",
+    "18.6",
+    "15.6",
+    "10.6"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 2 تساوي نحو 12.6 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-075",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 3 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "5.1",
+    "13.1",
+    "10.1",
+    "7.1"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1.5 squared is about 7.1 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 3 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "5.1",
+    "13.1",
+    "10.1",
+    "7.1"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1.5 تساوي نحو 7.1 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-076",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 1 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "3.8",
+    "0.8",
+    "6.8",
+    "2.8"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 0.5 squared is about 0.8 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 1 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "3.8",
+    "0.8",
+    "6.8",
+    "2.8"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 0.5 تساوي نحو 0.8 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-077",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 1 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "6.8",
+    "3.8",
+    "2.8",
+    "0.8"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 0.5 squared is about 0.8 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 1 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "6.8",
+    "3.8",
+    "2.8",
+    "0.8"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 0.5 تساوي نحو 0.8 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-078",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 2 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "6.1",
+    "3.1",
+    "9.1",
+    "1.1"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1 squared is about 3.1 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 2 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "6.1",
+    "3.1",
+    "9.1",
+    "1.1"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1 تساوي نحو 3.1 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-079",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 1 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "6.8",
+    "0.8",
+    "3.8",
+    "2.8"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 0.5 squared is about 0.8 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 1 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "6.8",
+    "0.8",
+    "3.8",
+    "2.8"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 0.5 تساوي نحو 0.8 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-080",
+  "section": "math",
+  "answer": 0,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 2.5 inch inside diameter, in square inches? Use 3.14 for pi.",
+   "choices": [
+    "4.9",
+    "2.9",
+    "7.9",
+    "10.9"
+   ],
+   "why": "Area is 3.14 times the radius squared: 3.14 times 1.25 squared is about 4.9 square inches."
+  },
+  "ar": {
+   "q": "ما مساحة مقطع أنبوب بقطر داخلي 2.5 بوصة، بالبوصة المربعة؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "4.9",
+    "2.9",
+    "7.9",
+    "10.9"
+   ],
+   "why": "المساحة 3.14 في مربع نصف القطر: 3.14 في مربع 1.25 تساوي نحو 4.9 بوصة مربعة."
+  }
+ },
+ {
+  "id": "drill-081",
+  "section": "safety",
+  "answer": 0,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 50 feet long, 3 feet wide and 2 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "11.1",
+    "15.1",
+    "9.1",
+    "13.1"
+   ],
+   "why": "50 times 3 times 2 is 300 cubic feet, and 27 cubic feet make a cubic yard, so about 11.1 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 50 قدمًا وعرض 3 قدمًا وعمق 2 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "11.1",
+    "15.1",
+    "9.1",
+    "13.1"
+   ],
+   "why": "50 في 3 في 2 تساوي 300 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 11.1 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-082",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 80 feet long, 1.5 feet wide and 2.5 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "15.1",
+    "13.1",
+    "11.1",
+    "9.1"
+   ],
+   "why": "80 times 1.5 times 2.5 is 300 cubic feet, and 27 cubic feet make a cubic yard, so about 11.1 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 80 قدمًا وعرض 1.5 قدمًا وعمق 2.5 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "15.1",
+    "13.1",
+    "11.1",
+    "9.1"
+   ],
+   "why": "80 في 1.5 في 2.5 تساوي 300 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 11.1 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-083",
+  "section": "safety",
+  "answer": 0,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 80 feet long, 3 feet wide and 3 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "26.7",
+    "28.7",
+    "30.7",
+    "24.7"
+   ],
+   "why": "80 times 3 times 3 is 720 cubic feet, and 27 cubic feet make a cubic yard, so about 26.7 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 80 قدمًا وعرض 3 قدمًا وعمق 3 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "26.7",
+    "28.7",
+    "30.7",
+    "24.7"
+   ],
+   "why": "80 في 3 في 3 تساوي 720 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 26.7 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-084",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 60 feet long, 3 feet wide and 5 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "37.3",
+    "31.3",
+    "33.3",
+    "35.3"
+   ],
+   "why": "60 times 3 times 5 is 900 cubic feet, and 27 cubic feet make a cubic yard, so about 33.3 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 60 قدمًا وعرض 3 قدمًا وعمق 5 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "37.3",
+    "31.3",
+    "33.3",
+    "35.3"
+   ],
+   "why": "60 في 3 في 5 تساوي 900 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 33.3 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-085",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 100 feet long, 2 feet wide and 2 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "16.8",
+    "18.8",
+    "14.8",
+    "12.8"
+   ],
+   "why": "100 times 2 times 2 is 400 cubic feet, and 27 cubic feet make a cubic yard, so about 14.8 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 100 قدمًا وعرض 2 قدمًا وعمق 2 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "16.8",
+    "18.8",
+    "14.8",
+    "12.8"
+   ],
+   "why": "100 في 2 في 2 تساوي 400 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 14.8 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-086",
+  "section": "safety",
+  "answer": 3,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 80 feet long, 1.5 feet wide and 5 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "20.2",
+    "26.2",
+    "24.2",
+    "22.2"
+   ],
+   "why": "80 times 1.5 times 5 is 600 cubic feet, and 27 cubic feet make a cubic yard, so about 22.2 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 80 قدمًا وعرض 1.5 قدمًا وعمق 5 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "20.2",
+    "26.2",
+    "24.2",
+    "22.2"
+   ],
+   "why": "80 في 1.5 في 5 تساوي 600 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 22.2 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-087",
+  "section": "safety",
+  "answer": 3,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 80 feet long, 2.5 feet wide and 3 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "24.2",
+    "20.2",
+    "26.2",
+    "22.2"
+   ],
+   "why": "80 times 2.5 times 3 is 600 cubic feet, and 27 cubic feet make a cubic yard, so about 22.2 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 80 قدمًا وعرض 2.5 قدمًا وعمق 3 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "24.2",
+    "20.2",
+    "26.2",
+    "22.2"
+   ],
+   "why": "80 في 2.5 في 3 تساوي 600 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 22.2 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-088",
+  "section": "safety",
+  "answer": 0,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 60 feet long, 2.5 feet wide and 5 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "27.8",
+    "29.8",
+    "31.8",
+    "25.8"
+   ],
+   "why": "60 times 2.5 times 5 is 750 cubic feet, and 27 cubic feet make a cubic yard, so about 27.8 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 60 قدمًا وعرض 2.5 قدمًا وعمق 5 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "27.8",
+    "29.8",
+    "31.8",
+    "25.8"
+   ],
+   "why": "60 في 2.5 في 5 تساوي 750 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 27.8 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-089",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 20 feet long, 2.5 feet wide and 2 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "1.7",
+    "7.7",
+    "3.7",
+    "5.7"
+   ],
+   "why": "20 times 2.5 times 2 is 100 cubic feet, and 27 cubic feet make a cubic yard, so about 3.7 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 20 قدمًا وعرض 2.5 قدمًا وعمق 2 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "1.7",
+    "7.7",
+    "3.7",
+    "5.7"
+   ],
+   "why": "20 في 2.5 في 2 تساوي 100 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 3.7 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-090",
+  "section": "safety",
+  "answer": 0,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 75 feet long, 2 feet wide and 5 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "27.8",
+    "31.8",
+    "25.8",
+    "29.8"
+   ],
+   "why": "75 times 2 times 5 is 750 cubic feet, and 27 cubic feet make a cubic yard, so about 27.8 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 75 قدمًا وعرض 2 قدمًا وعمق 5 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "27.8",
+    "31.8",
+    "25.8",
+    "29.8"
+   ],
+   "why": "75 في 2 في 5 تساوي 750 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 27.8 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-091",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 80 feet long, 3 feet wide and 2 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "15.8",
+    "21.8",
+    "17.8",
+    "19.8"
+   ],
+   "why": "80 times 3 times 2 is 480 cubic feet, and 27 cubic feet make a cubic yard, so about 17.8 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 80 قدمًا وعرض 3 قدمًا وعمق 2 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "15.8",
+    "21.8",
+    "17.8",
+    "19.8"
+   ],
+   "why": "80 في 3 في 2 تساوي 480 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 17.8 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-092",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 60 feet long, 1.5 feet wide and 3 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "14.0",
+    "12.0",
+    "10.0",
+    "8.0"
+   ],
+   "why": "60 times 1.5 times 3 is 270 cubic feet, and 27 cubic feet make a cubic yard, so about 10.0 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 60 قدمًا وعرض 1.5 قدمًا وعمق 3 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "14.0",
+    "12.0",
+    "10.0",
+    "8.0"
+   ],
+   "why": "60 في 1.5 في 3 تساوي 270 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 10.0 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-093",
+  "section": "safety",
+  "answer": 1,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 40 feet long, 2 feet wide and 3 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "10.9",
+    "8.9",
+    "12.9",
+    "6.9"
+   ],
+   "why": "40 times 2 times 3 is 240 cubic feet, and 27 cubic feet make a cubic yard, so about 8.9 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 40 قدمًا وعرض 2 قدمًا وعمق 3 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "10.9",
+    "8.9",
+    "12.9",
+    "6.9"
+   ],
+   "why": "40 في 2 في 3 تساوي 240 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 8.9 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-094",
+  "section": "safety",
+  "answer": 3,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 75 feet long, 2.5 feet wide and 4 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "25.8",
+    "31.8",
+    "29.8",
+    "27.8"
+   ],
+   "why": "75 times 2.5 times 4 is 750 cubic feet, and 27 cubic feet make a cubic yard, so about 27.8 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 75 قدمًا وعرض 2.5 قدمًا وعمق 4 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "25.8",
+    "31.8",
+    "29.8",
+    "27.8"
+   ],
+   "why": "75 في 2.5 في 4 تساوي 750 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 27.8 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-095",
+  "section": "safety",
+  "answer": 3,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 20 feet long, 1.5 feet wide and 2.5 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "0.8",
+    "4.8",
+    "6.8",
+    "2.8"
+   ],
+   "why": "20 times 1.5 times 2.5 is 75 cubic feet, and 27 cubic feet make a cubic yard, so about 2.8 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 20 قدمًا وعرض 1.5 قدمًا وعمق 2.5 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "0.8",
+    "4.8",
+    "6.8",
+    "2.8"
+   ],
+   "why": "20 في 1.5 في 2.5 تساوي 75 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 2.8 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-096",
+  "section": "safety",
+  "answer": 1,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 30 feet long, 3 feet wide and 4 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "17.3",
+    "13.3",
+    "15.3",
+    "11.3"
+   ],
+   "why": "30 times 3 times 4 is 360 cubic feet, and 27 cubic feet make a cubic yard, so about 13.3 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 30 قدمًا وعرض 3 قدمًا وعمق 4 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "17.3",
+    "13.3",
+    "15.3",
+    "11.3"
+   ],
+   "why": "30 في 3 في 4 تساوي 360 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 13.3 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-097",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 40 feet long, 1.5 feet wide and 3 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "8.7",
+    "4.7",
+    "6.7",
+    "10.7"
+   ],
+   "why": "40 times 1.5 times 3 is 180 cubic feet, and 27 cubic feet make a cubic yard, so about 6.7 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 40 قدمًا وعرض 1.5 قدمًا وعمق 3 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "8.7",
+    "4.7",
+    "6.7",
+    "10.7"
+   ],
+   "why": "40 في 1.5 في 3 تساوي 180 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 6.7 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-098",
+  "section": "safety",
+  "answer": 0,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 50 feet long, 2 feet wide and 3 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "11.1",
+    "9.1",
+    "15.1",
+    "13.1"
+   ],
+   "why": "50 times 2 times 3 is 300 cubic feet, and 27 cubic feet make a cubic yard, so about 11.1 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 50 قدمًا وعرض 2 قدمًا وعمق 3 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "11.1",
+    "9.1",
+    "15.1",
+    "13.1"
+   ],
+   "why": "50 في 2 في 3 تساوي 300 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 11.1 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-099",
+  "section": "safety",
+  "answer": 3,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 50 feet long, 1.5 feet wide and 2.5 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "10.9",
+    "8.9",
+    "4.9",
+    "6.9"
+   ],
+   "why": "50 times 1.5 times 2.5 is 188 cubic feet, and 27 cubic feet make a cubic yard, so about 6.9 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 50 قدمًا وعرض 1.5 قدمًا وعمق 2.5 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "10.9",
+    "8.9",
+    "4.9",
+    "6.9"
+   ],
+   "why": "50 في 1.5 في 2.5 تساوي 188 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 6.9 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-100",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade math; 27 cubic feet per cubic yard",
+  "en": {
+   "q": "A trench is 40 feet long, 2.5 feet wide and 3 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "15.1",
+    "13.1",
+    "11.1",
+    "9.1"
+   ],
+   "why": "40 times 2.5 times 3 is 300 cubic feet, and 27 cubic feet make a cubic yard, so about 11.1 cubic yards."
+  },
+  "ar": {
+   "q": "خندق بطول 40 قدمًا وعرض 2.5 قدمًا وعمق 3 قدمًا. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "15.1",
+    "13.1",
+    "11.1",
+    "9.1"
+   ],
+   "why": "40 في 2.5 في 3 تساوي 300 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 11.1 ياردة مكعبة."
+  }
+ },
+ {
+  "id": "drill-101",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 18 by 20 by 48 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "65",
+    "85",
+    "75",
+    "95"
+   ],
+   "why": "The volume is 18 times 20 times 48 cubic inches, divided by 231: about 75 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 18 في 20 في 48 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "65",
+    "85",
+    "75",
+    "95"
+   ],
+   "why": "الحجم 18 في 20 في 48 بوصة مكعبة، مقسومًا على 231: نحو 75 غالونًا."
+  }
+ },
+ {
+  "id": "drill-102",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 36 by 30 by 60 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "271",
+    "281",
+    "301",
+    "291"
+   ],
+   "why": "The volume is 36 times 30 times 60 cubic inches, divided by 231: about 281 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 36 في 30 في 60 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "271",
+    "281",
+    "301",
+    "291"
+   ],
+   "why": "الحجم 36 في 30 في 60 بوصة مكعبة، مقسومًا على 231: نحو 281 غالونًا."
+  }
+ },
+ {
+  "id": "drill-103",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 18 by 30 by 30 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "80",
+    "60",
+    "70",
+    "90"
+   ],
+   "why": "The volume is 18 times 30 times 30 cubic inches, divided by 231: about 70 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 18 في 30 في 30 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "80",
+    "60",
+    "70",
+    "90"
+   ],
+   "why": "الحجم 18 في 30 في 30 بوصة مكعبة، مقسومًا على 231: نحو 70 غالونًا."
+  }
+ },
+ {
+  "id": "drill-104",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 36 by 18 by 30 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "74",
+    "84",
+    "94",
+    "104"
+   ],
+   "why": "The volume is 36 times 18 times 30 cubic inches, divided by 231: about 84 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 36 في 18 في 30 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "74",
+    "84",
+    "94",
+    "104"
+   ],
+   "why": "الحجم 36 في 18 في 30 بوصة مكعبة، مقسومًا على 231: نحو 84 غالونًا."
+  }
+ },
+ {
+  "id": "drill-105",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 20 by 20 by 36 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "62",
+    "82",
+    "52",
+    "72"
+   ],
+   "why": "The volume is 20 times 20 times 36 cubic inches, divided by 231: about 62 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 20 في 20 في 36 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "62",
+    "82",
+    "52",
+    "72"
+   ],
+   "why": "الحجم 20 في 20 في 36 بوصة مكعبة، مقسومًا على 231: نحو 62 غالونًا."
+  }
+ },
+ {
+  "id": "drill-106",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 36 by 24 by 60 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "234",
+    "214",
+    "224",
+    "244"
+   ],
+   "why": "The volume is 36 times 24 times 60 cubic inches, divided by 231: about 224 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 36 في 24 في 60 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "234",
+    "214",
+    "224",
+    "244"
+   ],
+   "why": "الحجم 36 في 24 في 60 بوصة مكعبة، مقسومًا على 231: نحو 224 غالونًا."
+  }
+ },
+ {
+  "id": "drill-107",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 30 by 24 by 48 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "160",
+    "150",
+    "170",
+    "140"
+   ],
+   "why": "The volume is 30 times 24 times 48 cubic inches, divided by 231: about 150 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 30 في 24 في 48 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "160",
+    "150",
+    "170",
+    "140"
+   ],
+   "why": "الحجم 30 في 24 في 48 بوصة مكعبة، مقسومًا على 231: نحو 150 غالونًا."
+  }
+ },
+ {
+  "id": "drill-108",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 30 by 30 by 36 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "130",
+    "140",
+    "160",
+    "150"
+   ],
+   "why": "The volume is 30 times 30 times 36 cubic inches, divided by 231: about 140 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 30 في 30 في 36 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "130",
+    "140",
+    "160",
+    "150"
+   ],
+   "why": "الحجم 30 في 30 في 36 بوصة مكعبة، مقسومًا على 231: نحو 140 غالونًا."
+  }
+ },
+ {
+  "id": "drill-109",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 36 by 20 by 48 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "150",
+    "160",
+    "140",
+    "170"
+   ],
+   "why": "The volume is 36 times 20 times 48 cubic inches, divided by 231: about 150 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 36 في 20 في 48 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "150",
+    "160",
+    "140",
+    "170"
+   ],
+   "why": "الحجم 36 في 20 في 48 بوصة مكعبة، مقسومًا على 231: نحو 150 غالونًا."
+  }
+ },
+ {
+  "id": "drill-110",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 18 by 30 by 24 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "56",
+    "46",
+    "66",
+    "76"
+   ],
+   "why": "The volume is 18 times 30 times 24 cubic inches, divided by 231: about 56 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 18 في 30 في 24 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "56",
+    "46",
+    "66",
+    "76"
+   ],
+   "why": "الحجم 18 في 30 في 24 بوصة مكعبة، مقسومًا على 231: نحو 56 غالونًا."
+  }
+ },
+ {
+  "id": "drill-111",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 30 by 18 by 60 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "140",
+    "130",
+    "160",
+    "150"
+   ],
+   "why": "The volume is 30 times 18 times 60 cubic inches, divided by 231: about 140 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 30 في 18 في 60 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "140",
+    "130",
+    "160",
+    "150"
+   ],
+   "why": "الحجم 30 في 18 في 60 بوصة مكعبة، مقسومًا على 231: نحو 140 غالونًا."
+  }
+ },
+ {
+  "id": "drill-112",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 30 by 24 by 60 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "177",
+    "207",
+    "187",
+    "197"
+   ],
+   "why": "The volume is 30 times 24 times 60 cubic inches, divided by 231: about 187 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 30 في 24 في 60 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "177",
+    "207",
+    "187",
+    "197"
+   ],
+   "why": "الحجم 30 في 24 في 60 بوصة مكعبة، مقسومًا على 231: نحو 187 غالونًا."
+  }
+ },
+ {
+  "id": "drill-113",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 20 by 30 by 60 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "156",
+    "166",
+    "176",
+    "146"
+   ],
+   "why": "The volume is 20 times 30 times 60 cubic inches, divided by 231: about 156 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 20 في 30 في 60 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "156",
+    "166",
+    "176",
+    "146"
+   ],
+   "why": "الحجم 20 في 30 في 60 بوصة مكعبة، مقسومًا على 231: نحو 156 غالونًا."
+  }
+ },
+ {
+  "id": "drill-114",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 36 by 20 by 30 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "94",
+    "84",
+    "104",
+    "114"
+   ],
+   "why": "The volume is 36 times 20 times 30 cubic inches, divided by 231: about 94 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 36 في 20 في 30 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "94",
+    "84",
+    "104",
+    "114"
+   ],
+   "why": "الحجم 36 في 20 في 30 بوصة مكعبة، مقسومًا على 231: نحو 94 غالونًا."
+  }
+ },
+ {
+  "id": "drill-115",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 24 by 24 by 48 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "140",
+    "110",
+    "120",
+    "130"
+   ],
+   "why": "The volume is 24 times 24 times 48 cubic inches, divided by 231: about 120 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 24 في 24 في 48 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "140",
+    "110",
+    "120",
+    "130"
+   ],
+   "why": "الحجم 24 في 24 في 48 بوصة مكعبة، مقسومًا على 231: نحو 120 غالونًا."
+  }
+ },
+ {
+  "id": "drill-116",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 18 by 24 by 60 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "122",
+    "102",
+    "112",
+    "132"
+   ],
+   "why": "The volume is 18 times 24 times 60 cubic inches, divided by 231: about 112 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 18 في 24 في 60 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "122",
+    "102",
+    "112",
+    "132"
+   ],
+   "why": "الحجم 18 في 24 في 60 بوصة مكعبة، مقسومًا على 231: نحو 112 غالونًا."
+  }
+ },
+ {
+  "id": "drill-117",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 30 by 24 by 36 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "102",
+    "112",
+    "132",
+    "122"
+   ],
+   "why": "The volume is 30 times 24 times 36 cubic inches, divided by 231: about 112 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 30 في 24 في 36 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "102",
+    "112",
+    "132",
+    "122"
+   ],
+   "why": "الحجم 30 في 24 في 36 بوصة مكعبة، مقسومًا على 231: نحو 112 غالونًا."
+  }
+ },
+ {
+  "id": "drill-118",
+  "section": "water",
+  "answer": 3,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 24 by 18 by 24 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "55",
+    "65",
+    "35",
+    "45"
+   ],
+   "why": "The volume is 24 times 18 times 24 cubic inches, divided by 231: about 45 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 24 في 18 في 24 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "55",
+    "65",
+    "35",
+    "45"
+   ],
+   "why": "الحجم 24 في 18 في 24 بوصة مكعبة، مقسومًا على 231: نحو 45 غالونًا."
+  }
+ },
+ {
+  "id": "drill-119",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 36 by 20 by 30 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "94",
+    "104",
+    "84",
+    "114"
+   ],
+   "why": "The volume is 36 times 20 times 30 cubic inches, divided by 231: about 94 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 36 في 20 في 30 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "94",
+    "104",
+    "84",
+    "114"
+   ],
+   "why": "الحجم 36 في 20 في 30 بوصة مكعبة، مقسومًا على 231: نحو 94 غالونًا."
+  }
+ },
+ {
+  "id": "drill-120",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade math; 231 cubic inches per gallon",
+  "en": {
+   "q": "A tank measures 24 by 18 by 30 inches inside. About how many gallons does it hold?",
+   "choices": [
+    "56",
+    "66",
+    "76",
+    "46"
+   ],
+   "why": "The volume is 24 times 18 times 30 cubic inches, divided by 231: about 56 gallons."
+  },
+  "ar": {
+   "q": "خزان بأبعاد داخلية 24 في 18 في 30 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "56",
+    "66",
+    "76",
+    "46"
+   ],
+   "why": "الحجم 24 في 18 في 30 بوصة مكعبة، مقسومًا على 231: نحو 56 غالونًا."
+  }
+ },
+ {
+  "id": "drill-121",
+  "section": "pipes",
+  "answer": 1,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 24 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "why": "24 divided by 4 is 6 spans, and a run of that many spans has 7 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 24 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "why": "24 مقسومًا على 4 يساوي 6 مسافة، والمسار بعدد المسافات هذا له 7 سندًا."
+  }
+ },
+ {
+  "id": "drill-122",
+  "section": "pipes",
+  "answer": 1,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 30 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "why": "30 divided by 4 is 7 spans, and a run of that many spans has 8 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 30 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "why": "30 مقسومًا على 4 يساوي 7 مسافة، والمسار بعدد المسافات هذا له 8 سندًا."
+  }
+ },
+ {
+  "id": "drill-123",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 24 foot run needs a support every 6 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "7",
+    "4",
+    "5",
+    "6"
+   ],
+   "why": "24 divided by 6 is 4 spans, and a run of that many spans has 5 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 24 قدمًا يحتاج سندًا كل 6 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "7",
+    "4",
+    "5",
+    "6"
+   ],
+   "why": "24 مقسومًا على 6 يساوي 4 مسافة، والمسار بعدد المسافات هذا له 5 سندًا."
+  }
+ },
+ {
+  "id": "drill-124",
+  "section": "pipes",
+  "answer": 3,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 36 foot run needs a support every 6 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "6",
+    "9",
+    "8",
+    "7"
+   ],
+   "why": "36 divided by 6 is 6 spans, and a run of that many spans has 7 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 36 قدمًا يحتاج سندًا كل 6 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "6",
+    "9",
+    "8",
+    "7"
+   ],
+   "why": "36 مقسومًا على 6 يساوي 6 مسافة، والمسار بعدد المسافات هذا له 7 سندًا."
+  }
+ },
+ {
+  "id": "drill-125",
+  "section": "pipes",
+  "answer": 0,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 42 foot run needs a support every 6 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "why": "42 divided by 6 is 7 spans, and a run of that many spans has 8 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 42 قدمًا يحتاج سندًا كل 6 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "why": "42 مقسومًا على 6 يساوي 7 مسافة، والمسار بعدد المسافات هذا له 8 سندًا."
+  }
+ },
+ {
+  "id": "drill-126",
+  "section": "pipes",
+  "answer": 3,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 42 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "10",
+    "12",
+    "13",
+    "11"
+   ],
+   "why": "42 divided by 4 is 10 spans, and a run of that many spans has 11 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 42 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "10",
+    "12",
+    "13",
+    "11"
+   ],
+   "why": "42 مقسومًا على 4 يساوي 10 مسافة، والمسار بعدد المسافات هذا له 11 سندًا."
+  }
+ },
+ {
+  "id": "drill-127",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 48 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "15",
+    "12",
+    "13",
+    "14"
+   ],
+   "why": "48 divided by 4 is 12 spans, and a run of that many spans has 13 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 48 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "15",
+    "12",
+    "13",
+    "14"
+   ],
+   "why": "48 مقسومًا على 4 يساوي 12 مسافة، والمسار بعدد المسافات هذا له 13 سندًا."
+  }
+ },
+ {
+  "id": "drill-128",
+  "section": "pipes",
+  "answer": 0,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 36 foot run needs a support every 5 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "8",
+    "10",
+    "7",
+    "9"
+   ],
+   "why": "36 divided by 5 is 7 spans, and a run of that many spans has 8 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 36 قدمًا يحتاج سندًا كل 5 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "8",
+    "10",
+    "7",
+    "9"
+   ],
+   "why": "36 مقسومًا على 5 يساوي 7 مسافة، والمسار بعدد المسافات هذا له 8 سندًا."
+  }
+ },
+ {
+  "id": "drill-129",
+  "section": "pipes",
+  "answer": 0,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 36 foot run needs a support every 5 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "why": "36 divided by 5 is 7 spans, and a run of that many spans has 8 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 36 قدمًا يحتاج سندًا كل 5 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "8",
+    "7",
+    "9",
+    "10"
+   ],
+   "why": "36 مقسومًا على 5 يساوي 7 مسافة، والمسار بعدد المسافات هذا له 8 سندًا."
+  }
+ },
+ {
+  "id": "drill-130",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 42 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "10",
+    "13",
+    "11",
+    "12"
+   ],
+   "why": "42 divided by 4 is 10 spans, and a run of that many spans has 11 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 42 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "10",
+    "13",
+    "11",
+    "12"
+   ],
+   "why": "42 مقسومًا على 4 يساوي 10 مسافة، والمسار بعدد المسافات هذا له 11 سندًا."
+  }
+ },
+ {
+  "id": "drill-131",
+  "section": "pipes",
+  "answer": 1,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 48 foot run needs a support every 6 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "11",
+    "9",
+    "8",
+    "10"
+   ],
+   "why": "48 divided by 6 is 8 spans, and a run of that many spans has 9 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 48 قدمًا يحتاج سندًا كل 6 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "11",
+    "9",
+    "8",
+    "10"
+   ],
+   "why": "48 مقسومًا على 6 يساوي 8 مسافة، والمسار بعدد المسافات هذا له 9 سندًا."
+  }
+ },
+ {
+  "id": "drill-132",
+  "section": "pipes",
+  "answer": 1,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 42 foot run needs a support every 6 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "10",
+    "8",
+    "7",
+    "9"
+   ],
+   "why": "42 divided by 6 is 7 spans, and a run of that many spans has 8 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 42 قدمًا يحتاج سندًا كل 6 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "10",
+    "8",
+    "7",
+    "9"
+   ],
+   "why": "42 مقسومًا على 6 يساوي 7 مسافة، والمسار بعدد المسافات هذا له 8 سندًا."
+  }
+ },
+ {
+  "id": "drill-133",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 30 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "9",
+    "7",
+    "8",
+    "10"
+   ],
+   "why": "30 divided by 4 is 7 spans, and a run of that many spans has 8 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 30 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "9",
+    "7",
+    "8",
+    "10"
+   ],
+   "why": "30 مقسومًا على 4 يساوي 7 مسافة، والمسار بعدد المسافات هذا له 8 سندًا."
+  }
+ },
+ {
+  "id": "drill-134",
+  "section": "pipes",
+  "answer": 0,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 36 foot run needs a support every 6 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "why": "36 divided by 6 is 6 spans, and a run of that many spans has 7 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 36 قدمًا يحتاج سندًا كل 6 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "7",
+    "6",
+    "8",
+    "9"
+   ],
+   "why": "36 مقسومًا على 6 يساوي 6 مسافة، والمسار بعدد المسافات هذا له 7 سندًا."
+  }
+ },
+ {
+  "id": "drill-135",
+  "section": "pipes",
+  "answer": 3,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 48 foot run needs a support every 6 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "11",
+    "10",
+    "8",
+    "9"
+   ],
+   "why": "48 divided by 6 is 8 spans, and a run of that many spans has 9 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 48 قدمًا يحتاج سندًا كل 6 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "11",
+    "10",
+    "8",
+    "9"
+   ],
+   "why": "48 مقسومًا على 6 يساوي 8 مسافة، والمسار بعدد المسافات هذا له 9 سندًا."
+  }
+ },
+ {
+  "id": "drill-136",
+  "section": "pipes",
+  "answer": 0,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 18 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "why": "18 divided by 4 is 4 spans, and a run of that many spans has 5 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 18 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "5",
+    "6",
+    "4",
+    "7"
+   ],
+   "why": "18 مقسومًا على 4 يساوي 4 مسافة، والمسار بعدد المسافات هذا له 5 سندًا."
+  }
+ },
+ {
+  "id": "drill-137",
+  "section": "pipes",
+  "answer": 1,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 24 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "8",
+    "7",
+    "6",
+    "9"
+   ],
+   "why": "24 divided by 4 is 6 spans, and a run of that many spans has 7 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 24 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "8",
+    "7",
+    "6",
+    "9"
+   ],
+   "why": "24 مقسومًا على 4 يساوي 6 مسافة، والمسار بعدد المسافات هذا له 7 سندًا."
+  }
+ },
+ {
+  "id": "drill-138",
+  "section": "pipes",
+  "answer": 1,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 18 foot run needs a support every 6 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "why": "18 divided by 6 is 3 spans, and a run of that many spans has 4 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 18 قدمًا يحتاج سندًا كل 6 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "why": "18 مقسومًا على 6 يساوي 3 مسافة، والمسار بعدد المسافات هذا له 4 سندًا."
+  }
+ },
+ {
+  "id": "drill-139",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 36 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "9",
+    "12",
+    "10",
+    "11"
+   ],
+   "why": "36 divided by 4 is 9 spans, and a run of that many spans has 10 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 36 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "9",
+    "12",
+    "10",
+    "11"
+   ],
+   "why": "36 مقسومًا على 4 يساوي 9 مسافة، والمسار بعدد المسافات هذا له 10 سندًا."
+  }
+ },
+ {
+  "id": "drill-140",
+  "section": "pipes",
+  "answer": 0,
+  "source": "IPC 2021 Table 308.5; trade math",
+  "en": {
+   "q": "A 24 foot run needs a support every 4 feet, starting at the first end. How many supports are needed?",
+   "choices": [
+    "7",
+    "9",
+    "8",
+    "6"
+   ],
+   "why": "24 divided by 4 is 6 spans, and a run of that many spans has 7 supports."
+  },
+  "ar": {
+   "q": "مسار بطول 24 قدمًا يحتاج سندًا كل 4 أقدام بدءًا من الطرف الأول. كم سندًا يحتاج؟",
+   "choices": [
+    "7",
+    "9",
+    "8",
+    "6"
+   ],
+   "why": "24 مقسومًا على 4 يساوي 6 مسافة، والمسار بعدد المسافات هذا له 7 سندًا."
+  }
+ },
+ {
+  "id": "drill-141",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 3 water closets at 3 fixture units each, 6 lavatories at 1 each and 2 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "23",
+    "19",
+    "17",
+    "21"
+   ],
+   "why": "3 times 3 plus 6 times 1 plus 2 times 2 is 19 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 3 مرحاضًا بثلاث وحدات لكل واحد، و6 مغسلة بوحدة لكل واحدة، و2 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "23",
+    "19",
+    "17",
+    "21"
+   ],
+   "why": "3 في 3 زائد 6 في 1 زائد 2 في 2 تساوي 19 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-142",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 2 water closets at 3 fixture units each, 1 lavatories at 1 each and 3 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "13",
+    "17",
+    "15",
+    "11"
+   ],
+   "why": "2 times 3 plus 1 times 1 plus 3 times 2 is 13 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 2 مرحاضًا بثلاث وحدات لكل واحد، و1 مغسلة بوحدة لكل واحدة، و3 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "13",
+    "17",
+    "15",
+    "11"
+   ],
+   "why": "2 في 3 زائد 1 في 1 زائد 3 في 2 تساوي 13 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-143",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 1 water closets at 3 fixture units each, 2 lavatories at 1 each and 3 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "13",
+    "11",
+    "9",
+    "15"
+   ],
+   "why": "1 times 3 plus 2 times 1 plus 3 times 2 is 11 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 1 مرحاضًا بثلاث وحدات لكل واحد، و2 مغسلة بوحدة لكل واحدة، و3 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "13",
+    "11",
+    "9",
+    "15"
+   ],
+   "why": "1 في 3 زائد 2 في 1 زائد 3 في 2 تساوي 11 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-144",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 2 water closets at 3 fixture units each, 1 lavatories at 1 each and 1 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "13",
+    "9",
+    "11",
+    "7"
+   ],
+   "why": "2 times 3 plus 1 times 1 plus 1 times 2 is 9 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 2 مرحاضًا بثلاث وحدات لكل واحد، و1 مغسلة بوحدة لكل واحدة، و1 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "13",
+    "9",
+    "11",
+    "7"
+   ],
+   "why": "2 في 3 زائد 1 في 1 زائد 1 في 2 تساوي 9 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-145",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 3 water closets at 3 fixture units each, 2 lavatories at 1 each and 1 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "15",
+    "11",
+    "17",
+    "13"
+   ],
+   "why": "3 times 3 plus 2 times 1 plus 1 times 2 is 13 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 3 مرحاضًا بثلاث وحدات لكل واحد، و2 مغسلة بوحدة لكل واحدة، و1 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "15",
+    "11",
+    "17",
+    "13"
+   ],
+   "why": "3 في 3 زائد 2 في 1 زائد 1 في 2 تساوي 13 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-146",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 1 water closets at 3 fixture units each, 4 lavatories at 1 each and 2 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "11",
+    "13",
+    "15",
+    "9"
+   ],
+   "why": "1 times 3 plus 4 times 1 plus 2 times 2 is 11 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 1 مرحاضًا بثلاث وحدات لكل واحد، و4 مغسلة بوحدة لكل واحدة، و2 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "11",
+    "13",
+    "15",
+    "9"
+   ],
+   "why": "1 في 3 زائد 4 في 1 زائد 2 في 2 تساوي 11 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-147",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 1 water closets at 3 fixture units each, 2 lavatories at 1 each and 2 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "7",
+    "11",
+    "9",
+    "13"
+   ],
+   "why": "1 times 3 plus 2 times 1 plus 2 times 2 is 9 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 1 مرحاضًا بثلاث وحدات لكل واحد، و2 مغسلة بوحدة لكل واحدة، و2 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "7",
+    "11",
+    "9",
+    "13"
+   ],
+   "why": "1 في 3 زائد 2 في 1 زائد 2 في 2 تساوي 9 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-148",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 1 water closets at 3 fixture units each, 6 lavatories at 1 each and 2 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "13",
+    "15",
+    "11",
+    "17"
+   ],
+   "why": "1 times 3 plus 6 times 1 plus 2 times 2 is 13 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 1 مرحاضًا بثلاث وحدات لكل واحد، و6 مغسلة بوحدة لكل واحدة، و2 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "13",
+    "15",
+    "11",
+    "17"
+   ],
+   "why": "1 في 3 زائد 6 في 1 زائد 2 في 2 تساوي 13 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-149",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 3 water closets at 3 fixture units each, 2 lavatories at 1 each and 3 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "21",
+    "17",
+    "19",
+    "15"
+   ],
+   "why": "3 times 3 plus 2 times 1 plus 3 times 2 is 17 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 3 مرحاضًا بثلاث وحدات لكل واحد، و2 مغسلة بوحدة لكل واحدة، و3 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "21",
+    "17",
+    "19",
+    "15"
+   ],
+   "why": "3 في 3 زائد 2 في 1 زائد 3 في 2 تساوي 17 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-150",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 2 water closets at 3 fixture units each, 2 lavatories at 1 each and 2 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "14",
+    "16",
+    "12",
+    "10"
+   ],
+   "why": "2 times 3 plus 2 times 1 plus 2 times 2 is 12 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 2 مرحاضًا بثلاث وحدات لكل واحد، و2 مغسلة بوحدة لكل واحدة، و2 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "14",
+    "16",
+    "12",
+    "10"
+   ],
+   "why": "2 في 3 زائد 2 في 1 زائد 2 في 2 تساوي 12 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-151",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 1 water closets at 3 fixture units each, 4 lavatories at 1 each and 1 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "7",
+    "9",
+    "13",
+    "11"
+   ],
+   "why": "1 times 3 plus 4 times 1 plus 1 times 2 is 9 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 1 مرحاضًا بثلاث وحدات لكل واحد، و4 مغسلة بوحدة لكل واحدة، و1 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "7",
+    "9",
+    "13",
+    "11"
+   ],
+   "why": "1 في 3 زائد 4 في 1 زائد 1 في 2 تساوي 9 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-152",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 2 water closets at 3 fixture units each, 6 lavatories at 1 each and 2 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "16",
+    "18",
+    "14",
+    "20"
+   ],
+   "why": "2 times 3 plus 6 times 1 plus 2 times 2 is 16 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 2 مرحاضًا بثلاث وحدات لكل واحد، و6 مغسلة بوحدة لكل واحدة، و2 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "16",
+    "18",
+    "14",
+    "20"
+   ],
+   "why": "2 في 3 زائد 6 في 1 زائد 2 في 2 تساوي 16 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-153",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 3 water closets at 3 fixture units each, 1 lavatories at 1 each and 1 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "16",
+    "10",
+    "14",
+    "12"
+   ],
+   "why": "3 times 3 plus 1 times 1 plus 1 times 2 is 12 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 3 مرحاضًا بثلاث وحدات لكل واحد، و1 مغسلة بوحدة لكل واحدة، و1 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "16",
+    "10",
+    "14",
+    "12"
+   ],
+   "why": "3 في 3 زائد 1 في 1 زائد 1 في 2 تساوي 12 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-154",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 2 water closets at 3 fixture units each, 2 lavatories at 1 each and 1 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "8",
+    "14",
+    "10",
+    "12"
+   ],
+   "why": "2 times 3 plus 2 times 1 plus 1 times 2 is 10 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 2 مرحاضًا بثلاث وحدات لكل واحد، و2 مغسلة بوحدة لكل واحدة، و1 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "8",
+    "14",
+    "10",
+    "12"
+   ],
+   "why": "2 في 3 زائد 2 في 1 زائد 1 في 2 تساوي 10 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-155",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 1 water closets at 3 fixture units each, 4 lavatories at 1 each and 1 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "7",
+    "11",
+    "9",
+    "13"
+   ],
+   "why": "1 times 3 plus 4 times 1 plus 1 times 2 is 9 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 1 مرحاضًا بثلاث وحدات لكل واحد، و4 مغسلة بوحدة لكل واحدة، و1 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "7",
+    "11",
+    "9",
+    "13"
+   ],
+   "why": "1 في 3 زائد 4 في 1 زائد 1 في 2 تساوي 9 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-156",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 3 water closets at 3 fixture units each, 6 lavatories at 1 each and 3 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "25",
+    "19",
+    "23",
+    "21"
+   ],
+   "why": "3 times 3 plus 6 times 1 plus 3 times 2 is 21 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 3 مرحاضًا بثلاث وحدات لكل واحد، و6 مغسلة بوحدة لكل واحدة، و3 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "25",
+    "19",
+    "23",
+    "21"
+   ],
+   "why": "3 في 3 زائد 6 في 1 زائد 3 في 2 تساوي 21 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-157",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 3 water closets at 3 fixture units each, 6 lavatories at 1 each and 2 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "19",
+    "17",
+    "21",
+    "23"
+   ],
+   "why": "3 times 3 plus 6 times 1 plus 2 times 2 is 19 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 3 مرحاضًا بثلاث وحدات لكل واحد، و6 مغسلة بوحدة لكل واحدة، و2 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "19",
+    "17",
+    "21",
+    "23"
+   ],
+   "why": "3 في 3 زائد 6 في 1 زائد 2 في 2 تساوي 19 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-158",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 3 water closets at 3 fixture units each, 6 lavatories at 1 each and 3 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "25",
+    "23",
+    "19",
+    "21"
+   ],
+   "why": "3 times 3 plus 6 times 1 plus 3 times 2 is 21 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 3 مرحاضًا بثلاث وحدات لكل واحد، و6 مغسلة بوحدة لكل واحدة، و3 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "25",
+    "23",
+    "19",
+    "21"
+   ],
+   "why": "3 في 3 زائد 6 في 1 زائد 3 في 2 تساوي 21 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-159",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 2 water closets at 3 fixture units each, 4 lavatories at 1 each and 1 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "14",
+    "10",
+    "16",
+    "12"
+   ],
+   "why": "2 times 3 plus 4 times 1 plus 1 times 2 is 12 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 2 مرحاضًا بثلاث وحدات لكل واحد، و4 مغسلة بوحدة لكل واحدة، و1 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "14",
+    "10",
+    "16",
+    "12"
+   ],
+   "why": "2 في 3 زائد 4 في 1 زائد 1 في 2 تساوي 12 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-160",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A branch serves 3 water closets at 3 fixture units each, 6 lavatories at 1 each and 2 bathtubs at 2 each. What is the branch load in fixture units?",
+   "choices": [
+    "21",
+    "23",
+    "19",
+    "17"
+   ],
+   "why": "3 times 3 plus 6 times 1 plus 2 times 2 is 19 fixture units."
+  },
+  "ar": {
+   "q": "فرع يخدم 3 مرحاضًا بثلاث وحدات لكل واحد، و6 مغسلة بوحدة لكل واحدة، و2 حوض استحمام بوحدتين لكل واحد. ما حِمل الفرع بوحدات الصرف؟",
+   "choices": [
+    "21",
+    "23",
+    "19",
+    "17"
+   ],
+   "why": "3 في 3 زائد 6 في 1 زائد 2 في 2 تساوي 19 وحدة صرف."
+  }
+ },
+ {
+  "id": "drill-161",
+  "section": "gas",
+  "answer": 1,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 50,000 Btu/h, a water heater 50,000 and a dryer 22,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "132,000",
+    "122,000",
+    "112,000",
+    "142,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 122,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 50,000 وحدة حرارية في الساعة، وسخان 50,000، ونشّاف 22,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "132,000",
+    "122,000",
+    "112,000",
+    "142,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 122,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-162",
+  "section": "gas",
+  "answer": 3,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 75,000 Btu/h, a water heater 30,000 and a dryer 22,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "137,000",
+    "147,000",
+    "117,000",
+    "127,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 127,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 75,000 وحدة حرارية في الساعة، وسخان 30,000، ونشّاف 22,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "137,000",
+    "147,000",
+    "117,000",
+    "127,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 127,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-163",
+  "section": "gas",
+  "answer": 0,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 65,000 Btu/h, a water heater 50,000 and a dryer 25,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "140,000",
+    "150,000",
+    "130,000",
+    "160,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 140,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 65,000 وحدة حرارية في الساعة، وسخان 50,000، ونشّاف 25,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "140,000",
+    "150,000",
+    "130,000",
+    "160,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 140,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-164",
+  "section": "gas",
+  "answer": 3,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 35,000 Btu/h, a water heater 30,000 and a dryer 22,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "77,000",
+    "97,000",
+    "107,000",
+    "87,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 87,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 35,000 وحدة حرارية في الساعة، وسخان 30,000، ونشّاف 22,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "77,000",
+    "97,000",
+    "107,000",
+    "87,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 87,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-165",
+  "section": "gas",
+  "answer": 0,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 60,000 Btu/h, a water heater 38,000 and a dryer 25,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "123,000",
+    "133,000",
+    "143,000",
+    "113,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 123,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 60,000 وحدة حرارية في الساعة، وسخان 38,000، ونشّاف 25,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "123,000",
+    "133,000",
+    "143,000",
+    "113,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 123,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-166",
+  "section": "gas",
+  "answer": 1,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 65,000 Btu/h, a water heater 38,000 and a dryer 25,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "148,000",
+    "128,000",
+    "138,000",
+    "118,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 128,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 65,000 وحدة حرارية في الساعة، وسخان 38,000، ونشّاف 25,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "148,000",
+    "128,000",
+    "138,000",
+    "118,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 128,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-167",
+  "section": "gas",
+  "answer": 3,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 40,000 Btu/h, a water heater 50,000 and a dryer 25,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "135,000",
+    "125,000",
+    "105,000",
+    "115,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 115,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 40,000 وحدة حرارية في الساعة، وسخان 50,000، ونشّاف 25,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "135,000",
+    "125,000",
+    "105,000",
+    "115,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 115,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-168",
+  "section": "gas",
+  "answer": 0,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 50,000 Btu/h, a water heater 38,000 and a dryer 25,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "113,000",
+    "103,000",
+    "133,000",
+    "123,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 113,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 50,000 وحدة حرارية في الساعة، وسخان 38,000، ونشّاف 25,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "113,000",
+    "103,000",
+    "133,000",
+    "123,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 113,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-169",
+  "section": "gas",
+  "answer": 2,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 75,000 Btu/h, a water heater 30,000 and a dryer 20,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "115,000",
+    "145,000",
+    "125,000",
+    "135,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 125,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 75,000 وحدة حرارية في الساعة، وسخان 30,000، ونشّاف 20,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "115,000",
+    "145,000",
+    "125,000",
+    "135,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 125,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-170",
+  "section": "gas",
+  "answer": 1,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 65,000 Btu/h, a water heater 50,000 and a dryer 30,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "155,000",
+    "145,000",
+    "135,000",
+    "165,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 145,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 65,000 وحدة حرارية في الساعة، وسخان 50,000، ونشّاف 30,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "155,000",
+    "145,000",
+    "135,000",
+    "165,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 145,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-171",
+  "section": "gas",
+  "answer": 1,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 50,000 Btu/h, a water heater 40,000 and a dryer 20,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "100,000",
+    "110,000",
+    "120,000",
+    "130,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 110,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 50,000 وحدة حرارية في الساعة، وسخان 40,000، ونشّاف 20,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "100,000",
+    "110,000",
+    "120,000",
+    "130,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 110,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-172",
+  "section": "gas",
+  "answer": 2,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 60,000 Btu/h, a water heater 40,000 and a dryer 20,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "130,000",
+    "140,000",
+    "120,000",
+    "110,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 120,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 60,000 وحدة حرارية في الساعة، وسخان 40,000، ونشّاف 20,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "130,000",
+    "140,000",
+    "120,000",
+    "110,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 120,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-173",
+  "section": "gas",
+  "answer": 2,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 50,000 Btu/h, a water heater 30,000 and a dryer 25,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "115,000",
+    "95,000",
+    "105,000",
+    "125,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 105,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 50,000 وحدة حرارية في الساعة، وسخان 30,000، ونشّاف 25,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "115,000",
+    "95,000",
+    "105,000",
+    "125,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 105,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-174",
+  "section": "gas",
+  "answer": 3,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 35,000 Btu/h, a water heater 30,000 and a dryer 20,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "95,000",
+    "75,000",
+    "105,000",
+    "85,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 85,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 35,000 وحدة حرارية في الساعة، وسخان 30,000، ونشّاف 20,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "95,000",
+    "75,000",
+    "105,000",
+    "85,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 85,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-175",
+  "section": "gas",
+  "answer": 1,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 35,000 Btu/h, a water heater 38,000 and a dryer 30,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "113,000",
+    "103,000",
+    "123,000",
+    "93,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 103,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 35,000 وحدة حرارية في الساعة، وسخان 38,000، ونشّاف 30,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "113,000",
+    "103,000",
+    "123,000",
+    "93,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 103,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-176",
+  "section": "gas",
+  "answer": 0,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 40,000 Btu/h, a water heater 50,000 and a dryer 20,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "110,000",
+    "130,000",
+    "120,000",
+    "100,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 110,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 40,000 وحدة حرارية في الساعة، وسخان 50,000، ونشّاف 20,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "110,000",
+    "130,000",
+    "120,000",
+    "100,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 110,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-177",
+  "section": "gas",
+  "answer": 1,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 40,000 Btu/h, a water heater 50,000 and a dryer 22,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "102,000",
+    "112,000",
+    "122,000",
+    "132,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 112,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 40,000 وحدة حرارية في الساعة، وسخان 50,000، ونشّاف 22,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "102,000",
+    "112,000",
+    "122,000",
+    "132,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 112,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-178",
+  "section": "gas",
+  "answer": 1,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 75,000 Btu/h, a water heater 30,000 and a dryer 25,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "150,000",
+    "130,000",
+    "140,000",
+    "120,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 130,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 75,000 وحدة حرارية في الساعة، وسخان 30,000، ونشّاف 25,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "150,000",
+    "130,000",
+    "140,000",
+    "120,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 130,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-179",
+  "section": "gas",
+  "answer": 3,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 65,000 Btu/h, a water heater 50,000 and a dryer 30,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "135,000",
+    "165,000",
+    "155,000",
+    "145,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 145,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 65,000 وحدة حرارية في الساعة، وسخان 50,000، ونشّاف 30,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "135,000",
+    "165,000",
+    "155,000",
+    "145,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 145,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-180",
+  "section": "gas",
+  "answer": 0,
+  "source": "Trade math; IFGC 2021 Section 402",
+  "en": {
+   "q": "A range is rated 60,000 Btu/h, a water heater 30,000 and a dryer 25,000. What load is the gas line sized for, in Btu/h?",
+   "choices": [
+    "115,000",
+    "105,000",
+    "135,000",
+    "125,000"
+   ],
+   "why": "The line is sized for every appliance it serves: 115,000 Btu/h in total."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 60,000 وحدة حرارية في الساعة، وسخان 30,000، ونشّاف 25,000. لأي حِمل يُحدَّد مقاس خط الغاز بالوحدة الحرارية في الساعة؟",
+   "choices": [
+    "115,000",
+    "105,000",
+    "135,000",
+    "125,000"
+   ],
+   "why": "يُحدَّد الخط لمجموع كل الأجهزة التي يخدمها: 115,000 وحدة حرارية في الساعة."
+  }
+ },
+ {
+  "id": "drill-181",
+  "section": "drain",
+  "answer": 3,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 40 feet of 0.75 inch pipe hold, in gallons?",
+   "choices": [
+    "1.4",
+    "0.7",
+    "1.1",
+    "0.9"
+   ],
+   "why": "0.75 inch pipe holds about 0.0230 gallons per foot, so 40 feet holds about 0.9 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 40 قدمًا من أنبوب بقطر 0.75 بوصة من الماء بالغالون؟",
+   "choices": [
+    "1.4",
+    "0.7",
+    "1.1",
+    "0.9"
+   ],
+   "why": "أنبوب 0.75 بوصة يحمل نحو 0.0230 غالون لكل قدم، فـ40 قدمًا تحمل نحو 0.9 غالون."
+  }
+ },
+ {
+  "id": "drill-182",
+  "section": "drain",
+  "answer": 3,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 40 feet of 3 inch pipe hold, in gallons?",
+   "choices": [
+    "14.9",
+    "14.5",
+    "15.2",
+    "14.7"
+   ],
+   "why": "3 inch pipe holds about 0.3672 gallons per foot, so 40 feet holds about 14.7 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 40 قدمًا من أنبوب بقطر 3 بوصة من الماء بالغالون؟",
+   "choices": [
+    "14.9",
+    "14.5",
+    "15.2",
+    "14.7"
+   ],
+   "why": "أنبوب 3 بوصة يحمل نحو 0.3672 غالون لكل قدم، فـ40 قدمًا تحمل نحو 14.7 غالون."
+  }
+ },
+ {
+  "id": "drill-183",
+  "section": "drain",
+  "answer": 0,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 15 feet of 1.5 inch pipe hold, in gallons?",
+   "choices": [
+    "1.4",
+    "1.2",
+    "1.6",
+    "1.9"
+   ],
+   "why": "1.5 inch pipe holds about 0.0918 gallons per foot, so 15 feet holds about 1.4 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 15 قدمًا من أنبوب بقطر 1.5 بوصة من الماء بالغالون؟",
+   "choices": [
+    "1.4",
+    "1.2",
+    "1.6",
+    "1.9"
+   ],
+   "why": "أنبوب 1.5 بوصة يحمل نحو 0.0918 غالون لكل قدم، فـ15 قدمًا تحمل نحو 1.4 غالون."
+  }
+ },
+ {
+  "id": "drill-184",
+  "section": "drain",
+  "answer": 3,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 25 feet of 1 inch pipe hold, in gallons?",
+   "choices": [
+    "0.8",
+    "1.5",
+    "1.2",
+    "1.0"
+   ],
+   "why": "1 inch pipe holds about 0.0408 gallons per foot, so 25 feet holds about 1.0 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 25 قدمًا من أنبوب بقطر 1 بوصة من الماء بالغالون؟",
+   "choices": [
+    "0.8",
+    "1.5",
+    "1.2",
+    "1.0"
+   ],
+   "why": "أنبوب 1 بوصة يحمل نحو 0.0408 غالون لكل قدم، فـ25 قدمًا تحمل نحو 1.0 غالون."
+  }
+ },
+ {
+  "id": "drill-185",
+  "section": "drain",
+  "answer": 3,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 15 feet of 0.5 inch pipe hold, in gallons?",
+   "choices": [
+    "2.0",
+    "0.7",
+    "0.4",
+    "0.2"
+   ],
+   "why": "0.5 inch pipe holds about 0.0102 gallons per foot, so 15 feet holds about 0.2 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 15 قدمًا من أنبوب بقطر 0.5 بوصة من الماء بالغالون؟",
+   "choices": [
+    "2.0",
+    "0.7",
+    "0.4",
+    "0.2"
+   ],
+   "why": "أنبوب 0.5 بوصة يحمل نحو 0.0102 غالون لكل قدم، فـ15 قدمًا تحمل نحو 0.2 غالون."
+  }
+ },
+ {
+  "id": "drill-186",
+  "section": "drain",
+  "answer": 1,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 25 feet of 1.5 inch pipe hold, in gallons?",
+   "choices": [
+    "2.1",
+    "2.3",
+    "2.5",
+    "2.8"
+   ],
+   "why": "1.5 inch pipe holds about 0.0918 gallons per foot, so 25 feet holds about 2.3 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 25 قدمًا من أنبوب بقطر 1.5 بوصة من الماء بالغالون؟",
+   "choices": [
+    "2.1",
+    "2.3",
+    "2.5",
+    "2.8"
+   ],
+   "why": "أنبوب 1.5 بوصة يحمل نحو 0.0918 غالون لكل قدم، فـ25 قدمًا تحمل نحو 2.3 غالون."
+  }
+ },
+ {
+  "id": "drill-187",
+  "section": "drain",
+  "answer": 2,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 50 feet of 0.75 inch pipe hold, in gallons?",
+   "choices": [
+    "1.3",
+    "1.6",
+    "1.1",
+    "0.9"
+   ],
+   "why": "0.75 inch pipe holds about 0.0230 gallons per foot, so 50 feet holds about 1.1 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 50 قدمًا من أنبوب بقطر 0.75 بوصة من الماء بالغالون؟",
+   "choices": [
+    "1.3",
+    "1.6",
+    "1.1",
+    "0.9"
+   ],
+   "why": "أنبوب 0.75 بوصة يحمل نحو 0.0230 غالون لكل قدم، فـ50 قدمًا تحمل نحو 1.1 غالون."
+  }
+ },
+ {
+  "id": "drill-188",
+  "section": "drain",
+  "answer": 3,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 20 feet of 3 inch pipe hold, in gallons?",
+   "choices": [
+    "7.1",
+    "7.8",
+    "7.5",
+    "7.3"
+   ],
+   "why": "3 inch pipe holds about 0.3672 gallons per foot, so 20 feet holds about 7.3 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 20 قدمًا من أنبوب بقطر 3 بوصة من الماء بالغالون؟",
+   "choices": [
+    "7.1",
+    "7.8",
+    "7.5",
+    "7.3"
+   ],
+   "why": "أنبوب 3 بوصة يحمل نحو 0.3672 غالون لكل قدم، فـ20 قدمًا تحمل نحو 7.3 غالون."
+  }
+ },
+ {
+  "id": "drill-189",
+  "section": "drain",
+  "answer": 3,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 15 feet of 3 inch pipe hold, in gallons?",
+   "choices": [
+    "5.7",
+    "5.3",
+    "6.0",
+    "5.5"
+   ],
+   "why": "3 inch pipe holds about 0.3672 gallons per foot, so 15 feet holds about 5.5 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 15 قدمًا من أنبوب بقطر 3 بوصة من الماء بالغالون؟",
+   "choices": [
+    "5.7",
+    "5.3",
+    "6.0",
+    "5.5"
+   ],
+   "why": "أنبوب 3 بوصة يحمل نحو 0.3672 غالون لكل قدم، فـ15 قدمًا تحمل نحو 5.5 غالون."
+  }
+ },
+ {
+  "id": "drill-190",
+  "section": "drain",
+  "answer": 1,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 30 feet of 1.5 inch pipe hold, in gallons?",
+   "choices": [
+    "3.3",
+    "2.8",
+    "2.6",
+    "3.0"
+   ],
+   "why": "1.5 inch pipe holds about 0.0918 gallons per foot, so 30 feet holds about 2.8 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 30 قدمًا من أنبوب بقطر 1.5 بوصة من الماء بالغالون؟",
+   "choices": [
+    "3.3",
+    "2.8",
+    "2.6",
+    "3.0"
+   ],
+   "why": "أنبوب 1.5 بوصة يحمل نحو 0.0918 غالون لكل قدم، فـ30 قدمًا تحمل نحو 2.8 غالون."
+  }
+ },
+ {
+  "id": "drill-191",
+  "section": "drain",
+  "answer": 1,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 10 feet of 2 inch pipe hold, in gallons?",
+   "choices": [
+    "2.1",
+    "1.6",
+    "1.8",
+    "1.4"
+   ],
+   "why": "2 inch pipe holds about 0.1632 gallons per foot, so 10 feet holds about 1.6 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 10 قدمًا من أنبوب بقطر 2 بوصة من الماء بالغالون؟",
+   "choices": [
+    "2.1",
+    "1.6",
+    "1.8",
+    "1.4"
+   ],
+   "why": "أنبوب 2 بوصة يحمل نحو 0.1632 غالون لكل قدم، فـ10 قدمًا تحمل نحو 1.6 غالون."
+  }
+ },
+ {
+  "id": "drill-192",
+  "section": "drain",
+  "answer": 0,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 30 feet of 1.25 inch pipe hold, in gallons?",
+   "choices": [
+    "1.9",
+    "2.1",
+    "1.7",
+    "2.4"
+   ],
+   "why": "1.25 inch pipe holds about 0.0637 gallons per foot, so 30 feet holds about 1.9 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 30 قدمًا من أنبوب بقطر 1.25 بوصة من الماء بالغالون؟",
+   "choices": [
+    "1.9",
+    "2.1",
+    "1.7",
+    "2.4"
+   ],
+   "why": "أنبوب 1.25 بوصة يحمل نحو 0.0637 غالون لكل قدم، فـ30 قدمًا تحمل نحو 1.9 غالون."
+  }
+ },
+ {
+  "id": "drill-193",
+  "section": "drain",
+  "answer": 1,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 50 feet of 3 inch pipe hold, in gallons?",
+   "choices": [
+    "18.2",
+    "18.4",
+    "18.9",
+    "18.6"
+   ],
+   "why": "3 inch pipe holds about 0.3672 gallons per foot, so 50 feet holds about 18.4 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 50 قدمًا من أنبوب بقطر 3 بوصة من الماء بالغالون؟",
+   "choices": [
+    "18.2",
+    "18.4",
+    "18.9",
+    "18.6"
+   ],
+   "why": "أنبوب 3 بوصة يحمل نحو 0.3672 غالون لكل قدم، فـ50 قدمًا تحمل نحو 18.4 غالون."
+  }
+ },
+ {
+  "id": "drill-194",
+  "section": "drain",
+  "answer": 1,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 10 feet of 2.5 inch pipe hold, in gallons?",
+   "choices": [
+    "2.3",
+    "2.5",
+    "2.8",
+    "3.0"
+   ],
+   "why": "2.5 inch pipe holds about 0.2550 gallons per foot, so 10 feet holds about 2.5 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 10 قدمًا من أنبوب بقطر 2.5 بوصة من الماء بالغالون؟",
+   "choices": [
+    "2.3",
+    "2.5",
+    "2.8",
+    "3.0"
+   ],
+   "why": "أنبوب 2.5 بوصة يحمل نحو 0.2550 غالون لكل قدم، فـ10 قدمًا تحمل نحو 2.5 غالون."
+  }
+ },
+ {
+  "id": "drill-195",
+  "section": "drain",
+  "answer": 1,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 25 feet of 1.25 inch pipe hold, in gallons?",
+   "choices": [
+    "1.8",
+    "1.6",
+    "1.4",
+    "2.1"
+   ],
+   "why": "1.25 inch pipe holds about 0.0637 gallons per foot, so 25 feet holds about 1.6 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 25 قدمًا من أنبوب بقطر 1.25 بوصة من الماء بالغالون؟",
+   "choices": [
+    "1.8",
+    "1.6",
+    "1.4",
+    "2.1"
+   ],
+   "why": "أنبوب 1.25 بوصة يحمل نحو 0.0637 غالون لكل قدم، فـ25 قدمًا تحمل نحو 1.6 غالون."
+  }
+ },
+ {
+  "id": "drill-196",
+  "section": "drain",
+  "answer": 0,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 30 feet of 2 inch pipe hold, in gallons?",
+   "choices": [
+    "4.9",
+    "5.1",
+    "4.7",
+    "5.4"
+   ],
+   "why": "2 inch pipe holds about 0.1632 gallons per foot, so 30 feet holds about 4.9 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 30 قدمًا من أنبوب بقطر 2 بوصة من الماء بالغالون؟",
+   "choices": [
+    "4.9",
+    "5.1",
+    "4.7",
+    "5.4"
+   ],
+   "why": "أنبوب 2 بوصة يحمل نحو 0.1632 غالون لكل قدم، فـ30 قدمًا تحمل نحو 4.9 غالون."
+  }
+ },
+ {
+  "id": "drill-197",
+  "section": "drain",
+  "answer": 2,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 40 feet of 1.25 inch pipe hold, in gallons?",
+   "choices": [
+    "2.3",
+    "3.0",
+    "2.5",
+    "2.7"
+   ],
+   "why": "1.25 inch pipe holds about 0.0637 gallons per foot, so 40 feet holds about 2.5 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 40 قدمًا من أنبوب بقطر 1.25 بوصة من الماء بالغالون؟",
+   "choices": [
+    "2.3",
+    "3.0",
+    "2.5",
+    "2.7"
+   ],
+   "why": "أنبوب 1.25 بوصة يحمل نحو 0.0637 غالون لكل قدم، فـ40 قدمًا تحمل نحو 2.5 غالون."
+  }
+ },
+ {
+  "id": "drill-198",
+  "section": "drain",
+  "answer": 3,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 15 feet of 1 inch pipe hold, in gallons?",
+   "choices": [
+    "1.1",
+    "0.8",
+    "0.4",
+    "0.6"
+   ],
+   "why": "1 inch pipe holds about 0.0408 gallons per foot, so 15 feet holds about 0.6 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 15 قدمًا من أنبوب بقطر 1 بوصة من الماء بالغالون؟",
+   "choices": [
+    "1.1",
+    "0.8",
+    "0.4",
+    "0.6"
+   ],
+   "why": "أنبوب 1 بوصة يحمل نحو 0.0408 غالون لكل قدم، فـ15 قدمًا تحمل نحو 0.6 غالون."
+  }
+ },
+ {
+  "id": "drill-199",
+  "section": "drain",
+  "answer": 0,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 25 feet of 1.25 inch pipe hold, in gallons?",
+   "choices": [
+    "1.6",
+    "1.4",
+    "1.8",
+    "2.1"
+   ],
+   "why": "1.25 inch pipe holds about 0.0637 gallons per foot, so 25 feet holds about 1.6 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 25 قدمًا من أنبوب بقطر 1.25 بوصة من الماء بالغالون؟",
+   "choices": [
+    "1.6",
+    "1.4",
+    "1.8",
+    "2.1"
+   ],
+   "why": "أنبوب 1.25 بوصة يحمل نحو 0.0637 غالون لكل قدم، فـ25 قدمًا تحمل نحو 1.6 غالون."
+  }
+ },
+ {
+  "id": "drill-200",
+  "section": "drain",
+  "answer": 0,
+  "source": "Trade math; pipe capacity",
+  "en": {
+   "q": "How much water does 50 feet of 2 inch pipe hold, in gallons?",
+   "choices": [
+    "8.2",
+    "8.7",
+    "8.0",
+    "8.4"
+   ],
+   "why": "2 inch pipe holds about 0.1632 gallons per foot, so 50 feet holds about 8.2 gallons."
+  },
+  "ar": {
+   "q": "كم يحمل 50 قدمًا من أنبوب بقطر 2 بوصة من الماء بالغالون؟",
+   "choices": [
+    "8.2",
+    "8.7",
+    "8.0",
+    "8.4"
+   ],
+   "why": "أنبوب 2 بوصة يحمل نحو 0.1632 غالون لكل قدم، فـ50 قدمًا تحمل نحو 8.2 غالون."
+  }
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "id": "gas-01",
+  "section": "gas",
+  "answer": 1,
+  "source": "IFGC 2021 Section 402 (pipe sizing); trade practice",
+  "en": {
+   "q": "Gas pipe size is chosen from what?",
+   "choices": ["The diameter of the meter only", "The total Btu load, the length of the longest run and the pressure available", "The number of appliances only", "The size of the building"],
+   "why": "Sizing uses the connected load in Btu, the developed length of the longest run including fittings, and the pressure at the meter. Any one of the three alone gives a pipe that is too small or needlessly large."
+  },
+  "ar": {
+   "q": "كيف يُختار مقاس أنبوب الغاز؟",
+   "choices": ["قطر العداد فقط", "مجموع حِمل الوحدات الحرارية، وطول أطول مسار، والضغط المتوفر", "عدد الأجهزة فقط", "حجم المبنى"],
+   "why": "التحديد يستخدم الحِمل الموصول بالوحدة الحرارية، والطول الممتد لأطول مسار مع الوصلات، والضغط عند العداد. أي واحد منها وحده يعطي أنبوبًا صغيرًا أو أكبر من الحاجة."
+  }
+ },
+ {
+  "id": "gas-02",
+  "section": "gas",
+  "answer": 2,
+  "source": "IFGC 2021 Section 408.4 (sediment trap)",
+  "en": {
+   "q": "What is a sediment trap for at a gas appliance?",
+   "choices": ["To store spare gas", "To measure the pressure", "To catch dirt and scale before it reaches the appliance's controls", "To vent the appliance"],
+   "why": "A dirt pocket below the appliance connection collects the debris that travels in the pipe, so it does not block a gas valve or an orifice. It is installed on the supply, ahead of the controls."
+  },
+  "ar": {
+   "q": "ما وظيفة مصيدة الرواسب عند جهاز الغاز؟",
+   "choices": ["تخزين غاز احتياطي", "قياس الضغط", "التقاط الأوساخ والقشور قبل وصولها إلى مفاتيح الجهاز", "تهوية الجهاز"],
+   "why": "جيب الأوساخ أسفل وصلة الجهاز يجمع ما يسير في الأنبوب حتى لا يسدّ صمام غاز أو فوهة. ويُركَّب على خط التغذية قبل المفاتيح."
+  }
+ },
+ {
+  "id": "gas-03",
+  "section": "gas",
+  "answer": 0,
+  "source": "IFGC 2021 Section 409.5 (appliance shutoff valve)",
+  "en": {
+   "q": "Where does the shutoff valve for a gas appliance go?",
+   "choices": ["In the same room as the appliance, within the distance the code allows, and reachable", "In the basement, wherever it fits", "Behind the appliance with no access", "Outside the building"],
+   "why": "The valve has to be reachable by the person who needs to stop the gas in a hurry, which means in the same room and close to the appliance, not buried behind it."
+  },
+  "ar": {
+   "q": "أين يُركَّب صمام إغلاق غاز الجهاز؟",
+   "choices": ["في غرفة الجهاز نفسها، داخل المسافة التي يسمح بها الكود، ويمكن الوصول إليه", "في القبو حيث يناسب", "خلف الجهاز بلا وصول", "خارج المبنى"],
+   "why": "الصمام يجب أن يصل إليه من يحتاج إيقاف الغاز بسرعة، أي في الغرفة نفسها وقريبًا من الجهاز، لا مدفونًا خلفه."
+  }
+ },
+ {
+  "id": "gas-04",
+  "section": "gas",
+  "answer": 3,
+  "source": "IFGC 2021 Section 406 (testing of piping)",
+  "en": {
+   "q": "How is a new gas piping system tested?",
+   "choices": ["With a match at each joint", "By running one appliance", "By filling it with water", "With air or nitrogen at the test pressure the code sets, held for the required time with a gauge on the line"],
+   "why": "The system is capped, pressurised with air or an inert gas and watched on a gauge for the code's hold time. Water is never put in a gas line, and a flame is never a test."
+  },
+  "ar": {
+   "q": "كيف يُختبر نظام غاز جديد؟",
+   "choices": ["بعود ثقاب عند كل وصل", "بتشغيل جهاز واحد", "بملئه بالماء", "بالهواء أو النيتروجين عند ضغط الاختبار الذي يحدده الكود، لمدة الاختبار المطلوبة مع مقياس على الخط"],
+   "why": "يُسدّ النظام ويُضغط بالهواء أو غاز خامل ويُراقب على المقياس لمدة الكود. الماء لا يُدخل في خط غاز أبدًا، واللهب ليس اختبارًا."
+  }
+ },
+ {
+  "id": "gas-05",
+  "section": "gas",
+  "answer": 1,
+  "source": "IFGC 2021 Section 407 (CSST bonding); manufacturer's instructions",
+  "en": {
+   "q": "Corrugated stainless steel tubing (CSST) is installed. What electrical requirement applies?",
+   "choices": ["Nothing; the tubing is plastic coated", "The tubing is bonded to the building's grounding electrode system as the code and the maker require", "The tubing is used as the earth electrode", "The tubing is wrapped in tape"],
+   "why": "A lightning strike can energise a thin steel wall, and bonding gives the current a path that is not the tubing itself. The tubing must never be the grounding conductor."
+  },
+  "ar": {
+   "q": "يُركَّب أنبوب ستانلس مموّج (CSST). ما المتطلب الكهربائي المطبق؟",
+   "choices": ["لا شيء؛ الأنبوب مغلّف بالبلاستيك", "يُربط الأنبوب بنظام تأريض المبنى كما يشترط الكود والجهة المصنّعة", "يُستخدم الأنبوب كقطب أرضي", "يُلفّ الأنبوب بشريط"],
+   "why": "صاعقة قد تشحن جدارًا رقيقًا من الصلب، والربط يمنح التيار مسارًا غير الأنبوب نفسه. ولا يجوز أن يكون الأنبوب هو موصل التأريض."
+  }
+ },
+ {
+  "id": "gas-06",
+  "section": "gas",
+  "answer": 2,
+  "source": "IFGC 2021 Section 411 (connectors)",
+  "en": {
+   "q": "A flexible appliance connector is being used for a dryer. What is not allowed?",
+   "choices": ["Using it in the same room as the appliance", "Keeping it visible", "Passing it through a wall, floor or ceiling, or hiding it where it cannot be inspected", "Connecting it with a flare fitting"],
+   "why": "A connector is a short, visible link. Concealed in a wall or run through a floor it cannot be inspected and is easily damaged, which is exactly what the code forbids."
+  },
+  "ar": {
+   "q": "تُستخدم وصلة مرنة لجهاز نشّاف. ما غير المسموح؟",
+   "choices": ["استخدامها في غرفة الجهاز نفسها", "إبقاؤها ظاهرة", "تمريرها عبر جدار أو أرضية أو سقف، أو إخفاؤها حيث لا تُفحص", "توصيلها بتفليج"],
+   "why": "الوصلة المرنة حلقة قصيرة ظاهرة. إخفاؤها في جدار أو تمريرها عبر أرضية يمنع فحصها ويسهّل تلفها، وهذا ما يمنعه الكود."
+  }
+ },
+ {
+  "id": "gas-07",
+  "section": "gas",
+  "answer": 0,
+  "source": "IFGC 2021 Section 503 (venting); trade practice",
+  "en": {
+   "q": "A natural draft water heater is being vented. What has to be checked about the vent?",
+   "choices": ["It rises, is sized for the appliance, is clear of obstructions and has the clearance to combustibles the listing requires", "It can run downhill if it is short", "It can end in the attic", "It needs no clearance from wood"],
+   "why": "A natural draft vent works on rising hot gas, so it must rise, stay open and keep its listed clearance from combustible material. A sag or a blocked cap spills carbon monoxide into the room."
+  },
+  "ar": {
+   "q": "يُهوّى سخان ماء بسحب طبيعي. ما الذي يجب فحصه في المدخنة؟",
+   "choices": ["أن تصعد، وأن تكون بمقاس الجهاز، وخالية من العوائق، وبالخلوص المطلوب عن المواد القابلة للاشتعال", "أن تنزل إذا كانت قصيرة", "أن تنتهي في العلّية", "أن لا تحتاج خلوصًا عن الخشب"],
+   "why": "المدخنة بالسحب الطبيعي تعمل بالغاز الساخن الصاعد، فيجب أن تصعد وتبقى مفتوحة وتحفظ خلوصها المعلن عن المواد القابلة للاشتعال. الترهّل أو الغطاء المسدود يدفع أول أكسيد الكربون إلى الغرفة."
+  }
+ },
+ {
+  "id": "gas-08",
+  "section": "gas",
+  "answer": 3,
+  "source": "Trade practice; carbon monoxide safety guidance",
+  "en": {
+   "q": "Where is a carbon monoxide alarm installed?",
+   "choices": ["In the basement only", "Next to the boiler only", "Outside the building", "On each level where people sleep, and outside sleeping areas, following the maker's instructions"],
+   "why": "Carbon monoxide mixes with the room air, so the alarm belongs where people are, especially near bedrooms. One alarm in a basement does not wake a person on the second floor."
+  },
+  "ar": {
+   "q": "أين يُركَّب جهاز إنذار أول أكسيد الكربون؟",
+   "choices": ["في القبو فقط", "بجانب الغلاية فقط", "خارج المبنى", "في كل طابق ينام فيه الناس، وخارج غرف النوم، حسب تعليمات الجهاز"],
+   "why": "أول أكسيد الكربون يختلط بهواء الغرفة، فالإنذار مكانه حيث الناس، خصوصًا قرب غرف النوم. إنذار واحد في القبو لا يوقظ من ينام في الطابق الثاني."
+  }
+ },
+ {
+  "id": "gas-09",
+  "section": "gas",
+  "answer": 1,
+  "source": "IFGC 2021 Chapter 3; trade practice",
+  "en": {
+   "q": "How does propane behave in a leak compared with natural gas?",
+   "choices": ["Propane rises and collects at the ceiling", "Propane is heavier than air and collects in low places", "Both behave identically", "Propane has no smell at all"],
+   "why": "Propane is heavier than air, so it settles in basements, pits and low corners, which changes where a leak is looked for and how a space is ventilated. Natural gas is lighter and rises."
+  },
+  "ar": {
+   "q": "كيف يتصرف البروبان في التسريب مقارنة بالغاز الطبيعي؟",
+   "choices": ["البروبان يصعد ويتجمع عند السقف", "البروبان أثقل من الهواء ويتجمع في الأماكن المنخفضة", "الاثنان يتصرفان بالطريقة نفسها", "البروبان بلا رائحة إطلاقًا"],
+   "why": "البروبان أثقل من الهواء، فيستقر في الأقبية والحفر والزوايا المنخفضة، وهذا يغيّر مكان البحث عن التسريب وطريقة تهوية المكان. الغاز الطبيعي أخف ويصعد."
+  }
+ },
+ {
+  "id": "gas-10",
+  "section": "gas",
+  "answer": 2,
+  "source": "IFGC 2021 Section 410 (regulators)",
+  "en": {
+   "q": "A gas pressure regulator has a vent opening. What must be true of it?",
+   "choices": ["It is plugged to keep dirt out", "It is piped into the building's return air", "It is kept open and terminated where gas can escape safely, clear of openings and ignition sources", "It is painted over"],
+   "why": "The vent is how the regulator breathes. Plugged, the regulator cannot control pressure; run to a bad location, it can discharge gas where somebody is standing or where it can be ignited."
+  },
+  "ar": {
+   "q": "لمنظّم ضغط الغاز فتحة تهوية. ما الذي يجب أن يتحقق فيها؟",
+   "choices": ["أن تُسد لحماية المنظّم من الأوساخ", "أن تُوصَّل إلى هواء رجوع المبنى", "أن تبقى مفتوحة وتنتهي حيث يتصرف الغاز بأمان، بعيدًا عن الفتحات ومصادر الإشعال", "أن تُطلى بالدهان"],
+   "why": "الفتحة هي ما يتنفس منه المنظّم. إذا سُدّت لم يعد يضبط الضغط، وإذا انتهت في مكان سيئ قد تصرّف الغاز حيث يقف أحد أو حيث يمكن أن يُشعل."
+  }
+ },
+ {
+  "id": "gas-11",
+  "section": "gas",
+  "answer": 0,
+  "source": "IFGC 2021 Section 404 (piping in concealed locations)",
+  "en": {
+   "q": "May a gas pipe union be hidden inside a wall?",
+   "choices": ["No; concealed gas piping must have no unions, and joints are welded, brazed or listed fittings", "Yes, if it is tight", "Yes, if the wall has an access panel only on one side", "Yes, if it is wrapped"],
+   "why": "A union is a joint that can be opened and can leak, so it stays where it can be reached and tested. Concealed gas piping is joined in ways that do not need access."
+  },
+  "ar": {
+   "q": "هل يجوز إخفاء وصلة غاز (يونيون) داخل جدار؟",
+   "choices": ["لا؛ خطوط الغاز المخفية يجب ألا تحوي وصلات، وتُوصل باللحام أو بقطع معتمدة", "نعم إذا كانت محكمة", "نعم إذا كان للجدار لوحة وصول من جهة واحدة", "نعم إذا لُفّت"],
+   "why": "اليونيون وصل يمكن فتحه ويمكن أن يسرّب، فيبقى حيث يمكن الوصول إليه واختباره. خطوط الغاز المخفية تُوصل بطرق لا تحتاج وصولًا."
+  }
+ },
+ {
+  "id": "gas-12",
+  "section": "gas",
+  "answer": 3,
+  "source": "IFGC 2021 Section 407 (piping support)",
+  "en": {
+   "q": "How is gas piping supported?",
+   "choices": ["Only at the ends", "With wire from the ceiling", "It does not need support if it is short", "At the spacing the code sets for its size, so the weight does not load the joints"],
+   "why": "Gas pipe is supported at code spacing so its own weight and any movement do not pull on threaded joints. Wire and long spans are how a joint starts to weep."
+  },
+  "ar": {
+   "q": "كيف تُسند مواسير الغاز؟",
+   "choices": ["عند الطرفين فقط", "بسلك من السقف", "لا تحتاج سندًا إذا كانت قصيرة", "بالمسافات التي يحددها الكود لمقاسها، حتى لا يحمّل الوزن الوصلات"],
+   "why": "أنابيب الغاز تُسند بمسافات الكود حتى لا يشدّ وزنها وحركتها الوصلات الملولبة. السلك والمسافات الطويلة بداية رشح في الوصل."
+  }
+ },
+ {
+  "id": "gas-13",
+  "section": "gas",
+  "answer": 2,
+  "source": "IFGC 2021 Section 402.3 (equivalent length); trade practice",
+  "en": {
+   "q": "When gas pipe is sized, how are fittings counted?",
+   "choices": ["They are ignored", "They are counted as extra pressure", "Each fitting adds equivalent length to the run, which is why the longest developed length is used", "Only elbows count"],
+   "why": "Every elbow and tee adds friction, expressed as extra length. Sizing on the measured length alone undersizes a run with many fittings, which is exactly the run that starves the last appliance."
+  },
+  "ar": {
+   "q": "عند تحديد مقاس أنبوب الغاز، كيف تُحسب الوصلات؟",
+   "choices": ["تُهمل", "تُحسب كضغط إضافي", "كل وصلة تضيف طولًا مكافئًا للمسار، ولهذا يُستخدم الطول الممتد الأطول", "الأكواع فقط تُحسب"],
+   "why": "كل كوع وتي تضيف احتكاكًا يُعبَّر عنه بطول إضافي. التحديد بالطول المقاس وحده يصغّر مسارًا كثير الوصلات، وهو بالضبط المسار الذي يخنق آخر جهاز."
+  }
+ },
+ {
+  "id": "gas-14",
+  "section": "gas",
+  "answer": 1,
+  "source": "IFGC 2021 Section 403 (pipe materials); trade practice",
+  "en": {
+   "q": "Which gas is never used to pressure-test a gas line?",
+   "choices": ["Nitrogen", "Oxygen", "Air", "Carbon dioxide"],
+   "why": "Oxygen plus gas residue is an explosion waiting for a spark, and oil in a compressor can ignite in oxygen. Air, nitrogen or an inert gas is used, never oxygen."
+  },
+  "ar": {
+   "q": "أي غاز لا يُستخدم أبدًا لاختبار ضغط خط غاز؟",
+   "choices": ["النيتروجين", "الأكسجين", "الهواء", "ثاني أكسيد الكربون"],
+   "why": "الأكسجين مع بقايا غاز انفجار ينتظر شرارة، والزيت في الضاغط قد يشتعل في الأكسجين. يُستخدم الهواء أو النيتروجين أو غاز خامل، لا الأكسجين أبدًا."
+  }
+ },
+ {
+  "id": "gas-15",
+  "section": "gas",
+  "answer": 0,
+  "source": "IFGC 2021 Section 303 (appliance location); trade practice",
+  "en": {
+   "q": "A gas appliance is installed in a bedroom. What is the governing concern?",
+   "choices": ["It must be a listed appliance approved for that location, with combustion air and venting as the listing and code require", "It is allowed if the room is large", "It is allowed if a window opens", "It is allowed if the door is left open"],
+   "why": "Bedrooms are where people sleep through a carbon monoxide leak, so only an appliance listed for the space, correctly vented and given combustion air, may go there. Room size and an open door are not protections."
+  },
+  "ar": {
+   "q": "يُركَّب جهاز غاز في غرفة نوم. ما الاعتبار الحاكم؟",
+   "choices": ["أن يكون جهازًا معتمدًا ومسموحًا لتلك الغرفة، مع هواء احتراق وتهوية كما يشترط الاعتماد والكود", "يجوز إذا كانت الغرفة كبيرة", "يجوز إذا فُتحت نافذة", "يجوز إذا بقي الباب مفتوحًا"],
+   "why": "غرف النوم هي حيث ينام الناس خلال تسريب أول أكسيد الكربون، فلا يدخلها إلا جهاز معتمد للمكان ومهوّى بشكل صحيح ومزوّد بهواء احتراق. حجم الغرفة وباب مفتوح ليسا حماية."
+  }
+ },
+ {
+  "id": "gas-16",
+  "section": "gas",
+  "answer": 3,
+  "source": "IFGC 2021 Section 304 (combustion air); trade practice",
+  "en": {
+   "q": "An appliance is installed in a small, tightly sealed closet. What is required?",
+   "choices": ["A bigger appliance", "A fan in the room", "A window that opens", "Combustion air supplied to the closet by the code's method, and venting that the listing approves"],
+   "why": "A sealed closet starves the burner of air, which produces carbon monoxide. The code sets how much air and how it is brought in, and the listing says what the appliance needs."
+  },
+  "ar": {
+   "q": "يُركَّب جهاز في خزانة صغيرة محكمة الإغلاق. ما المطلوب؟",
+   "choices": ["جهاز أكبر", "مروحة في الغرفة", "نافذة تُفتح", "هواء احتراق يُوصَّل إلى الخزانة بالطريقة التي يحددها الكود، وتهوية معتمدة حسب الجهاز"],
+   "why": "الخزانة المحكمة تحرم الشعلة من الهواء فينتج أول أكسيد الكربون. الكود يحدد كمية الهواء وطريقة إدخاله، والاعتماد يحدد ما يحتاجه الجهاز."
+  }
+ },
+ {
+  "id": "gas-17",
+  "section": "gas",
+  "answer": 1,
+  "source": "IFGC 2021 Section 409 (appliance connections); trade practice",
+  "en": {
+   "q": "A gas range is connected with a flexible connector. What is the length limit?",
+   "choices": ["There is no limit", "The maximum the code sets for an appliance connector, which is short", "10 feet", "20 feet"],
+   "why": "Connectors are short by design, because a long flexible line is easily damaged and hard to inspect. A range that cannot reach the connection point gets a longer pipe, not a longer connector."
+  },
+  "ar": {
+   "q": "يُوصل طباخ غاز بوصلة مرنة. ما حد الطول؟",
+   "choices": ["لا حد", "الحد الأقصى الذي يضعه الكود لوصلة الجهاز، وهو قصير", "10 أقدام", "20 قدمًا"],
+   "why": "الوصلات المرنة قصيرة بالتصميم، لأن الخط الطويل يُتلف بسهولة ويصعب فحصه. الطباخ الذي لا يصل إلى نقطة التوصيل يحتاج أنبوبًا أطول لا وصلة أطول."
+  }
+ },
+ {
+  "id": "gas-18",
+  "section": "gas",
+  "answer": 2,
+  "source": "IFGC 2021 Section 414 (venting of appliances); trade practice",
+  "en": {
+   "q": "A gas appliance's flue shows signs of spillage at the draft hood. What does that mean?",
+   "choices": ["The appliance is working normally", "The gas pressure is too low to matter", "The vent is blocked, undersized or has a downdraft, and combustion products are entering the room", "The appliance needs paint"],
+   "why": "Spillage means the products of combustion are coming out into the room instead of up the flue, which is a carbon monoxide hazard. The appliance is shut off and the vent investigated before it is used again."
+  },
+  "ar": {
+   "q": "تظهر آثار انسكاب عند قلنسوة السحب في مدخنة جهاز غاز. ماذا يعني ذلك؟",
+   "choices": ["الجهاز يعمل طبيعيًا", "الضغط منخفض فلا يهم", "المدخنة مسدودة أو صغيرة أو بها تيار هابط، ونواتج الاحتراق تدخل الغرفة", "الجهاز يحتاج طلاء"],
+   "why": "الانسكاب يعني خروج نواتج الاحتراق إلى الغرفة بدل صعودها في المدخنة، وهو خطر أول أكسيد الكربون. يُوقف الجهاز ويُفحص المدخنة قبل استخدامه مرة أخرى."
+  }
+ },
+ {
+  "id": "gas-19",
+  "section": "gas",
+  "answer": 0,
+  "source": "Trade practice; IFGC 2021 Section 401",
+  "en": {
+   "q": "A gas line passes through a masonry wall. What is the correct detail?",
+   "choices": ["A sleeve that protects the pipe and allows it to move, sealed so gas cannot travel through the wall cavity", "The pipe cast directly into the masonry", "The pipe wrapped in paper", "A hole larger than the pipe with nothing else"],
+   "why": "Masonry is abrasive and moves differently from the pipe, so a sleeve protects it. The space is sealed so a leak cannot migrate along the wall into another room."
+  },
+  "ar": {
+   "q": "يمرّ خط غاز عبر جدار من البناء. ما التفصيل الصحيح؟",
+   "choices": ["غلاف يحمي الأنبوب ويسمح بحركته، ومحكم الإغلاق حتى لا ينتقل الغاز داخل الجدار", "صبّ الأنبوب داخل البناء مباشرة", "لفّ الأنبوب بورق", "فتحة أكبر من الأنبوب بلا شيء آخر"],
+   "why": "البناء كاشط ويتحرك بشكل مختلف عن الأنبوب، فالغلاف يحميه. ويُحكم إغلاق الفراغ حتى لا ينتقل تسريب داخل الجدار إلى غرفة أخرى."
+  }
+ },
+ {
+  "id": "gas-20",
+  "section": "gas",
+  "answer": 3,
+  "source": "Trade practice; IFGC 2021 Section 405 (pipe identification)",
+  "en": {
+   "q": "How is a gas line identified in a building with several services?",
+   "choices": ["By its colour only", "By the size of the pipe", "By the direction it runs", "With the marking, labelling or colour the code requires, at intervals and at each end and turn"],
+   "why": "A pipe that carries fuel has to be identifiable by anyone working in the building, so it is marked along its length and at changes of direction. A guess from colour alone is not identification."
+  },
+  "ar": {
+   "q": "كيف يُعرَّف خط الغاز في مبنى فيه عدة خدمات؟",
+   "choices": ["بلونه فقط", "بمقاس الأنبوب", "باتجاه مساره", "بالعلامات أو الملصقات أو اللون الذي يطلبه الكود، على مسافات وعند كل طرف وتحوّل"],
+   "why": "الأنبوب الذي يحمل وقودًا يجب أن يعرفه كل من يعمل في المبنى، فيُعلَّم بطوله وعند تغيّر الاتجاه. التخمين من اللون وحده ليس تعريفًا."
+  }
+ }
+]

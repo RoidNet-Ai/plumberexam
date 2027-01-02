@@ -1,31 +1,103 @@
 import 'package:flutter/foundation.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 
-/// AdMob IDs. Real IDs are used in release builds only when supplied at build time;
-/// otherwise Google's official test IDs are used so nothing counts as real
-/// impressions. Only the Banner format is used.
+/// The AdMob identifiers this app is wired to.
+///
+/// Real ids are injected at build time from CI secrets
+/// (--dart-define=ADMOB_*), never committed. Empty or malformed ids turn
+/// that format off rather than shipping a build that looks wired and earns
+/// nothing. Google test ids are accepted only in proof builds
+/// (ADMOB_PROOF=true), so a store build can never serve test ads.
 class AdConfig {
   AdConfig._();
 
-  // Production banner unit IDs are passed at build time:
-  // --dart-define=AD_BANNER_ANDROID=... --dart-define=AD_BANNER_IOS=...
-  // Without them the test units are used.
-  static const String _prodBannerAndroid =
-      String.fromEnvironment('AD_BANNER_ANDROID');
-  static const String _prodBannerIos = String.fromEnvironment('AD_BANNER_IOS');
+  static const String testPublisher = 'ca-app-pub-3940256099942544';
 
-  /// Set once the consent flow allows ads and the SDK is initialised.
-  static final ValueNotifier<bool> adsReady = ValueNotifier<bool>(false);
+  /// Proof builds may serve Google's public test ads so a device can prove the
+  /// ad path end to end.
+  ///
+  /// One rule, and it has no second door. A proof build is a debug or profile
+  /// build; a release build serves no test ads at all, because a release build
+  /// is the one that can reach a store. The condition is a compile-time
+  /// constant ANDed with kReleaseMode, so in a release build the test units are
+  /// not merely unused, they are compiled out. There is deliberately no flag
+  /// that turns them back on for a release.
+  static const bool proofMode = bool.fromEnvironment('ADMOB_PROOF') && !kReleaseMode;
 
-  static bool get _ios => defaultTargetPlatform == TargetPlatform.iOS;
+  /// Every banner in this engine asks for non-personalised ads, because the
+  /// store listing declares no tracking and no ATT prompt. A default
+  /// AdRequest() is a personalised request, so the one request object lives
+  /// here and the banner builds from it: no call site can pass the flag and no
+  /// rebuild can quietly drop it.
+  static const AdRequest nonPersonalized =
+      AdRequest(nonPersonalizedAds: true);
 
-  static String get bannerUnitId {
-    final prod = _ios ? _prodBannerIos : _prodBannerAndroid;
-    if (prod.isNotEmpty) return prod;
-    return '';
-  }
+  /// Capture builds run with ads off: a store screenshot may not carry an ad.
+  static const bool captureMode =
+      bool.fromEnvironment('CAPTURE_MODE') && !kReleaseMode;
 
-  /// True only when a real unit id is configured for this build.
-  /// No test id is ever used as a fallback: without a real unit the app
-  /// shows no ads at all.
-  static bool get isConfigured => bannerUnitId.isNotEmpty;
+  static const String _androidAppId =
+      String.fromEnvironment('ADMOB_APP_ID_ANDROID', defaultValue: '');
+  static const String _iosAppId = String.fromEnvironment('ADMOB_APP_ID_IOS', defaultValue: '');
+  static const String _androidBanner =
+      String.fromEnvironment('ADMOB_BANNER_ANDROID', defaultValue: '');
+  static const String _iosBanner = String.fromEnvironment('ADMOB_BANNER_IOS', defaultValue: '');
+  static const String _androidInterstitial =
+      String.fromEnvironment('ADMOB_INTERSTITIAL_ANDROID', defaultValue: '');
+  static const String _iosInterstitial =
+      String.fromEnvironment('ADMOB_INTERSTITIAL_IOS', defaultValue: '');
+  static const String _androidAppOpen =
+      String.fromEnvironment('ADMOB_APP_OPEN_ANDROID', defaultValue: '');
+  static const String _iosAppOpen =
+      String.fromEnvironment('ADMOB_APP_OPEN_IOS', defaultValue: '');
+  static const String _androidNative =
+      String.fromEnvironment('ADMOB_NATIVE_ANDROID', defaultValue: '');
+  static const String _iosNative = String.fromEnvironment('ADMOB_NATIVE_IOS', defaultValue: '');
+  static const String _androidRewarded =
+      String.fromEnvironment('ADMOB_REWARDED_ANDROID', defaultValue: '');
+  static const String _iosRewarded =
+      String.fromEnvironment('ADMOB_REWARDED_IOS', defaultValue: '');
+
+  /// Google's public test units. Used only when [proofMode] is true, which a
+  /// release build can never be.
+  static const String _proofBannerAndroid =
+      'ca-app-pub-3940256099942544/6300978111';
+  static const String _proofBannerIos =
+      'ca-app-pub-3940256099942544/2934735716';
+  static const String _proofInterstitialAndroid =
+      'ca-app-pub-3940256099942544/1033173712';
+  static const String _proofInterstitialIos =
+      'ca-app-pub-3940256099942544/4411468910';
+
+  /// A real id when there is one; otherwise the proof unit in a proof build;
+  /// otherwise empty, which disables the placement. There is no other fallback.
+  static String _unit(String real, String proof) =>
+      real.isNotEmpty ? real : (proofMode ? proof : '');
+
+  static bool get isIos => defaultTargetPlatform == TargetPlatform.iOS;
+
+  static String get appId => isIos ? _iosAppId : _androidAppId;
+  static String get bannerUnitId => _unit(
+      isIos ? _iosBanner : _androidBanner,
+      isIos ? _proofBannerIos : _proofBannerAndroid);
+  static String get interstitialUnitId => _unit(
+      isIos ? _iosInterstitial : _androidInterstitial,
+      isIos ? _proofInterstitialIos : _proofInterstitialAndroid);
+  static String get appOpenUnitId => isIos ? _iosAppOpen : _androidAppOpen;
+  static String get nativeUnitId => isIos ? _iosNative : _androidNative;
+  static String get rewardedUnitId => isIos ? _iosRewarded : _androidRewarded;
+
+  static final RegExp _shape = RegExp(r'^ca-app-pub-\d{16}[~/]\d+$');
+
+  /// A usable id: right shape, and not Google's test publisher unless this
+  /// is an explicit proof build.
+  static bool isUsable(String id) =>
+      _shape.hasMatch(id) && (proofMode || !id.startsWith(testPublisher));
+
+  static bool get isConfigured =>
+      !captureMode && isUsable(appId) && isUsable(bannerUnitId);
+
+  static bool placementOn(String unitId) =>
+      !captureMode && isUsable(appId) && isUsable(unitId);
 }
+

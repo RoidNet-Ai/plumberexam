@@ -1,79 +1,77 @@
-import 'package:flutter/foundation.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 
-import '../billing/billing.dart';
-import '../config/app_config.dart';
+import '../billing.dart';
 import 'ad_config.dart';
+import 'ads_init.dart';
 
-/// Adaptive banner for the bottom of a screen. Collapses to nothing when ads
-/// are disabled, unsupported (web) or while no ad has loaded, so the layout
-/// never shows an empty box.
-class BannerAdBar extends ConsumerStatefulWidget {
+/// The banner that sits under a page. Renders nothing at all unless consent
+/// allowed ads, the SDK initialised and the user is not on Pro: no empty
+/// grey box, no layout shift.
+class BannerAdBar extends StatefulWidget {
   const BannerAdBar({super.key});
 
   @override
-  ConsumerState<BannerAdBar> createState() => _BannerAdBarState();
+  State<BannerAdBar> createState() => _BannerAdBarState();
 }
 
-class _BannerAdBarState extends ConsumerState<BannerAdBar> {
+class _BannerAdBarState extends State<BannerAdBar> {
   BannerAd? _ad;
   bool _loaded = false;
-  bool _requested = false;
 
   @override
-  void didChangeDependencies() {
-    super.didChangeDependencies();
-    if (_requested || !AppConfig.adsEnabled || kIsWeb) return;
-    _requested = true;
-    // Consent first: wait until the consent flow lets ads start.
-    if (AdConfig.adsReady.value) {
-      _load();
-    } else {
-      AdConfig.adsReady.addListener(_onReady);
-    }
-  }
-
-  void _onReady() {
-    if (AdConfig.adsReady.value) {
-      AdConfig.adsReady.removeListener(_onReady);
-      if (mounted) _load();
-    }
-  }
-
-  Future<void> _load() async {
-    final width = MediaQuery.of(context).size.width.truncate();
-    final size =
-        await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
-    if (size == null || !mounted) return;
-    final ad = BannerAd(
-      adUnitId: AdConfig.bannerUnitId,
-      size: size,
-      request: const AdRequest(nonPersonalizedAds: true),
-      listener: BannerAdListener(
-        onAdLoaded: (_) {
-          if (mounted) setState(() => _loaded = true);
-        },
-        onAdFailedToLoad: (ad, _) => ad.dispose(),
-      ),
-    );
-    _ad = ad;
-    await ad.load();
+  void initState() {
+    super.initState();
+    Billing.isPro.addListener(_onChange);
+    AdsInit.adsReady.addListener(_onReady);
+    _onReady();
   }
 
   @override
   void dispose() {
-    AdConfig.adsReady.removeListener(_onReady);
+    Billing.isPro.removeListener(_onChange);
+    AdsInit.adsReady.removeListener(_onReady);
     _ad?.dispose();
     super.dispose();
   }
 
+  void _onChange() {
+    if (mounted) setState(() {});
+  }
+
+  void _onReady() {
+    if (!mounted) return;
+    if (!AdsInit.adsReady.value || Billing.isPro.value || _ad != null) return;
+    final ad = BannerAd(
+      size: AdSize.banner,
+      adUnitId: AdConfig.bannerUnitId,
+      request: AdConfig.nonPersonalized,
+      listener: BannerAdListener(
+        onAdLoaded: (_) {
+          debugPrint('Ads: banner loaded');
+          if (!mounted) return;
+          setState(() => _loaded = true);
+        },
+        onAdFailedToLoad: (ad, error) {
+          ad.dispose();
+          if (!mounted) return;
+          setState(() {
+            _ad = null;
+            _loaded = false;
+          });
+        },
+      ),
+    );
+    _ad = ad;
+    ad.load();
+  }
+
   @override
   Widget build(BuildContext context) {
-    if (ref.watch(billingProvider).pro) return const SizedBox.shrink();
     final ad = _ad;
-    if (!_loaded || ad == null) return const SizedBox.shrink();
+    if (ad == null || !_loaded || Billing.isPro.value) {
+      return const SizedBox.shrink();
+    }
     return SafeArea(
       top: false,
       child: SizedBox(
@@ -84,3 +82,4 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
     );
   }
 }
+

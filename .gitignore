@@ -46,8 +46,3 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
-test/failures/
-
-# Firebase config is fetched in CI, never committed
-android/app/google-services.json
-ios/Runner/GoogleService-Info.plist

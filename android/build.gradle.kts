@@ -33,13 +33,3 @@ subprojects {
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
-
-// Release lint-vital analysis crashes in CI with a lint/Kotlin version mismatch (JavaDocParser NoSuchMethodError).
-// It is a lint tooling bug, not an app issue, so skip it for all modules.
-subprojects {
-    tasks.configureEach {
-        if (name.startsWith("lintVital")) {
-            enabled = false
-        }
-    }
-}

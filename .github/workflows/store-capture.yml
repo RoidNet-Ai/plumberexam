@@ -1,0 +1,38 @@
+name: Store capture
+
+# Draws the app's own screens at store size and keeps the PNGs as an artifact.
+# Nothing here decides whether a frame is good: this lane only produces the
+# real screens the store frames are built from.
+
+on:
+  workflow_dispatch:
+  # A push that touches this file requests a capture run on a branch, where
+  # workflow_dispatch is not available until the lane exists on the default
+  # branch. The file carries nothing but the request.
+  push:
+    paths:
+      - 'store/.capture-request'
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.3'
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Capture every screen in both languages
+        run: flutter test --dart-define=CAPTURE_MODE=true test/store_shots_test.dart
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: store-captures
+          path: store/captures
+          if-no-files-found: warn

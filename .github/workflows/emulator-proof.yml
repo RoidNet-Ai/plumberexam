@@ -1,0 +1,88 @@
+name: Emulator proof
+
+# Proves the release build opens and stays up in Arabic and in English, on the
+# same code that ships, and keeps the APK it proved as an artifact.
+#
+# Two builds, not two locales: the app takes its language from a build-time
+# define in this lane (APP_LANG), because changing an emulator's system locale
+# needs root and a reboot and would prove the emulator, not the app.
+
+on:
+  workflow_dispatch:
+  # A push that touches this file asks for a proof run on a branch, where
+  # workflow_dispatch is not available until the lane exists on the default
+  # branch. The file carries nothing but the request.
+  push:
+    paths:
+      - 'store/.proof-request'
+    inputs:
+      version_name:
+        description: 'Version name'
+        required: true
+        default: '1.0.0'
+      version_code:
+        description: 'Version code'
+        required: true
+        default: '1'
+      api_level:
+        description: 'Android API level'
+        required: true
+        default: '33'
+
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.3'
+          channel: stable
+          cache: true
+
+      - name: Signing (falls back to the debug key when no keystore is set)
+        run: |
+          set -eu
+          echo "storePassword=${{ secrets.KEYSTORE_STORE_PASSWORD }}" > android/key.properties
+          KEY_PASS="${{ secrets.KEYSTORE_KEY_PASSWORD }}"
+          if [ -z "$KEY_PASS" ]; then KEY_PASS="${{ secrets.KEYSTORE_STORE_PASSWORD }}"; fi
+          echo "keyPassword=$KEY_PASS" >> android/key.properties
+          echo "keyAlias=${{ secrets.KEYSTORE_KEY_ALIAS }}" >> android/key.properties
+          echo "storeFile=upload-key.jks" >> android/key.properties
+          echo "${{ secrets.KEYSTORE_BASE64 }}" | base64 --decode > android/app/upload-key.jks || true
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Build both languages, install, launch, capture
+        env:
+          VERSION_NAME: ${{ inputs.version_name || '1.0.0' }}
+          VERSION_CODE: ${{ inputs.version_code || '1' }}
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ inputs.api_level || '33' }}
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash .github/scripts/proof.sh
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-apk
+          path: proof/
+          if-no-files-found: error

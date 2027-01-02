@@ -1,0 +1,322 @@
+[
+ {
+  "id": "drain-01",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 1002.4 (trap seal)",
+  "en": {
+   "q": "How deep is the water seal of a fixture trap?",
+   "choices": ["1/2 to 1 inch", "1 to 2 inches", "2 to 4 inches", "6 to 8 inches"],
+   "why": "A trap seal of 2 to 4 inches is deep enough to stand against sewer gas and shallow enough that the fixture still drains and the trap does not lose its seal to siphonage."
+  },
+  "ar": {
+   "q": "كم عمق ختم الماء في مصيدة القطعة الصحية؟",
+   "choices": ["1/2 إلى 1 بوصة", "1 إلى 2 بوصة", "2 إلى 4 بوصات", "6 إلى 8 بوصات"],
+   "why": "ختم الماء من 2 إلى 4 بوصات عميق بما يكفي لمنع غاز الصرف، وضحل بما يكفي ليصرّف الماء ولا تفقد المصيدة ختمها بالشفط."
+  }
+ },
+ {
+  "id": "drain-02",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 704.1 (slope)",
+  "en": {
+   "q": "What is the minimum slope for a 2 inch horizontal drainage pipe?",
+   "choices": ["1/16 inch per foot", "1/4 inch per foot", "1/2 inch per foot", "1 inch per foot"],
+   "why": "Two inch and smaller drains fall a quarter inch per foot; larger sizes may use an eighth. Less than that lets solids settle, more than that leaves the liquid behind."
+  },
+  "ar": {
+   "q": "ما أقل ميل لأنبوب صرف أفقي بقطر بوصتين؟",
+   "choices": ["1/16 بوصة لكل قدم", "ربع بوصة لكل قدم", "نصف بوصة لكل قدم", "بوصة واحدة لكل قدم"],
+   "why": "خطوط الصرف بقطر بوصتين وأقل تهبط ربع بوصة لكل قدم، والأكبر قد يستخدم ثمن بوصة. أقل من ذلك يرسّب المواد الصلبة، وأكثر منه يترك السائل خلفه."
+  }
+ },
+ {
+  "id": "drain-03",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Table 709.1 (drainage fixture units)",
+  "en": {
+   "q": "How many drainage fixture units does a private water closet carry?",
+   "choices": ["1", "2", "5", "3"],
+   "why": "A private water closet is 3 fixture units and needs a 3 inch drain; a lavatory is 1 unit with a 1-1/4 inch trap, and a kitchen sink is 2 units with a 1-1/2 inch trap."
+  },
+  "ar": {
+   "q": "كم وحدة صرف تحملها مرحاضة خاصة (WC)؟",
+   "choices": ["1", "2", "5", "3"],
+   "why": "المرحاضة الخاصة 3 وحدات وتحتاج خط صرف 3 بوصات، والمغسلة وحدة واحدة بمصيدة 1-1/4 بوصة، وحوض المطبخ وحدتان بمصيدة 1-1/2 بوصة."
+  }
+ },
+ {
+  "id": "drain-04",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 901 (vent required)",
+  "en": {
+   "q": "What is the purpose of a vent on a drainage system?",
+   "choices": ["To let air in behind the flow so the trap seal is not pulled out", "To let sewer gas into the building", "To make the water drain faster by pressure", "To carry rainwater"],
+   "why": "Flow down a drain pulls air behind it. A vent admits air so the pressure in the pipe stays near atmospheric and the trap keeps its seal, which is also what keeps the drain quiet."
+  },
+  "ar": {
+   "q": "ما وظيفة التهوية في نظام الصرف؟",
+   "choices": ["إدخال الهواء خلف الجريان حتى لا يُسحب ختم المصيدة", "إدخال غاز الصرف إلى المبنى", "تسريع تصريف الماء بالضغط", "تصريف مياه الأمطار"],
+   "why": "جريان الماء في الصرف يسحب الهواء خلفه. التهوية تُدخل الهواء فيبقى الضغط داخل الأنبوب قريبًا من الضغط الجوي ويحفظ الختم، وهي أيضًا ما يجعل الصرف هادئًا."
+  }
+ },
+ {
+  "id": "drain-05",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 708 (cleanouts)",
+  "en": {
+   "q": "Where is a cleanout required on a building drain?",
+   "choices": ["Only at the roof", "Only inside the building", "At the base of the stack and at the building drain's change of direction and its end", "Nowhere; traps can be removed instead"],
+   "why": "A cleanout has to be where the line can be reached for rodding: the base of the stack, at each change of direction over 45 degrees, and at the end of the building drain."
+  },
+  "ar": {
+   "q": "أين تُشترط فتحة تنظيف في خط صرف المبنى؟",
+   "choices": ["على السطح فقط", "داخل المبنى فقط", "عند قاعدة العمود وعند تغيّر اتجاه خط الصرف وعند نهايته", "لا تُشترط؛ يمكن فك المصائد بدلًا منها"],
+   "why": "فتحة التنظيف يجب أن تكون حيث يمكن الوصول إلى الخط للتسليك: قاعدة العمود، وعند كل تغيّر اتجاه يزيد على 45 درجة، وعند نهاية خط الصرف."
+  }
+ },
+ {
+  "id": "drain-06",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 714 (backwater valves)",
+  "en": {
+   "q": "A floor drain in a basement is below the level of the next upstream manhole. What is required?",
+   "choices": ["A second trap", "A backwater valve on the line, so sewage cannot back up into the basement", "A larger drain", "An open vent at the floor"],
+   "why": "Fixtures below the flood level of the sewer can be flooded when the main surcharges. A backwater valve closes against reverse flow, and it has to stay accessible for service."
+  },
+  "ar": {
+   "q": "مصرف أرضي في قبو أدنى من مستوى المطفحة التالية. ما المطلوب؟",
+   "choices": ["مصيدة ثانية", "صمام منع رجوع على الخط حتى لا يرتد المجاري إلى القبو", "مصرف أكبر", "تهوية مفتوحة عند الأرضية"],
+   "why": "القطع الواقعة تحت مستوى فيضان المجاري قد تغرق عند امتلاء الخط الرئيسي. صمام منع الرجوع يُغلق أمام الجريان العكسي، ويجب أن يبقى قابلًا للوصول للصيانة."
+  }
+ },
+ {
+  "id": "drain-07",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Section 918 (air admittance valves)",
+  "en": {
+   "q": "When is an air admittance valve allowed instead of a vent through the roof?",
+   "choices": ["Always, for any fixture", "Never", "Only on a toilet", "Only where the code allows it, one valve per trap, installed above the trap and in a space that has air and access"],
+   "why": "An AAV is a one-way air valve, so it is limited to the cases the code lists: one per trap, above the fixture's flood level, in a ventilated space it can be reached in. It does not replace a vent stack."
+  },
+  "ar": {
+   "q": "متى يُسمح بصمام إدخال الهواء (AAV) بدل التهوية عبر السطح؟",
+   "choices": ["دائمًا ولأي قطعة", "أبدًا", "للمرحاض فقط", "فقط حيث يسمح الكود، صمام واحد لكل مصيدة، يُركَّب فوق المصيدة وفي مكان فيه هواء ويمكن الوصول إليه"],
+   "why": "صمام إدخال الهواء صمام هواء باتجاه واحد، فهو محدود بالحالات التي يذكرها الكود: واحد لكل مصيدة، فوق مستوى فيضان القطعة، في مكان مهوّى يمكن الوصول إليه. وهو لا يغني عن عمود التهوية."
+  }
+ },
+ {
+  "id": "drain-08",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 706 (wet venting); trade practice",
+  "en": {
+   "q": "What is a wet vent?",
+   "choices": ["A vent that also carries the waste of one or more fixtures", "A vent full of rainwater", "A vent that ends below the roof", "A drain with no trap"],
+   "why": "A wet vent is a pipe doing both jobs: it vents a fixture and carries waste from another one on the same branch. It is allowed only within the limits the code sets for size and length."
+  },
+  "ar": {
+   "q": "ما التهوية المبللة (ويت فينت)؟",
+   "choices": ["تهوية تحمل أيضًا صرف قطعة أو أكثر", "تهوية مملوءة بمياه الأمطار", "تهوية تنتهي تحت السطح", "خط صرف بلا مصيدة"],
+   "why": "التهوية المبللة أنبوب يؤدي الوظيفتين: يهوّي قطعة ويحمل صرف قطعة أخرى على الفرع نفسه. ولا يُسمح بها إلا داخل الحدود التي يضعها الكود للمقاس والطول."
+  }
+ },
+ {
+  "id": "drain-09",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 706; trade practice",
+  "en": {
+   "q": "Which fitting joins a horizontal fixture branch to a vertical stack so the flow enters without splashing across the stack?",
+   "choices": ["A sanitary tee on its back", "A double tee", "A wye, or a sanitary tee with the branch turned in the direction of flow", "A 90 degree elbow"],
+   "why": "Waste leaving a horizontal branch has to enter the stack in the direction of flow. A wye does that; a tee on its back turns the branch the wrong way and a 90 degree elbow is not a drainage fitting."
+  },
+  "ar": {
+   "q": "أي وصلة تصل فرعًا أفقيًا بعمود رأسي بحيث يدخل الجريان بلا تناثر عبر العمود؟",
+   "choices": ["تي صحي على ظهره", "تي مزدوج", "واي، أو تي صحي مع توجيه الفرع في اتجاه الجريان", "كوع 90 درجة"],
+   "why": "الصرف الخارج من فرع أفقي يجب أن يدخل العمود في اتجاه الجريان. الواي يفعل ذلك، والتي على ظهره يوجّه الفرع في الاتجاه الخطأ، والكوع 90 ليس وصلة صرف."
+  }
+ },
+ {
+  "id": "drain-10",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 903 (vent terminals)",
+  "en": {
+   "q": "A vent stack passes through the roof. What has to be true of its terminal?",
+   "choices": ["It is painted black", "It ends above the roof at the height the code sets, clear of windows, doors and air intakes", "It ends in the attic", "It is capped to keep rain out"],
+   "why": "The terminal has to be high enough to clear snow and to keep gas away from openings and intakes, and it stays open: a cap blocks the vent and the traps lose their seals."
+  },
+  "ar": {
+   "q": "يمرّ عمود تهوية عبر السطح. ما الذي يجب أن يتحقق في نهايته؟",
+   "choices": ["أن يكون مطليًا بالأسود", "أن ينتهي فوق السطح بالارتفاع الذي يحدده الكود، بعيدًا عن النوافذ والأبواب ومداخل الهواء", "أن ينتهي داخل العلّية", "أن يُغطى بغطاء لمنع المطر"],
+   "why": "نهاية التهوية يجب أن تكون عالية بما يكفي لتجاوز الثلج وإبعاد الغاز عن الفتحات والمداخل، وتبقى مفتوحة: الغطاء يسدّ التهوية فتفقد المصائد ختمها."
+  }
+ },
+ {
+  "id": "drain-11",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Section 1002 (traps); trade practice",
+  "en": {
+   "q": "Which arrangement is prohibited?",
+   "choices": ["A P-trap under a lavatory", "A trap with a cleanout plug", "A trap arm with a vent", "An S-trap, where the trap discharges straight down"],
+   "why": "An S-trap empties itself by siphonage every time it is used, so the seal is gone and sewer gas comes back. The code prohibits it and every plumbing inspector looks for it."
+  },
+  "ar": {
+   "q": "أي ترتيب ممنوع؟",
+   "choices": ["مصيدة P تحت مغسلة", "مصيدة بسدادة تنظيف", "ذراع مصيدة بتهوية", "مصيدة S، حيث تصرّف المصيدة إلى الأسفل مباشرة"],
+   "why": "مصيدة S تفرّغ نفسها بالشفط في كل استخدام، فيزول الختم ويعود غاز الصرف. الكود يمنعها وكل مفتش سباكة يبحث عنها."
+  }
+ },
+ {
+  "id": "drain-12",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 802.1.5 (indirect waste)",
+  "en": {
+   "q": "How does an ice machine drain?",
+   "choices": ["Through an air gap into a receptor, as indirect waste", "Straight into the sewer with a trap", "Into the floor drain through a hose pushed below the rim", "Into a bucket"],
+   "why": "Equipment that handles food or drink drains indirectly through an air gap, so a backed-up sewer can never reach the product. A hose pushed below the rim is a cross connection."
+  },
+  "ar": {
+   "q": "كيف يصرّف جهاز الثلج؟",
+   "choices": ["عبر فجوة هوائية إلى مستقبل، كصرف غير مباشر", "إلى المجاري مباشرة بمصيدة", "إلى المصرف الأرضي بخرطوم مدفوع تحت الحافة", "إلى دلو"],
+   "why": "الأجهزة التي تتعامل مع الطعام أو الشراب تصرّف بشكل غير مباشر عبر فجوة هوائية، حتى لا يصل المجاري المرتجع إلى المنتج أبدًا. الخرطوم المدفوع تحت الحافة وصلة تلوث متقاطعة."
+  }
+ },
+ {
+  "id": "drain-13",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 1002.4; trade practice",
+  "en": {
+   "q": "A floor drain in a warehouse dries out and the room smells. What is the right fix?",
+   "choices": ["Pour bleach down it every week", "Cap it", "A trap primer or a trap seal device that keeps water in the trap", "Replace the drain with a cleanout"],
+   "why": "The seal is evaporating because nothing runs into the drain. A primer or a listed seal device keeps the trap full, which is cheaper than weekly visits and keeps the drain working."
+  },
+  "ar": {
+   "q": "مصرف أرضي في مستودع يجفّ فتفوح رائحة الغرفة. ما الحل الصحيح؟",
+   "choices": ["سكب مبيّض فيه كل أسبوع", "تغطيته", "مغذّي مصيدة أو جهاز حفظ ختم يبقي الماء في المصيدة", "استبداله بفتحة تنظيف"],
+   "why": "الختم يتبخر لأن شيئًا لا يدخل المصرف. المغذّي أو جهاز الحفظ المعتمد يبقي المصيدة ممتلئة، وهو أرخص من زيارة أسبوعية ويُبقي المصرف عاملًا."
+  }
+ },
+ {
+  "id": "drain-14",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 1003 (interceptors); trade practice",
+  "en": {
+   "q": "A restaurant kitchen sink discharges grease. What is required before the waste reaches the sewer?",
+   "choices": ["A larger trap", "A grease interceptor sized for the fixtures it serves", "A second vent", "A pump"],
+   "why": "Grease cools and sets in the line, so it is taken out at the source in an interceptor sized for the flow. A bigger trap holds more grease in the wrong place and needs more cleaning."
+  },
+  "ar": {
+   "q": "حوض مطبخ في مطعم يصرّف شحومًا. ما المطلوب قبل وصول الصرف إلى المجاري؟",
+   "choices": ["مصيدة أكبر", "حاجز شحوم (جريس إنترسِبتور) بمقاس يناسب القطع التي يخدمها", "تهوية ثانية", "مضخة"],
+   "why": "الشحم يبرد ويتجمد في الخط، فيُزال عند المصدر في حاجز بمقاس يناسب التصريف. المصيدة الأكبر تحفظ شحمًا أكثر في المكان الخطأ وتحتاج تنظيفًا أكثر."
+  }
+ },
+ {
+  "id": "drain-15",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Section 710 (drainage of fixtures); trade practice",
+  "en": {
+   "q": "What is the difference between a building drain and a building sewer?",
+   "choices": ["They are the same pipe", "The drain is outside and the sewer is inside", "The drain carries rain and the sewer carries waste", "The drain is the piping inside the building up to the wall, and the sewer is the pipe from there to the public sewer"],
+   "why": "The building drain collects inside the building and ends where it leaves; the building sewer carries on from that point to the public sewer or the private system. Inspectors and test reports use the two words precisely."
+  },
+  "ar": {
+   "q": "ما الفرق بين خط صرف المبنى وخط المجاري للمبنى؟",
+   "choices": ["هما الأنبوب نفسه", "خط الصرف خارج المبنى والمجاري داخله", "الصرف يحمل المطر والمجاري تحمل الفضلات", "خط الصرف هو الأنابيب داخل المبنى حتى الجدار، والمجاري هي الأنبوب من هناك إلى الشبكة العامة"],
+   "why": "خط صرف المبنى يجمع داخل المبنى وينتهي عند خروجه، وخط المجاري يكمل من تلك النقطة إلى الشبكة العامة أو النظام الخاص. المفتشون وتقارير الاختبار يستخدمون الكلمتين بدقة."
+  }
+ },
+ {
+  "id": "drain-16",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 703 (drainage pipe sizing); trade practice",
+  "en": {
+   "q": "A vertical stack serving a bathroom group is being sized. What decides its diameter?",
+   "choices": ["The total fixture units it carries and the code's stack table", "The diameter of the toilet's outlet only", "The height of the building only", "The number of floors only"],
+   "why": "Stack size comes from the fixture units and the table that goes with them, with a minimum for the water closet it serves. Guessing from the toilet outlet alone is how a stack ends up undersized."
+  },
+  "ar": {
+   "q": "يُحدَّد مقاس عمود رأسي يخدم مجموعة حمام. ما الذي يحدد قطره؟",
+   "choices": ["مجموع وحدات الصرف التي يحملها وجدول الأعمدة في الكود", "قطر مخرج المرحاض فقط", "ارتفاع المبنى فقط", "عدد الطوابق فقط"],
+   "why": "مقاس العمود يأتي من وحدات الصرف والجدول المرافق لها، مع حد أدنى للمرحاض الذي يخدمه. التقدير من مخرج المرحاض وحده هو سبب صغر الأعمدة."
+  }
+ },
+ {
+  "id": "drain-17",
+  "section": "drain",
+  "answer": 2,
+  "source": "IPC 2021 Section 1002.3 (trap arm length); trade practice",
+  "en": {
+   "q": "What limits how long a trap arm may be?",
+   "choices": ["The length of the fixture", "The number of fittings", "The distance the code allows between the trap and its vent, for that pipe size", "The diameter of the trap only"],
+   "why": "A trap arm has to be vented within the distance the code sets for its size, or the trap seal is pulled by the flow. The limit is measured along the arm to the vent, not to the stack."
+  },
+  "ar": {
+   "q": "ما الذي يحدّ طول ذراع المصيدة؟",
+   "choices": ["طول القطعة الصحية", "عدد الوصلات", "المسافة التي يسمح بها الكود بين المصيدة وتهويتها لذلك المقاس", "قطر المصيدة فقط"],
+   "why": "ذراع المصيدة يجب أن تُهوّى داخل المسافة التي يحددها الكود لمقاسها، وإلا سُحب ختم المصيدة بالجريان. الحد يُقاس على الذراع حتى التهوية لا حتى العمود."
+  }
+ },
+ {
+  "id": "drain-18",
+  "section": "drain",
+  "answer": 1,
+  "source": "IPC 2021 Section 704; trade practice",
+  "en": {
+   "q": "Why is a drain line not laid perfectly level?",
+   "choices": ["Because level pipe is illegal to buy", "Because water has to move and solids have to be carried with it", "Because the pipe expands", "Because it looks better"],
+   "why": "A level drain holds water and lets solids settle, and a slope that is too steep leaves the water behind the solids. The code's slope range is what carries both."
+  },
+  "ar": {
+   "q": "لماذا لا يُمدّ خط الصرف أفقيًا تمامًا؟",
+   "choices": ["لأن الأنبوب المستوي ممنوع شراؤه", "لأن الماء يجب أن يتحرك وأن تحمل المواد الصلبة معه", "لأن الأنبوب يتمدد", "لأنه يبدو أجمل"],
+   "why": "خط الصرف المستوي يحبس الماء ويسمح بترسّب المواد الصلبة، والميل الشديد جدًا يترك الماء خلف المواد الصلبة. نطاق الميل في الكود هو ما يحمل الاثنين."
+  }
+ },
+ {
+  "id": "drain-19",
+  "section": "drain",
+  "answer": 3,
+  "source": "IPC 2021 Section 905 (vent sizing); trade practice",
+  "en": {
+   "q": "A vent serving a 3 inch drain is being sized. What does the code base the vent size on?",
+   "choices": ["The building's height", "The water pressure", "The number of fixtures only", "The size of the drain it vents and the fixture units it serves"],
+   "why": "Vent size follows the drain size and the load it serves, with a minimum size the code sets. A vent smaller than the table allows chokes the air the drain needs."
+  },
+  "ar": {
+   "q": "يُحدَّد مقاس تهوية لخط صرف 3 بوصات. على أي أساس يضع الكود مقاس التهوية؟",
+   "choices": ["ارتفاع المبنى", "ضغط الماء", "عدد القطع فقط", "مقاس خط الصرف الذي تهوّيه ووحدات الصرف التي يخدمها"],
+   "why": "مقاس التهوية يتبع مقاس الصرف والحِمل الذي يخدمه، مع حد أدنى يحدده الكود. التهوية الأصغر من الجدول تخنق الهواء الذي يحتاجه الصرف."
+  }
+ },
+ {
+  "id": "drain-20",
+  "section": "drain",
+  "answer": 0,
+  "source": "IPC 2021 Section 312 (testing); trade practice",
+  "en": {
+   "q": "How is a new drainage system proved before it is covered?",
+   "choices": ["With a water or air test at the pressure and for the time the code sets, with the test visible on the gauge", "By running one tap", "By looking inside the pipe", "By filling it with sand"],
+   "why": "The system is plugged, filled or pressurised to the test level and watched for the code's hold time, and the gauge is the evidence. Running a tap proves a tap, not a joint behind a wall."
+  },
+  "ar": {
+   "q": "كيف يُثبت نظام صرف جديد قبل تغطيته؟",
+   "choices": ["باختبار ماء أو هواء بالضغط وللمدة التي يحددها الكود، والاختبار ظاهر على المقياس", "بتشغيل صنبور واحد", "بالنظر داخل الأنبوب", "بملئه بالرمل"],
+   "why": "يُسدّ النظام ويُملأ أو يُضغط إلى مستوى الاختبار ويُراقب لمدة الكود، والمقياس هو الدليل. تشغيل صنبور يثبت الصنبور لا وصلًا خلف الجدار."
+  }
+ }
+]

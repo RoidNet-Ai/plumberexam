@@ -1,75 +1,58 @@
-import '../ads/ad_config.dart';
-
-/// Central app configuration. All app-wide values flow through here;
-/// nothing is hardcoded in widgets.
+/// Every constant the app needs, in one place. Nothing else in the code
+/// hardcodes a package id, a link or a contact address.
 class AppConfig {
   AppConfig._();
 
-  // Identity
   static const String packageName = 'com.roidnet.plumberexam';
-  static const String packageSuffix = 'plumberexam';
-  static const String appName = 'Plumber Exam Prep';
-  static const String storeTitle = 'Journeyman Plumber Exam Prep';
-  static const String developerName = 'RoidNet';
 
-  // Monetization: AdMob banner on Home and Practice, RevenueCat billing.
-  /// Free tier: full mock exams per day. Applies only when billing is
-  /// configured (RevenueCat keys passed at build time).
-  static const int freeMocksPerDay = 1;
-  static bool get adsEnabled => AdConfig.isConfigured;
+  /// A build-time language override, used by the proof lane: two release
+  /// builds of the same code, one forced to English and one to Arabic, so the
+  /// emulator proves both languages on the exact build that ships. Empty in a
+  /// store build, where the person's own choice decides.
+  static const String forcedLanguage = String.fromEnvironment('APP_LANG');
 
-  // Links (all external links carry UTM tracking).
-  static const String website =
-      'https://roidnet.com/?utm_source=$packageSuffix';
-  static const String whatsapp =
-      'https://wa.me/963933025098?utm_source=$packageSuffix';
-  static const String playStoreUrl =
-      'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
+  /// The package without its org prefix. Used for UTM tags and for the
+  /// RevenueCat project name, so the three stay spelled the same way.
+  static const String suffix = 'plumberexam';
 
-  // Exam format. Journeyman plumber exam formats are set by each state or testing agency (commonly 80-125 questions over 3-5 hours, open or closed book). This mock uses 50 questions in 120 minutes. Verify your jurisdiction's format before exam day.
-  static const int examQuestionCount = 50;
-  static const int examMinutes = 120;
-  static const int examTimePerQuestionSec = examMinutes * 60 ~/ examQuestionCount;
+  static const String nameEn = 'Plumber Exam Prep 2027';
+  static const String nameAr = 'تحضير امتحان السباكة 2027';
 
-  // Pass rule: the app estimates a scaled score on a 0-50
-  // scale with 38 as the passing mark and labels it an estimate.
-  static const int examScaledFloor = 0;
-  static const int examScaledCeil = 50;
-  static const int examPassingScaled = 38;
+  /// The line under the name on the first-run pages.
+  static const String taglineEn = 'Original questions, mock exams and lessons';
+  static const String taglineAr = 'أسئلة أصلية وامتحانات تجريبية ودروس';
 
-  /// Question ids that start with this prefix are generated on the fly.
-  static const String generatedIdPrefix = 'gen:';
+  static const String versionName = '1.0.0';
 
-  // Daily goal options (questions/day)
-  static const List<int> dailyGoalOptions = [10, 20, 30];
-  static const int defaultDailyGoal = 20;
+  static const String privacyUrl = 'https://roidnet.com/links/app-privacy.html';
+  static const String termsUrl = 'https://roidnet.com/links/app-terms.html';
+  static const String websiteUrl = 'https://roidnet.com';
 
-  // Brand color (seed for the Material 3 scheme).
-  static const int seedColorValue = 0xFF3F6184;
-
-  // Standard RoidNet settings/contact config (skills: roidnet-standards)
-  static const bool isReligiousApp = false;
-  static const String feedbackCollection = 'feedback';
-  static String get privacyPolicyUrl =>
-      'https://roidnet.com/links/app-privacy.html?utm_source=$packageSuffix';
-  static String get termsOfUseUrl =>
-      'https://roidnet.com/links/app-terms.html?utm_source=$packageSuffix';
-  static String get iqraUrl =>
-      'https://roidnet.com/links/iqra.html?utm_source=$packageSuffix';
-  static String get ourAppsUrl =>
-      'https://roidnet.com/links/apps.html?utm_source=$packageSuffix';
-  static String get whatsappChannelUrl =>
-      'https://roidnet.com/l/wa-channel/?utm_source=$packageSuffix';
-  static const String roidnetUrl = 'https://roidnet.com/';
+  /// English UI contact is the support mailbox; Arabic UI contact is one
+  /// WhatsApp button on the owner's number. The number itself never appears
+  /// as text anywhere in the app.
   static const String supportEmail = 'info@roidnet.com';
-  static const String whatsappNumber = '+963933025098';
-  static const String contactPhone = '+963 933 025 098';
-  static String getWhatsappUrl(String languageCode) {
-    final isArabic = languageCode == 'ar';
-    final waName = appName;
-    final message = isArabic
-        ? 'السلام عليكم، أنا قادم من تطبيق ($waName) وأرغب في الاستفسار عن خدمات تطوير التطبيقات مخصصة.'
-        : 'Hello, I am coming from ($waName) app and I want to inquire about custom app development services.';
-    return 'https://wa.me/${whatsappNumber.replaceAll('+', '').replaceAll(' ', '')}?text=${Uri.encodeComponent(message)}';
+  static const String whatsappNumber = '963933025098';
+
+  /// The prefilled Arabic message, word for word as the owner wrote it.
+  static const String whatsappMessageAr =
+      'السلام عليكم، أنا قادم من تطبيق (تحضير امتحان السباكة) وأرغب في الاستفسار عن خدمات تطوير التطبيقات المخصصة.';
+
+  static const String storeUrlAndroid =
+      'https://play.google.com/store/apps/details?id=$packageName';
+  static const String storeUrlIos = 'https://apps.apple.com/app/id0000000000';
+
+  /// Every outbound link carries the app's own tag, so the owner can tell
+  /// which app a visit came from.
+  static String tagged(String url) {
+    final uri = Uri.tryParse(url);
+    if (uri == null) return url;
+    return uri
+        .replace(queryParameters: {
+          ...uri.queryParameters,
+          'utm_source': suffix,
+          'utm_medium': 'app',
+        })
+        .toString();
   }
 }

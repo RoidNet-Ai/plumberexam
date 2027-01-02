@@ -1,19 +1,43 @@
-Prepare for your journeyman plumber exam with original, code-based practice questions covering both the International Plumbing Code (IPC) and the Uniform Plumbing Code (UPC).
+Plumber Exam Prep 2027 is a study app for the journeyman and master plumbing exams: original practice questions on the code, the trade and the maths, a timed mock exam marked against a pass mark, and short lessons that explain the rule behind every answer.
 
-Practice by topic
-Original questions with explanations and code citations on IPC essentials (traps, vents, cleanouts, backflow, permits), UPC essentials (venting rules and fixture units for western states), drainage-waste-vent sizing with DFU tables, water supply and distribution with WSFU sizing and pressure rules, gas piping sizing and safety, and trade math with jobsite practice.
+Every question carries an explanation and the code section or standard it comes from, so you can open the book and check it. Nothing here is copied from a real exam paper, and the app says so on the first screen and in the settings.
 
-Mock exams
-Full mocks mix all topics like the real journeyman plumbing exam, including sizing and calculation questions. Answers stay hidden until the end, then you review every miss. You can also run a timed exam on a single topic.
+WHAT YOU GET
 
-Mistake review
-Missed questions return until you answer them correctly twice. Bookmark questions, search the whole bank, set a daily goal and track accuracy by topic. Your progress stays on your device and no account is needed.
+- 360 practice questions across 8 topics, written for this app in English and Arabic
+- Tools and equipment: cutters, presses, augers, gauges, and what each one is for
+- Pipes, fittings and materials: copper K, L and M, PEX, PVC, CPVC, ABS, cast iron, joints and supports
+- Drainage, waste and vent: traps and trap seals, slope, fixture units, vents, stacks, cleanouts
+- Water supply and fixtures: sizing, pressure, water heaters, backflow, fixture installation
+- Gas piping: sizing, sediment traps, testing, venting and carbon monoxide
+- Safety and code administration: trenching, confined spaces, PPE, permits, inspections, licensing
+- Calculations and sizing: slope, 45 degree offsets, pressure from height, fixture units, volumes, gas load
+- Blueprint reading: scales, symbols, riser diagrams, isometrics, revisions and schedules
+- A timed mock exam: 40 questions from every topic, 60 minutes, 70% pass mark, per-topic breakdown and a full answer review afterwards
+- 8 lessons that work the rules through in plain language, with the code section to check
+- Progress by topic, accuracy, streaks and a mastery figure for the whole bank
+- Bookmarks, so a question you got wrong is one tap away
+- Works offline, no account, nothing to sign up for
 
-Languages
-App screens are in English and Arabic (Arabic is not native-reviewed). Questions stay in English.
+HOW THE FREE TIER WORKS
 
-Free and Pro
-Core practice and one mock exam a day are free with ads. A monthly or yearly subscription unlocks unlimited mocks and supports ongoing development; it renews automatically at the price shown in the store until you cancel it in your store account. A one-time lifetime purchase is also available.
+35% of every topic is free, capped at 100 questions, spread across all eight topics so no topic is entirely locked. The free tier also opens 8 lessons. Pro opens the rest. You can also watch a rewarded ad to open ten more questions or one more lesson, permanently, without paying.
 
-Please note
-All questions are original and are not official exam questions. Code editions and exam formats differ by state: verify against the edition adopted by your jurisdiction and your licensing board. The app does not predict your score. Plumber Exam Prep is independent and is not affiliated with ICC, IAPMO, any licensing board or any testing agency. Questions are in English, like the real exam; the app screens are in English, Spanish and Arabic.
+HONEST LIMITS
+
+- Codes and licences differ by state and country. The app tells you to check the edition your authority adopts before you rely on any answer.
+- This app is not affiliated with any code body, licensing board or exam provider, and it does not reproduce real exam questions.
+- It is study material, not legal, engineering or code advice.
+
+PRO
+
+Pro is a purchase inside the app: a weekly for the last week before the test, a monthly for a month of study, a yearly for someone also chasing the master licence, or a lifetime unlock. Prices are shown by the store in your own currency before you buy. Pro removes every ad and opens every question and lesson. Subscriptions renew automatically unless cancelled; you can cancel any time in your store account. Restore purchase is in the settings, so a reinstall does not lose it.
+
+Arabic is a full translation of the interface and of every question, written as Arabic rather than translated word for word. Digits stay Latin (0-9) in both languages.
+
+Privacy: the app works offline, keeps your progress on your phone, and asks for no account. Ads are served by Google AdMob and are non-personalised; the app declares no tracking.
+
+Terms of use: https://roidnet.com/links/app-terms.html
+Privacy policy: https://roidnet.com/links/app-privacy.html
+
+Study the code, practise the maths, sit the paper, and walk into the exam knowing what the questions look like.
