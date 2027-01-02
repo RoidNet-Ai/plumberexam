@@ -2,8 +2,8 @@
 """Create this app's five AdMob ad units once its AdMob app record exists.
 
 The AdMob API can create ad units but not apps, so the app record is the one
-step that cannot be done from here: create "airfryerrecipes" (Android,
-com.roidnet.airfryerrecipes) in AdMob, then run this with the app id it gets.
+step that cannot be done from here: create "plumberexam" (Android,
+com.roidnet.plumberexam) in AdMob, then run this with the app id it gets.
 
   python3 tools/admob_units.py --app-id ca-app-pub-1953373847953177~XXXXXXXXXX
 
@@ -14,11 +14,11 @@ import argparse, json, os, subprocess, sys, urllib.request
 
 PUBLISHER = 'pub-1953373847953177'
 UNITS = [
-    ('airfryerrecipes_banner', 'BANNER'),
-    ('airfryerrecipes_interstitial', 'INTERSTITIAL'),
-    ('airfryerrecipes_app_open', 'APP_OPEN'),
-    ('airfryerrecipes_native', 'NATIVE'),
-    ('airfryerrecipes_rewarded', 'REWARDED'),
+    ('plumberexam_banner', 'BANNER'),
+    ('plumberexam_interstitial', 'INTERSTITIAL'),
+    ('plumberexam_app_open', 'APP_OPEN'),
+    ('plumberexam_native', 'NATIVE'),
+    ('plumberexam_rewarded', 'REWARDED'),
 ]
 
 

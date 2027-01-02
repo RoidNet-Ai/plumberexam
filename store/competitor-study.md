@@ -1,84 +1,95 @@
-# Competitor study and the gaps this app closes
+# Competitor study — plumber exam prep
 
-Read on 1 January 2027 from the store listings and the public reviews quoted
-below. Every line names where it came from, so a later reader can check it
-instead of trusting this page.
+Read on 2 January 2027, from each product's own store page or the site that
+publishes its pricing. Everything here is a paraphrase with the source next to
+it; nothing is copied from a competitor's copy.
 
-## The field
+## What is on the market
 
-| App | Store position seen | Price seen | What it is |
-|---|---|---|---|
-| Air Fryer Recipes (MobileChef) | Google Play, 3.9 stars, 590 reviews, 100K+ downloads | in-app purchase, a reviewer names $3.99 | a recipe list with categories, offline |
-| Healthy Air Fryer Recipes (MaiaSoft) | Google Play, 4.3 stars, 1.22K reviews, 100K+ downloads | annual plan with a 7-day trial, "AI chef" behind premium | claims 1,000+ recipes, times in °F, timer, shopping list |
-| Instant Pot / Air Fryer Recipes (Akash Callikan) | Google Play, 4.4 stars, 761 reviews, 50K+ downloads | ads + in-app purchase | 2,500 recipes, some video, recipe import |
-| Philips HomeID (formerly NutriU) | App Store, 4.7, 2k ratings; 321 MB | free | brand app: recipes, videos, device pairing |
-| SideChef | cited by rankite.com, 29 Dec 2026 | $4.99 per month | guided cooking, any brand |
+| Product | Platform | Published bank | Price | Source |
+|---|---|---|---|---|
+| CertifyIQ — Plumber Exam Prep: IPC & UPC | Android (Lumeon Technologies) | 1,500+ questions, filter by IPC or UPC, explanations with code sections, progress by category, bookmarks, EN/ES/RU | in-app purchase, price not published on the listing | play.google.com/store/apps/details?id=com.certifyiq.plumbing |
+| Pocket Prep — Skilled Trades (NITC Journey Level Plumber) | iOS + web | 500 NITC questions | $10.99 for 1 month, $24.99 for 3 months, $59.99 for 12 months, auto-renewing | its own product page, as summarised by voltexam.com/best-plumber-exam-prep-app (checked 2026-10-16) |
+| VoltExam — Plumber Prep | iOS only, plus a separate web product | 500+ questions, a pipe DFU calculator | web $9.99/month, $29.99/year, $49.99 lifetime; native app sold separately | voltexam.com/best-plumber-exam-prep-app |
+| Journeyman Plumber Exam 2027 (Prepia) | Android | 550+ UPC questions | free, ad-supported | appbrain.com listing for com.aleosapps.QuizzAppNITC.Journey.Level.Plumber |
+| Canadian Plumbing Exam Prep | iOS | not published | subscription | apps.apple.com/ca/app/canadian-plumbing-exam-prep/id1588837572 |
 
-Sources:
-- https://play.google.com/store/apps/details?id=com.airfryer.mobilechef
-- https://play.google.com/store/apps/details?id=com.maiasoft.recetas.saludables.airfryer
-- https://play.google.com/store/apps/details?id=com.digitalapps.pressurecooker
-- https://apps.apple.com/gb/app/homeid/id1273758728
-- https://rankite.com/blog/best-air-fryer-recipe-apps (29 Dec 2026)
-- https://censuus.com/best/air-fryer-apps (27 Dec 2026)
+The Android listing for CertifyIQ carries a 4.8 rating from 35 reviews and
+1K+ downloads, updated 14 December 2026. The Prepia app carries 4.48 from 27
+reviews and 5,000+ downloads. VoltExam is iOS only, which leaves Android open
+for the same idea.
 
-## The complaints, verbatim from the reviews, and what this app does about each
+## What people complain about, and where we answer it
 
-1. **Search is gated.** "Search doesn't work on the free version, I guess if I
-   want to pay $3.99, I can use the search option then." (MobileChef listing,
-   review of 5 May 2025; the developer's answer says free search is limited to
-   one ingredient.)
-   → Search here is free and unlimited, by recipe name or by ingredient, in
-   both languages. It is the one thing a cooking app cannot charge for.
+1. **The free tier is a demo, not a study plan.** Pocket Prep's negative
+   reviews on appsupports.co include the complaint that the free version is the
+   same small set of questions repeated with constant upgrade prompts, and that
+   the guide gives far fewer questions than the real exam contains
+   (appsupports.co/1503583993/pocket-prep-skilled-trades-26/negative-reviews).
+   **Our answer:** 35% of every topic free, capped at 100 questions, spread
+   across all eight topics, plus eight free lessons, and a rewarded ad that
+   opens ten more questions or one more lesson permanently.
 
-2. **Times are not the point of the app.** The big libraries are recipe
-   collections; the number a person actually needs, how long and how hot, is
-   inside each recipe.
-   → The Times tab is a 60-food chart with a temperature, a range and whether
-   to shake, free, offline, one screen, searchable. It works before any recipe
-   is opened.
+2. **A "lifetime" purchase that does not survive a reinstall.** A review on the
+   Canadian app says the buyer lost Pro after reinstalling and could not reach
+   support (apps.apple.com/ca/app/canadian-plumbing-exam-prep/id1588837572,
+   review dated 2025-08-30). **Our answer:** restore purchase in the settings,
+   the entitlement is cached on the device, and the app says where the button
+   is in the paywall and in settings.
 
-3. **No filters people ask for.** "no way to select recipies for gluten-free,
-   low carb &/or keto. no way to inventory ingredients already on hand & then
-   limit recipies to that" (MaiaSoft listing, review of 23 Mar 2025).
-   → Every recipe carries tags, and the library filters by category and by
-   saved. Ingredient-based filtering is not claimed here because it is not
-   built; the shopping list covers the second half of that complaint.
+3. **Questions that do not match the code the reader is examined on.**
+   CertifyIQ's own listing makes the point that a generic plumbing app mixes
+   IPC and UPC answers. **Our answer:** every question names the code section
+   it comes from, and the app tells the reader, in the lessons and in the
+   settings, to check the edition their authority adopts.
 
-4. **Instructions that are not there.** "Some have no instructions and instruct
-   to watch video..... no videos. No videos on any of the recipes. So no
-   instructions with ingredients." (Akash Callikan listing.)
-   → Every recipe here has written ingredients, written steps and a tip. There
-   is no video and nothing points at one.
+4. **Calculations are asked in the exam and taught nowhere.** None of the
+   listings above advertises worked calculation lessons; VoltExam offers a DFU
+   calculator instead. **Our answer:** a calculations topic of 40 questions with
+   the working shown in the explanation, plus a lesson that walks the
+   arithmetic an exam actually asks for.
 
-5. **Wrong settings.** "it told me to set the air fryer for the pizza at 400
-   for 10 minutes ... completely wrong because there is a pre-setting for pizza
-   that uses the bottom element" (Typhur, App Store review).
-   → Every temperature in the app is a starting point stated as one, the
-   safety guide says to follow the machine's own manual when it gives a
-   number, and the times chart gives a range rather than a single number.
+5. **Blueprint reading and tools are missing from every bank above.** None of
+   the five products lists blueprint reading, and only one lists tools.
+   **Our answer:** both are full topics here, with their own questions and
+   lessons.
 
-6. **Ads that cannot be removed, and apps that come back as a new app with ads
-   again.** "Bought second time, to avoid ads. Few months later, they cancel
-   app and come out with new app (just a name change) with ads." (Akash
-   Callikan listing.)
-   → One Pro purchase removes every ad, and it is sold as a lifetime unlock as
-   well as a subscription, so nobody is renting the removal.
+6. **iOS-only products leave Android users with the thinner apps.** VoltExam is
+   iOS only. **Our answer:** the same content on both stores.
 
-7. **A brand app that only works with its brand, or wants the device.** HomeID
-   is 321 MB and its reviews are dominated by pairing problems ("We spent a
-   whole Sunday on trying to pair our new Philips Airfryer", App Store review
-   of 17 Oct 2024).
-   → This app pairs with nothing, needs no account, and works with any basket.
+## Where we do not claim to win
 
-8. **Price.** SideChef is $4.99 a month; the recipe apps above charge for
-   search or for the good part of the library.
-   → Here: $3.49 a month, $12.99 a year, $19.99 once, and a first-close offer
-   at $8.99 for the first year. 35 percent of the library is free, capped at
-   100 recipes, and the chart, the converter and every guide are free.
+- CertifyIQ publishes 1,500+ questions to our 360. We are not claiming a bigger
+  bank; we are claiming a free tier that is usable, worked calculations, two
+  topics nobody else covers, and both platforms. The bank grows from here.
+- Pocket Prep has a decade of brand recognition and a web product. We do not
+  have that, and the listing does not pretend otherwise.
+- No product here, including ours, can promise a pass. The app says so.
 
-## What this app does not claim
+## Keywords this app is built around
 
-- No "AI chef", no generated recipes, no video.
-- No nutritional or medical claims, no diagnosis.
-- No claim of affiliation with any air fryer brand or government body.
+Primary: plumber exam prep, journeyman plumber exam, plumbing practice test,
+plumbing exam 2027.
+
+Secondary: IPC practice questions, UPC practice test, plumber license exam,
+plumbing code test, master plumber exam, plumbing math practice, DWV questions,
+gas piping exam, plumbing certification, apprentice plumbing test.
+
+These appear in the Play title and in the first 200 characters of the Play
+description, and in the Apple name, subtitle and keyword field, at natural
+density rather than repeated.
+
+## Price position
+
+| Product | Ours (intended) | Nearest competitor |
+|---|---|---|
+| Weekly | $6.99 | none of the five offers a weekly |
+| Monthly | $12.99 | Pocket Prep $10.99 / month |
+| Yearly | $34.99 | Pocket Prep $59.99 / year, VoltExam $29.99 / year |
+| Lifetime | $49.99 | VoltExam $49.99 lifetime |
+| Discount yearly (welcome offer) | $24.99 first year | — |
+| Discount lifetime (welcome offer) | $39.99 once | — |
+
+Prices are the intended ones until the store products exist; the app shows the
+store's price whenever the store answers, and says the store has not answered
+when it has not.

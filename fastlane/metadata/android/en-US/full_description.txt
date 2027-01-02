@@ -1,41 +1,43 @@
-Air fryer recipes with the two numbers that decide dinner: how hot and how long. Every recipe here opens with a temperature and a time range written for a one-layer basket, and every one of them has written steps, real ingredients and the one tip that stops the usual mistake.
+Plumber Exam Prep 2027 is a study app for the journeyman and master plumbing exams: original practice questions on the code, the trade and the maths, a timed mock exam marked against a pass mark, and short lessons that explain the rule behind every answer.
 
-The Times tab is the part people come back for. It is a chart of 60 foods with a temperature, a time range and whether the food needs shaking halfway, from frozen french fries and chicken wings to salmon, halloumi and a whole small chicken. Search it, or filter by category, before you open a single recipe. It works offline, it is free, and it does not ask you to sign in.
+Every question carries an explanation and the code section or standard it comes from, so you can open the book and check it. Nothing here is copied from a real exam paper, and the app says so on the first screen and in the settings.
 
-WHAT IS INSIDE
+WHAT YOU GET
 
-- 64 air fryer recipes across chicken, beef and lamb, fish and seafood, vegetables, potatoes, breakfast, snacks and desserts, in English and Arabic.
-- Cooking mode: one step per screen, large type, and a timer on the step that needs one, so you are not scrolling a page with wet hands.
-- The times and temperatures chart: 60 foods, raw, frozen and bakery, each with a range rather than one number.
-- An oven-to-air-fryer converter: it drops the oven temperature by 20 °C and the time by about 20 percent, and shows you both.
-- Celsius and Fahrenheit, switchable, with the same number behind both.
-- A shopping list that collects the ingredients of any recipe you open, with a tick per line and a share button.
-- Guides that answer the questions the reviews of other apps are full of: why it came out soggy, why the outside burnt while the middle stayed raw, how much oil it really needs, when to preheat, when to use baking paper, and how to cook from frozen.
-- Everything is stored on your phone. No account, no sign-in, no sync, no analytics.
+- 360 practice questions across 8 topics, written for this app in English and Arabic
+- Tools and equipment: cutters, presses, augers, gauges, and what each one is for
+- Pipes, fittings and materials: copper K, L and M, PEX, PVC, CPVC, ABS, cast iron, joints and supports
+- Drainage, waste and vent: traps and trap seals, slope, fixture units, vents, stacks, cleanouts
+- Water supply and fixtures: sizing, pressure, water heaters, backflow, fixture installation
+- Gas piping: sizing, sediment traps, testing, venting and carbon monoxide
+- Safety and code administration: trenching, confined spaces, PPE, permits, inspections, licensing
+- Calculations and sizing: slope, 45 degree offsets, pressure from height, fixture units, volumes, gas load
+- Blueprint reading: scales, symbols, riser diagrams, isometrics, revisions and schedules
+- A timed mock exam: 40 questions from every topic, 60 minutes, 70% pass mark, per-topic breakdown and a full answer review afterwards
+- 8 lessons that work the rules through in plain language, with the code section to check
+- Progress by topic, accuracy, streaks and a mastery figure for the whole bank
+- Bookmarks, so a question you got wrong is one tap away
+- Works offline, no account, nothing to sign up for
 
-FREE AND PRO
+HOW THE FREE TIER WORKS
 
-35 percent of the recipes are free, and the whole times chart, the converter, the guides and the shopping list are free with them. Pro opens the rest of the library and removes every ad. Pro is sold as a monthly subscription, a yearly subscription, or a one-time lifetime unlock, and the price you see is the price the store charges, in your own currency.
+35% of every topic is free, capped at 100 questions, spread across all eight topics so no topic is entirely locked. The free tier also opens 8 lessons. Pro opens the rest. You can also watch a rewarded ad to open ten more questions or one more lesson, permanently, without paying.
 
-Subscriptions renew automatically unless you cancel at least 24 hours before the period ends, and you can manage or cancel them in your store account at any time. The lifetime option is a single payment and never renews.
+HONEST LIMITS
 
-HONEST ABOUT WHAT THIS IS
+- Codes and licences differ by state and country. The app tells you to check the edition your authority adopts before you rely on any answer.
+- This app is not affiliated with any code body, licensing board or exam provider, and it does not reproduce real exam questions.
+- It is study material, not legal, engineering or code advice.
 
-Every temperature and time here is a starting point for a one-layer basket, not a promise about your machine: baskets differ, wattage differs, and the size you cut something changes everything. Where your air fryer's own manual gives a number for a food, follow the manual. The food-safety temperatures follow the safe minimum internal temperatures published by the US Food and Drug Administration and the UK Food Standards Agency, with the official link inside the app.
+PRO
 
-This app is independent. It is not affiliated with, endorsed by or sponsored by any air fryer manufacturer, and it gives no medical advice.
+Pro is a purchase inside the app: a weekly for the last week before the test, a monthly for a month of study, a yearly for someone also chasing the master licence, or a lifetime unlock. Prices are shown by the store in your own currency before you buy. Pro removes every ad and opens every question and lesson. Subscriptions renew automatically unless cancelled; you can cancel any time in your store account. Restore purchase is in the settings, so a reinstall does not lose it.
 
-THREE STEPS TO USE IT
+Arabic is a full translation of the interface and of every question, written as Arabic rather than translated word for word. Digits stay Latin (0-9) in both languages.
 
-Search the food in the Times tab, set the temperature and the time, and open a recipe if you want the full steps. If the food is frozen, start at the top of the range and add two minutes: most packet instructions are written for a bigger basket than yours.
+Privacy: the app works offline, keeps your progress on your phone, and asks for no account. Ads are served by Google AdMob and are non-personalised; the app declares no tracking.
 
-WHO IT IS FOR
+Terms of use: https://roidnet.com/links/app-terms.html
+Privacy policy: https://roidnet.com/links/app-privacy.html
 
-For someone who has just bought an air fryer and needs numbers to start from instead of guesses, and for someone who cooks in Arabic and wants a clear Arabic interface with Latin digits and no odd translations.
-
-WHAT WE DO NOT PROMISE
-
-We do not promise a library of thousands of recipes: 64 written with care, a times chart wider than most apps carry, and guides that explain the mistakes. That is what we cover, and we say so plainly.
-
-Terms of Use: https://roidnet.com/links/app-terms.html
-Privacy Policy: https://roidnet.com/links/app-privacy.html
+Study the code, practise the maths, sit the paper, and walk into the exam knowing what the questions look like.
