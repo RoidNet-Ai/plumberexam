@@ -1,0 +1,344 @@
+[
+ {
+  "id": "lesson-tools-1",
+  "section": "tools",
+  "minutes": 7,
+  "source": "IPC 2021 Chapter 6 (water supply and distribution) and the tool makers' instructions named in each lesson point",
+  "en": {
+   "title": "The five tools a plumbing job actually turns on",
+   "body": [
+    "Most plumbing work is decided by a small set of tools used correctly rather than by a large box used carelessly. The five that carry the trade are the tubing cutter, the pipe wrench, the press or crimp tool for the system in the building, the auger, and the level. Learn what each one is allowed to do and the rest of the tool bag is variations.",
+    "A tubing cutter rolls a square cut. The wheel is tightened a quarter turn per revolution, not a full turn, because over-tightening raises a burr on the inside of the tube and deforms the end. The burr is then reamed out, and the end is wiped clean before flux. A cut that was not reamed narrows the bore and makes the joint noisy.",
+    "A pipe wrench bites when it is pulled. The hook jaw faces the direction of the pull and the heel jaw takes the load. Pushing a pipe wrench makes the jaws slip and rounds the fitting, and two wrenches fighting each other on one joint strain the threads instead of breaking them.",
+    "Press and crimp tools are only as good as their calibration. Every system has its own jaws, rings and go/no-go gauge, and the gauge is the evidence that the joint was made. A press tool out of calibration makes joints that look finished and fail under pressure, which is the most expensive kind of failure because it happens behind a wall.",
+    "A drain auger opens a path; it does not clean a pipe. The closet auger is for the trap and the first length behind a water closet, and a machine snake is for the branch and the main. A jetter comes after the line is flowing, and only when the pipe can take the pressure.",
+    "The level is the tool that decides whether the drain works at all. A two foot level with a half inch packer under one end gives a quarter inch per foot. Check the slope as you hang the pipe, not after the wall is closed."
+   ],
+   "points": [
+    "Tighten a tubing cutter a quarter turn per revolution, then ream the end.",
+    "Pull a pipe wrench; never push it, and never fight one wrench with another on the same joint.",
+    "Match the press jaw and the gauge to the fitting system, and keep the tool in calibration.",
+    "A snake opens a path, a jetter cleans the wall, and the pipe has to be sound first.",
+    "A half inch packer under one end of a two foot level is a quarter inch per foot."
+   ]
+  },
+  "ar": {
+   "title": "الأدوات الخمس التي يقوم عليها عمل السباكة",
+   "body": [
+    "معظم أعمال السباكة يحسمها عدد قليل من الأدوات المستخدمة بشكل صحيح، لا صندوق كبير يُستخدم بإهمال. الأدوات الخمس التي تحمل المهنة هي قاطع الأنابيب، ومفتاح الأنابيب، وأداة العصر أو الحلقات لنظام المبنى، والمسحار، والميزان. اعرف ما يجوز لكل واحدة وسائر الحقيبة تنويعات.",
+    "قاطع الأنابيب يلفّ قطعًا مستقيمًا. تُشدّ العجلة ربع لفة في كل دورة لا لفة كاملة، لأن الشد الزائد يرفع نتوءًا داخل الأنبوب ويشوّه الطرف. ثم يُنظّف النتوء ويُمسح الطرف قبل مادة اللحام. القطع غير المنظّف يضيّق المقطع ويجعل الوصل صاخبًا.",
+    "مفتاح الأنابيب يعضّ عند السحب. الفكّ الخطافي يواجه اتجاه السحب والفكّ الخلفي يحمل الحِمل. دفع المفتاح يجعل الفكّين ينزلقان فيدور رأس الوصلة، ومفتاحان يتصارعان على وصل واحد يجهدان السنّ بدل أن يفكّاه.",
+    "أدوات العصر لا تكون أفضل من معايرتها. لكل نظام فكّوه وحلقاته ومقياسه، والمقياس هو الدليل على صحة الوصل. الأداة خارج المعايرة تصنع وصلات تبدو مكتملة وتفشل تحت الضغط، وهذا أغلى أنواع الفشل لأنه يحدث خلف جدار.",
+    "المسحار يفتح مسارًا ولا ينظّف الأنبوب. مسحار المرحاض للمصيدة والطول الأول خلف المرحاض، وماكينة التسليك للفرع والخط الرئيسي. والضخ عالي الضغط يأتي بعد عودة الجريان، وفقط حين يحتمل الأنبوب الضغط.",
+    "الميزان هو الأداة التي تحدد إن كان الصرف سيعمل أصلًا. ميزان بطول قدمين مع حشوة نصف بوصة تحت أحد طرفيه يعطي ربع بوصة لكل قدم. افحص الميل وأنت تعلّق الأنبوب، لا بعد إغلاق الجدار."
+   ],
+   "points": [
+    "اشدد عجلة القاطع ربع لفة في كل دورة ثم نظّف الطرف.",
+    "اسحب مفتاح الأنابيب ولا تدفعه، ولا تصارع مفتاحًا بمفتاح على الوصل نفسه.",
+    "طابق فكّ العصر والمقياس مع نظام الوصلة وأبقِ الأداة معايَرة.",
+    "المسحار يفتح مسارًا والضخ ينظّف الجدار، والأنبوب يجب أن يكون سليمًا أولًا.",
+    "حشوة نصف بوصة تحت طرف ميزان بطول قدمين تعني ربع بوصة لكل قدم."
+   ]
+  }
+ },
+ {
+  "id": "lesson-pipes-1",
+  "section": "pipes",
+  "minutes": 8,
+  "source": "IPC 2021 Chapter 6; ASTM B88 (copper), ASTM D2665 (PVC), ASTM D2661 (ABS), CISPI 310 (no-hub)",
+  "en": {
+   "title": "Materials: which pipe goes where, and why",
+   "body": [
+    "Every material in a plumbing system is there because of one property: how it handles temperature, pressure, burial, or the water it carries. Choosing by habit rather than by property is how a line fails in the first year.",
+    "Copper is sold as K, L and M, heaviest to lightest. K is for burial and damage-prone routes, L is the ordinary plumbing tube, and M is the lightest wall the code allows above ground. The type letter is a wall thickness, not a quality grade.",
+    "Plastic is split by duty. PVC is for cold water and drainage, CPVC for domestic hot water, and PEX for distribution inside the building where it is protected from sunlight. PEX systems are proprietary: the ring, the tool and the gauge belong to one maker, and mixing them is how a joint that looks closed leaks.",
+    "ABS and PVC are different plastics with different solvents. They do not weld to each other, so the connection is a transition fitting or a mechanical coupling rated for both, with each pipe joined in its own cement.",
+    "Metal to metal needs a thought about electricity. Copper and steel in contact in water make a small battery and the less noble metal corrodes, which is why a dielectric union sits at the transition. Stainless and copper are far enough apart that they need an approved transition fitting rather than a threaded joint.",
+    "Joints are the other half of the material choice. Threaded steel uses tapered NPT threads so the joint tightens as it is made up. No-hub cast iron seals on a clean square end with every band torqued in turn. Grooved steel holds because the coupling's key seats in both grooves. Each of these has a check that proves it, and the check is the job."
+   ],
+   "points": [
+    "Copper K, L, M are wall thicknesses: K heaviest for burial, M lightest for above ground.",
+    "PVC cold and drainage, CPVC hot water, PEX distribution protected from UV.",
+    "PEX parts belong to one system: ring, tool and gauge together.",
+    "ABS and PVC need a transition fitting, never one cement for both.",
+    "Dielectric union or approved transition where two metals meet in water."
+   ]
+  },
+  "ar": {
+   "title": "المواد: أي أنبوب في أي مكان ولماذا",
+   "body": [
+    "كل مادة في نظام السباكة موجودة لخاصية واحدة: كيف تتحمل الحرارة أو الضغط أو الدفن أو الماء الذي تحمله. الاختيار بالعادة بدل الخاصية هو كيف يفشل خط في سنته الأولى.",
+    "النحاس يُباع بأنواع K وL وM من الأثقل إلى الأخف. K للدفن والمسارات المعرضة للضرر، وL أنبوب السباكة العادي، وM الأخف جدارًا الذي يسمح به الكود فوق الأرض. حرف النوع هو ثخانة جدار لا درجة جودة.",
+    "البلاستيك يُقسم بحسب الخدمة. PVC للماء البارد والصرف، وCPVC لمياه الاستخدام الساخنة، وPEX للتوزيع داخل المبنى حيث يُحمى من الشمس. أنظمة PEX مملوكة لجهاتها: الحلقة والأداة والمقياس لصانع واحد، وخلطها هو كيف يسرّب وصل يبدو مغلقًا.",
+    "ABS وPVC بلاستيكان مختلفان بمذيبات مختلفة. لا يلتحمان ببعضهما، فالوصلة انتقالية أو وصلة ميكانيكية معتمدة للاثنين، مع لحام كل أنبوب بلاصق مادته.",
+    "المعدن إلى المعدن يحتاج تفكيرًا في الكهرباء. النحاس والصلب المتلامسان في الماء يصنعان بطارية صغيرة ويتآكل الأقل نبالة، ولهذا تُركَّب وصلة عازلة عند الانتقال. والستانلس والنحاس متباعدان بما يكفي لاحتياجهما وصلة انتقالية معتمدة لا وصلًا ملولبًا.",
+    "الوصلات هي النصف الآخر من اختيار المادة. الصلب الملولب يستخدم سنًّا مخروطيًا NPT فيحكم الوصل عند الشد. وحديد الزهر بلا حواف يُحكم على طرف نظيف مستقيم مع شدّ كل طوق بالدور. والصلب المجلّز يثبت لأن مفتاح الوصل يستقر في الحلزونين. ولكل واحد منها فحص يثبته، والفحص هو العمل."
+   ],
+   "points": [
+    "K وL وM ثخانات جدار: K للدفن وM للأعمال فوق الأرض.",
+    "PVC للبارد والصرف وCPVC للساخن وPEX للتوزيع بعيدًا عن الشمس.",
+    "قطع PEX لنظام واحد: الحلقة والأداة والمقياس معًا.",
+    "ABS وPVC يحتاجان وصلة انتقالية لا لاصقًا واحدًا للاثنين.",
+    "وصلة عازلة أو انتقالية معتمدة حيث يلتقي معدنان في الماء."
+   ]
+  }
+ },
+ {
+  "id": "lesson-drain-1",
+  "section": "drain",
+  "minutes": 9,
+  "source": "IPC 2021 Chapters 7, 9 and 10 (drainage, vents, traps)",
+  "en": {
+   "title": "Why a drain needs air as much as slope",
+   "body": [
+    "A drainage system does two jobs at once: it carries waste away and it keeps sewer gas out of the building. The first is slope and pipe size. The second is the trap and the vent, and the two are a single mechanism.",
+    "Water falling down a stack pulls air with it. If nothing replaces that air, the pressure in the pipe drops, and the trap that is closest to the flow has its water seal sucked out. Once the seal is gone the pipe is an open channel to the sewer, and the room smells.",
+    "The vent is the pipe that lets air in behind the flow. Every trap has to be vented within the distance the code allows for its size, measured along the trap arm, and the vent has to rise to a terminal above the roof that is clear of windows and intakes.",
+    "Slope is the other half. Two inch and smaller drains fall a quarter inch per foot, larger ones may take an eighth. Flatter than that and solids settle; steeper and the water runs away from the solids it is supposed to carry.",
+    "Fixture units are how the code adds unlike fixtures. A water closet is three units, a lavatory one, a kitchen sink two, and the total decides the pipe size from the table. Adding units is not the same as adding fixtures.",
+    "Two arrangements fail more than any other. The S-trap empties itself by siphonage every time it is used, and a horizontal branch entering a stack through a tee on its back turns the flow the wrong way. Both are prohibited, and both are easy to see once you know what you are looking at."
+   ],
+   "points": [
+    "A trap holds a 2 to 4 inch water seal; the vent is what keeps it there.",
+    "Vent the trap within the distance the code sets for its size.",
+    "1/4 inch per foot for 2 inch and smaller, 1/8 for larger drains.",
+    "Fixture units add unlike fixtures: water closet 3, lavatory 1, kitchen sink 2.",
+    "No S-trap, and no tee on its back for a horizontal branch."
+   ]
+  },
+  "ar": {
+   "title": "لماذا يحتاج الصرف هواءً كحاجته للميل",
+   "body": [
+    "نظام الصرف يؤدي وظيفتين معًا: يحمل الفضلات بعيدًا، ويُبقي غاز المجاري خارج المبنى. الأولى ميل ومقاس أنبوب. والثانية المصيدة والتهوية، وهما آلية واحدة.",
+    "الماء الهابط في العمود يسحب الهواء معه. وإذا لم يعوّض أحد ذلك الهواء هبط الضغط في الأنبوب، وسُحب ختم الماء من أقرب مصيدة إلى الجريان. وبزوال الختم يصبح الأنبوب قناة مفتوحة إلى المجاري، وتفوح رائحة الغرفة.",
+    "التهوية هي الأنبوب الذي يُدخل الهواء خلف الجريان. وكل مصيدة يجب أن تُهوّى داخل المسافة التي يسمح بها الكود لمقاسها، مقيسة على ذراع المصيدة، وأن تصعد التهوية إلى نهاية فوق السطح بعيدة عن النوافذ والمداخل.",
+    "الميل هو النصف الآخر. خطوط بوصتين وأقل تهبط ربع بوصة لكل قدم، والأكبر يجوز لها ثمن بوصة. والأقل من ذلك يرسّب المواد الصلبة، والأشد يجعل الماء يهرب من المواد التي يفترض أن يحملها.",
+    "وحدات الصرف هي طريقة الكود في جمع قطع مختلفة. المرحاض ثلاث وحدات، والمغسلة واحدة، وحوض المطبخ وحدتان، والمجموع يحدد مقاس الأنبوب من الجدول. جمع الوحدات ليس جمع قطع.",
+    "ترتيبان يفشلان أكثر من غيرهما. مصيدة S تفرّغ نفسها بالشفط في كل استخدام، والفرع الأفقي الداخل إلى العمود عبر تي على ظهره يوجّه الجريان في الاتجاه الخطأ. كلاهما ممنوع، وكلاهما سهل الرؤية بعد معرفة ما تنظر إليه."
+   ],
+   "points": [
+    "المصيدة تحفظ ختمًا من 2 إلى 4 بوصات، والتهوية هي ما يبقيه.",
+    "هوِّ المصيدة داخل المسافة التي يحددها الكود لمقاسها.",
+    "ربع بوصة لكل قدم لبوصتين وأقل، وثمن بوصة للأكبر.",
+    "وحدات الصرف: مرحاض 3، مغسلة 1، حوض مطبخ 2.",
+    "لا مصيدة S ولا تي على ظهره لفرع أفقي."
+   ]
+  }
+ },
+ {
+  "id": "lesson-water-1",
+  "section": "water",
+  "minutes": 8,
+  "source": "IPC 2021 Chapters 5 and 6 (water heaters, water distribution)",
+  "en": {
+   "title": "Supply, pressure and the two ways water gets dangerous",
+   "body": [
+    "A water system is sized from three things: the fixture units it serves, the length of the longest run, and the pressure available at the meter. Size from the units alone and the far end of a long building gets a dribble. Size from the main alone and the pipe is needlessly large.",
+    "Pressure falls with height at about 0.433 psi per foot, and it falls again with friction along the pipe. A fixture is listed to work at a minimum pressure, so the calculation is not finished until the last fixture on the worst branch has enough.",
+    "The first way water becomes dangerous is temperature. A tank with a failed thermostat can raise pressure past the strength of the steel, which is why the temperature and pressure relief valve exists and why its discharge runs full size to a safe place with no trap, no reduction and no threaded end. A capped relief valve is a bomb with a schedule.",
+    "The second way is contamination. A cross connection is any link, actual or potential, between drinking water and something that could foul it: a boiler chemical feed, an irrigation line, a hose left in a bucket. The protection is chosen by hazard: an air gap where the hazard is serious, a reduced pressure zone assembly for chemicals, a vacuum breaker at a hose bibb.",
+    "Hot water also expands. In a system with a check valve or a backflow preventer there is nowhere for that expansion to go, so a thermal expansion tank gives it somewhere and the pressure stays where the valve can control it.",
+    "Every one of these rules comes back to the same habit: think about what happens when a part fails, not only when it works."
+   ],
+   "points": [
+    "Size from fixture units, developed length and available pressure together.",
+    "0.433 psi per foot of height, plus friction, and the last fixture must still work.",
+    "The T&P valve discharges full size to a safe place: no cap, no trap, no reduction.",
+    "Protect against backflow by hazard: air gap, RPZ, vacuum breaker.",
+    "A closed system needs a thermal expansion tank."
+   ]
+  },
+  "ar": {
+   "title": "التغذية والضغط والطريقتان اللتان يصبح بهما الماء خطرًا",
+   "body": [
+    "يُحدَّد مقاس نظام المياه من ثلاثة: وحدات التغذية التي يخدمها، وطول أطول مسار، والضغط المتوفر عند العداد. التحديد من الوحدات وحدها يجعل آخر مبنى طويل يرشح، والتحديد من الخط الرئيسي وحده يجعل الأنبوب أكبر من الحاجة.",
+    "الضغط يهبط مع الارتفاع نحو 0.433 psi لكل قدم، ويهبط مرة أخرى بالاحتكاك على طول الأنبوب. والقطعة الصحية معتمدة للعمل عند ضغط أدنى، فالحساب لا ينتهي حتى تحصل آخر قطعة على أسوأ فرع على ما يكفيها.",
+    "الطريقة الأولى التي يصبح بها الماء خطرًا هي الحرارة. خزان بثرموستات معطوب قد يرفع الضغط فوق تحمّل الصلب، ولهذا يوجد صمام الأمان للحرارة والضغط، ولهذا يجري تصريفه بالمقاس الكامل إلى مكان آمن بلا مصيدة وبلا تصغير وبلا طرف ملولب. صمام أمان مغطى قنبلة بموعد.",
+    "الطريقة الثانية هي التلوث. الوصلة المتقاطعة أي ارتباط فعلي أو محتمل بين مياه الشرب وشيء قد يلوّثها: تغذية كيماويات غلاية، خط ري، خرطوم متروك في دلو. وتُختار الحماية بحسب الخطر: فجوة هوائية حيث الخطر جسيم، ومنظومة ضغط منخفض للكيماويات، وكاسر تفريغ عند صنبور الخرطوم.",
+    "الماء الساخن يتمدد أيضًا. وفي نظام فيه صمام عدم رجوع أو مانع رجوع لا مكان لهذا التمدد، فخزان التمدد الحراري يمنحه مكانًا ويبقى الضغط حيث يستطيع الصمام ضبطه.",
+    "كل هذه القواعد تعود إلى عادة واحدة: فكّر فيما يحدث عندما يتلف جزء، لا فقط عندما يعمل."
+   ],
+   "points": [
+    "حدّد المقاس من وحدات التغذية والطول الممتد والضغط المتوفر معًا.",
+    "0.433 psi لكل قدم ارتفاع مع الاحتكاك، ويجب أن تعمل آخر قطعة.",
+    "صمام الأمان يصرّف بالمقاس الكامل إلى مكان آمن: بلا غطاء ولا مصيدة ولا تصغير.",
+    "امنع الرجوع بحسب الخطر: فجوة هوائية أو RPZ أو كاسر تفريغ.",
+    "النظام المغلق يحتاج خزان تمدد حراري."
+   ]
+  }
+ },
+ {
+  "id": "lesson-gas-1",
+  "section": "gas",
+  "minutes": 8,
+  "source": "IFGC 2021 Chapters 4, 5 and 6 (piping, venting, appliances)",
+  "en": {
+   "title": "Gas: size it, test it, and get the products out",
+   "body": [
+    "Gas piping has three jobs and no fourth: deliver the right volume at the right pressure, hold that pressure without leaking, and take the products of combustion out of the building. Every rule in the code is one of those three.",
+    "Volume is sizing. Add the input of every appliance the line serves in Btu/h, measure the longest developed run including the equivalent length of the fittings, and read the size from the table at the pressure available. Sizing on the largest appliance alone starves the rest when they run together.",
+    "Leaks are found before the gas is turned on. The system is capped, pressurised with air or nitrogen to the test pressure the code sets, and watched on a gauge for the hold time. Soap solution or an approved detector finds a joint; a flame is never a test, and oxygen is never the gas used.",
+    "Products of combustion are the part that kills people. A natural draft appliance needs a vent that rises, is sized for the appliance, keeps its listed clearance from combustibles, and has combustion air. A blocked vent, a sagging flue or a sealed closet makes carbon monoxide, and carbon monoxide has no smell.",
+    "The details that get inspected are the small ones. A sediment trap ahead of the controls keeps dirt out of the valve. A shutoff valve in the same room, reachable. A connector that is short, visible and never through a wall. A regulator vent that is open and terminates where gas can escape safely.",
+    "Propane changes the picture in one way worth remembering: it is heavier than air, so it collects in low places, and a leak is looked for at the floor, not the ceiling."
+   ],
+   "points": [
+    "Add every appliance's Btu/h and use the longest developed length, fittings included.",
+    "Test with air or nitrogen and a gauge; never a flame, never oxygen.",
+    "Vent that rises, sized and clearanced, plus combustion air, is what prevents carbon monoxide.",
+    "Sediment trap, reachable shutoff, short visible connector, open regulator vent.",
+    "Propane is heavier than air and collects low."
+   ]
+  },
+  "ar": {
+   "title": "الغاز: حدّد المقاس واختبره وأخرج النواتج",
+   "body": [
+    "لأنابيب الغاز ثلاث مهام ولا رابعة: إيصال الحجم الصحيح بالضغط الصحيح، وحفظ ذلك الضغط بلا تسريب، وإخراج نواتج الاحتراق من المبنى. وكل قاعدة في الكود هي واحدة من هذه الثلاث.",
+    "الحجم هو التحديد. اجمع قدرة كل جهاز يخدمه الخط بالوحدة الحرارية في الساعة، وقس أطول مسار ممتد مع الطول المكافئ للوصلات، واقرأ المقاس من الجدول عند الضغط المتوفر. التحديد على أكبر جهاز وحده يخنق الباقي عند عملها معًا.",
+    "التسريبات تُكتشف قبل تشغيل الغاز. يُسدّ النظام ويُضغط بالهواء أو النيتروجين إلى ضغط الاختبار الذي يحدده الكود، ويُراقب على مقياس لمدة الاختبار. محلول الصابون أو كاشف معتمد يجد الوصل، واللهب ليس اختبارًا أبدًا، والأكسجين ليس الغاز المستخدم.",
+    "نواتج الاحتراق هي الجزء الذي يقتل الناس. الجهاز بالسحب الطبيعي يحتاج مدخنة تصعد، وبمقاس الجهاز، وبخلوصها المعلن عن المواد القابلة للاشتعال، ومعها هواء احتراق. المدخنة المسدودة أو المترهلة أو الخزانة المحكمة تنتج أول أكسيد الكربون، وأول أكسيد الكربون بلا رائحة.",
+    "التفاصيل التي تُفتَّش هي الصغيرة. مصيدة رواسب قبل المفاتيح تُبقي الأوساخ خارج الصمام. وصمام إغلاق في الغرفة نفسها يمكن الوصول إليه. ووصلة قصيرة ظاهرة لا تمرّ عبر جدار. وفتحة تهوية منظّم مفتوحة تنتهي حيث يتصرف الغاز بأمان.",
+    "البروبان يغيّر الصورة في نقطة تستحق التذكر: إنه أثقل من الهواء، فيتجمع في الأماكن المنخفضة، ويُبحث عن التسريب عند الأرض لا عند السقف."
+   ],
+   "points": [
+    "اجمع الوحدات الحرارية لكل جهاز واستخدم أطول مسار ممتد مع الوصلات.",
+    "اختبر بالهواء أو النيتروجين وبمقياس، لا بلهب ولا بأكسجين.",
+    "مدخنة صاعدة بمقاس وخلوص مع هواء احتراق هي ما يمنع أول أكسيد الكربون.",
+    "مصيدة رواسب وصمام إغلاق يمكن الوصول إليه ووصلة قصيرة ظاهرة وفتحة منظّم مفتوحة.",
+    "البروبان أثقل من الهواء ويتجمع في الأسفل."
+   ]
+  }
+ },
+ {
+  "id": "lesson-safety-1",
+  "section": "safety",
+  "minutes": 8,
+  "source": "OSHA 29 CFR 1926 Subpart P (excavations), 1910.146 (confined spaces), 1926.501 (fall protection)",
+  "en": {
+   "title": "The three ways a plumber dies, and the rules that exist because of them",
+   "body": [
+    "Plumbing has a short list of ways to be killed outright: a trench collapse, an atmosphere in a confined space, and a fall. The safety rules look like paperwork until you know which of those three each one is aimed at.",
+    "A trench wall fails without warning. Soil that looks firm can move as a block, and a cubic yard of it weighs more than a car. From five feet deep a protective system is required unless the whole excavation is in stable rock, spoil is kept at least two feet back from the edge, and a means of exit is within 25 feet of every worker in a trench four feet or deeper.",
+    "A confined space can hold hydrogen sulphide, methane or too little oxygen, and none of the three can be judged by smell or by how a person feels. Entry is by permit, with an attendant outside who does not enter, air testing before and during, and rescue arrangements that do not depend on a second worker holding their breath.",
+    "Falls kill more construction workers than anything else. Protection is required well below the height most people guess, and a short job at height is still a job at height.",
+    "The rest of the list is the everyday kind: eye protection whenever something can fly or splash, a respirator and containment for lead and asbestos, lockout on anything that can start by itself, a GFCI wherever water and electricity share a space, and a call to the utility locator before the machine digs.",
+    "Hot work deserves its own habit. Solder and a torch ignite dust and wood slowly, often after the plumber has gone, so combustibles are moved or protected, the area is watched while the work is done, and it is checked again afterwards."
+   ],
+   "points": [
+    "Trench: protective system from 5 feet, spoil 2 feet back, exit within 25 feet.",
+    "Confined space: permit, attendant outside, air test, rescue plan.",
+    "Fall protection well below the height people guess.",
+    "Eye protection, lead and asbestos controls, lockout, GFCI, and the locate call.",
+    "Hot work: clear it, watch it, check it afterwards."
+   ]
+  },
+  "ar": {
+   "title": "ثلاث طرق يموت بها السباك، والقواعد التي وُجدت بسببها",
+   "body": [
+    "للسباكة قائمة قصيرة من طرق الموت المباشر: انهيار خندق، وجوّ في مكان مغلق، وسقوط. قواعد السلامة تبدو أوراقًا حتى تعرف أيّ الثلاث تستهدف كل قاعدة.",
+    "جدار الخندق ينهار بلا إنذار. التراب الذي يبدو متماسكًا قد يتحرك كتلة واحدة، والياردة المكعبة منه تزن أكثر من سيارة. من عمق خمسة أقدام يُشترط نظام حماية إلا إذا كان الحفر كله في صخر مستقر، ويُبعد التراب قدمين على الأقل عن الحافة، وتكون وسيلة الخروج داخل 25 قدمًا من كل عامل في خندق بعمق أربعة أقدام أو أكثر.",
+    "المكان المغلق قد يحمل كبريتيد الهيدروجين أو ميثانًا أو أكسجينًا ناقصًا، ولا شيء من الثلاثة يُحكم عليه بالشم أو بشعور الشخص. الدخول بتصريح، مع مراقب في الخارج لا يدخل، وفحص هواء قبل وأثناء، وترتيبات إنقاذ لا تعتمد على عامل ثانٍ يحبس أنفاسه.",
+    "السقوط يقتل من عمال البناء أكثر من أي شيء آخر. والحماية مطلوبة عند ارتفاع أقل بكثير مما يتوقعه الناس، والعمل القصير على ارتفاع يبقى عملًا على ارتفاع.",
+    "بقية القائمة من النوع اليومي: حماية العين كلما أمكن لشيء أن يطير أو يتناثر، وكمامة واحتواء للرصاص والأسبست، وقفل لكل ما يمكن أن يبدأ بنفسه، وقاطع تفريغي حيث يتشارك الماء والكهرباء المكان، واتصال بخدمة تحديد المرافق قبل أن تحفر الآلة.",
+    "الأعمال الساخنة تستحق عادة خاصة. السولدر والشعلة يشعلان الغبار والخشب ببطء، وغالبًا بعد انصراف السباك، فتُبعَد المواد القابلة للاشتعال أو تُحمى، ويُراقب المكان أثناء العمل، ويُفحص مرة أخرى بعده."
+   ],
+   "points": [
+    "الخندق: نظام حماية من 5 أقدام، والتراب على بعد قدمين، والخروج داخل 25 قدمًا.",
+    "المكان المغلق: تصريح ومراقب في الخارج وفحص هواء وخطة إنقاذ.",
+    "حماية السقوط عند ارتفاع أقل بكثير مما يتوقعه الناس.",
+    "حماية العين وضبط الرصاص والأسبست والقفل والقاطع التفريغي واتصال التحديد.",
+    "الأعمال الساخنة: أبعِد واحمِ وراقب وافحص بعد العمل."
+   ]
+  }
+ },
+ {
+  "id": "lesson-math-1",
+  "section": "math",
+  "minutes": 9,
+  "source": "Trade math; IPC 2021 Sections 704 and 709, IFGC 2021 Section 402",
+  "en": {
+   "title": "The arithmetic an exam actually asks for",
+   "body": [
+    "The math on a plumbing exam is short and it repeats. Slope, offset travel, pressure from height, fixture units, cubic yards, gallons in a tank, hangers, and gas load. Each has one formula and one place where candidates go wrong.",
+    "Slope is a rate times a length: quarter inch per foot over 20 feet is 5 inches. Convert everything to the same unit first, because six inches over fifty feet is a half foot over fifty feet, which is 1 percent, not 6.",
+    "A 45 degree offset uses the constant 1.414: travel equals offset times 1.414. Then the fittings are subtracted from the travel to get the pipe length to cut, because the fittings occupy part of that travel. Adding the allowance instead of subtracting it is the commonest error in the whole exam.",
+    "Pressure from height is 0.433 psi per foot. Thirty feet of rise costs about 13 psi before friction is counted, which is why a fixture on the top floor of an old building gets weak flow.",
+    "Fixture units are a weighted count: water closet 3, kitchen sink 2, bathtub 2, lavatory 1. Multiply each fixture by its unit value, then add. Adding fixtures instead of units is the mistake that undersizes a branch.",
+    "Volumes need the right divisor. A cubic yard is 27 cubic feet, a gallon is 231 cubic inches, and a pipe's capacity in gallons per foot comes from its inside diameter. Circle area is pi times the radius squared, never pi times the diameter.",
+    "The last habit is the one that saves the job: write the units next to every number as you go. Most wrong answers are right arithmetic on the wrong unit."
+   ],
+   "points": [
+    "Slope = rate times run, with both in the same unit.",
+    "45 degree travel = offset times 1.414, minus the fittings, for the cut length.",
+    "0.433 psi per foot of height, plus friction.",
+    "Fixture units are weighted: WC 3, sink 2, tub 2, lavatory 1.",
+    "27 cubic feet per cubic yard, 231 cubic inches per gallon, area = pi times radius squared.",
+    "Write the units next to every number."
+   ]
+  },
+  "ar": {
+   "title": "الحساب الذي يطلبه الامتحان فعلًا",
+   "body": [
+    "حساب امتحان السباكة قصير ويتكرر. الميل، وطول القطعة المائلة، والضغط من الارتفاع، ووحدات الصرف، والياردة المكعبة، والغالونات في خزان، والمعلّقات، وحِمل الغاز. لكل واحد قانون واحد وموضع واحد يخطئ فيه الممتحنون.",
+    "الميل معدل في طول: ربع بوصة لكل قدم على 20 قدمًا يساوي 5 بوصات. وحّد الوحدات أولًا، لأن ست بوصات على خمسين قدمًا هي نصف قدم على خمسين قدمًا، أي 1 بالمئة لا 6.",
+    "الإزاحة بزاوية 45 تستخدم الثابت 1.414: القطعة المائلة تساوي الإزاحة في 1.414. ثم تُطرح الوصلات من الطول المائل للحصول على طول الأنبوب المقطوع، لأن الوصلات تشغل جزءًا من ذلك الطول. جمع المقدار بدل طرحه هو أشهر خطأ في الامتحان كله.",
+    "الضغط من الارتفاع 0.433 psi لكل قدم. ثلاثون قدمًا من الصعود تكلف نحو 13 psi قبل حساب الاحتكاك، ولهذا تحصل قطعة في طابق عالٍ في مبنى قديم على جريان ضعيف.",
+    "وحدات الصرف عدد موزون: مرحاض 3، حوض مطبخ 2، حوض استحمام 2، مغسلة 1. اضرب كل قطعة في قيمة وحدتها ثم اجمع. جمع القطع بدل الوحدات هو الخطأ الذي يصغّر الفرع.",
+    "الأحجام تحتاج القاسم الصحيح. الياردة المكعبة 27 قدمًا مكعبة، والغالون 231 بوصة مكعبة، وسعة الأنبوب بالغالون لكل قدم تأتي من قطره الداخلي. ومساحة الدائرة هي النسبة في مربع نصف القطر، لا في القطر.",
+    "العادة الأخيرة هي التي تنقذ العمل: اكتب الوحدة بجانب كل رقم أثناء الحساب. معظم الأجوبة الخاطئة حساب صحيح على وحدة خاطئة."
+   ],
+   "points": [
+    "الميل = المعدل في الطول، والوحدتان واحدتان.",
+    "القطعة المائلة بزاوية 45 = الإزاحة في 1.414، ناقص الوصلات لطول القطع.",
+    "0.433 psi لكل قدم ارتفاع، مع الاحتكاك.",
+    "وحدات الصرف موزونة: مرحاض 3، حوض 2، حوض استحمام 2، مغسلة 1.",
+    "27 قدمًا مكعبة في الياردة، و231 بوصة مكعبة في الغالون، والمساحة = النسبة في مربع نصف القطر.",
+    "اكتب الوحدة بجانب كل رقم."
+   ]
+  }
+ },
+ {
+  "id": "lesson-prints-1",
+  "section": "prints",
+  "minutes": 8,
+  "source": "Trade practice; drawing conventions used in plumbing construction documents",
+  "en": {
+   "title": "Reading a plumbing drawing set",
+   "body": [
+    "A drawing set answers four questions in four kinds of drawing: where things are (plans), how high they are (sections and elevations), how they connect (risers and isometrics), and how to build one detail (details). Knowing which drawing answers which question is most of the skill.",
+    "The scale is a ratio, not a measurement. At a quarter inch equals a foot, every inch on the paper is four feet; at an eighth, every inch is eight feet. Measure with the scale bar that belongs to that sheet, because a print that has been reduced no longer matches a rule.",
+    "Line type carries meaning. Solid is visible, dashed is hidden or underground, and a cloud with a triangle is a revision: it shows what changed and which revision it belongs to, and it is how a person knows the sheet in their hand is current.",
+    "A riser diagram is a one-line schematic of the whole system. It shows sizes, floors and what connects to what, and it is usually the first drawing an inspector reads, because the logic of the system is visible in one place.",
+    "An isometric is drawn on three axes: vertical for risers, 45 degree lines for the two horizontal directions. Reading a 45 degree line as vertical puts a pipe in the wrong plane, which is a mistake that survives until the pipe does not fit.",
+    "Symbols come from the legend on the sheet, and the legend wins over memory when they disagree. Fixture schedules give the count and the specification together, and they are what a take-off is built from. Details are drawn large because a joint has to be built exactly."
+   ],
+   "points": [
+    "Plans place, sections and elevations set heights, risers show connections, details show how to build it.",
+    "Scale is a ratio: 1/4 inch = 1 foot means one paper inch is four feet.",
+    "Solid visible, dashed hidden, cloud plus triangle is a revision.",
+    "A riser is the one-line logic of the system.",
+    "Isometric: vertical lines are risers, 45 degree lines are horizontal.",
+    "The legend and the fixture schedule beat memory."
+   ]
+  },
+  "ar": {
+   "title": "كيف تُقرأ مجموعة مخططات السباكة",
+   "body": [
+    "مجموعة المخططات تجيب على أربعة أسئلة بأربعة أنواع من الرسوم: أين الأشياء (المساقط)، وما ارتفاعها (المقاطع والواجهات)، وكيف تتصل (الرايزر والأيزومتري)، وكيف يُبنى تفصيل واحد (التفاصيل). معرفة أي رسم يجيب على أي سؤال هي معظم المهارة.",
+    "المقياس نسبة لا قياس. بمقياس ربع بوصة يساوي قدمًا، كل بوصة على الورق أربعة أقدام، وبمقياس الثمن كل بوصة ثمانية أقدام. قِس بمسطرة المقياس التي تنتمي لتلك اللوحة، لأن النسخة المصغّرة لا تطابق المسطرة.",
+    "نوع الخط يحمل معنى. المتصل ظاهر، والمتقطع مخفي أو تحت الأرض، والسحابة مع المثلث مراجعة: تُظهر ما تغيّر وأي مراجعة تنتمي إليها، وبها يعرف الشخص أن اللوحة في يده سارية.",
+    "الرايزر مخطط رمزي بخط واحد للنظام كله. يُظهر المقاسات والطوابق وما يتصل بماذا، وهو عادة أول لوحة يقرأها المفتش، لأن منطق النظام ظاهر في مكان واحد.",
+    "الأيزومتري يُرسم على ثلاثة محاور: رأسي للأعمدة، وخطوط 45 درجة للاتجاهين الأفقيين. قراءة خط 45 كأنه رأسي تضع الأنبوب في مستوى خطأ، وهو خطأ يبقى حتى لا يدخل الأنبوب مكانه.",
+    "الرموز تأتي من مفتاح اللوحة، والمفتاح يتقدم على الذاكرة عند الاختلاف. وجداول القطع تعطي العدد والمواصفة معًا، وهي أساس الحصر. والتفاصيل تُرسم كبيرة لأن الوصل يجب أن يُبنى بدقة."
+   ],
+   "points": [
+    "المساقط تحدد المكان، والمقاطع الارتفاع، والرايزر التوصيل، والتفاصيل طريقة البناء.",
+    "المقياس نسبة: ربع بوصة يساوي قدمًا يعني أن بوصة الورق أربعة أقدام.",
+    "متصل ظاهر، ومتقطع مخفي، وسحابة مع مثلث تعني مراجعة.",
+    "الرايزر هو منطق النظام بخط واحد.",
+    "الأيزومتري: الخطوط الرأسية أعمدة وخطوط 45 أفقية.",
+    "المفتاح وجدول القطع يتقدمان على الذاكرة."
+   ]
+  }
+ }
+]

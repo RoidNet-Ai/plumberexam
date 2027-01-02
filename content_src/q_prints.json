@@ -1,0 +1,322 @@
+[
+ {
+  "id": "prints-01",
+  "section": "prints",
+  "answer": 2,
+  "source": "Trade practice; architectural scale reading",
+  "en": {
+   "q": "A plan is drawn at 1/4 inch equals 1 foot. A wall measures 3 inches on the paper. How long is it?",
+   "choices": ["3 feet", "6 feet", "12 feet", "36 feet"],
+   "why": "At a quarter inch per foot, each inch on the paper is 4 feet, so 3 inches is 12 feet. Reading the scale as a ratio of the drawing to the building is the step that avoids the mistake."
+  },
+  "ar": {
+   "q": "مخطط مرسوم بمقياس ربع بوصة يساوي قدمًا واحدة. جدار يقيس 3 بوصات على الورق. كم طوله؟",
+   "choices": ["3 أقدام", "6 أقدام", "12 قدمًا", "36 قدمًا"],
+   "why": "بمقياس ربع بوصة لكل قدم، كل بوصة على الورق تساوي 4 أقدام، فثلاث بوصات تساوي 12 قدمًا. قراءة المقياس كنسبة بين الرسم والمبنى هي الخطوة التي تمنع الخطأ."
+  }
+ },
+ {
+  "id": "prints-02",
+  "section": "prints",
+  "answer": 1,
+  "source": "Trade practice; scale reading",
+  "en": {
+   "q": "A plumbing plan is at 1/8 inch equals 1 foot. A pipe run measures 2-1/2 inches on the paper. How long is the run?",
+   "choices": ["10 feet", "20 feet", "25 feet", "40 feet"],
+   "why": "At an eighth of an inch per foot, each inch is 8 feet, so two and a half inches is 20 feet. The same reading applies to any dimension taken off that sheet."
+  },
+  "ar": {
+   "q": "مخطط سباكة بمقياس ثمن بوصة يساوي قدمًا. مسار أنبوب يقيس 2-1/2 بوصة على الورق. كم طول المسار؟",
+   "choices": ["10 أقدام", "20 قدمًا", "25 قدمًا", "40 قدمًا"],
+   "why": "بمقياس ثمن بوصة لكل قدم، كل بوصة تساوي 8 أقدام، فبوصتان ونصف تساوي 20 قدمًا. القراءة نفسها تنطبق على أي بُعد يُؤخذ من هذه اللوحة."
+  }
+ },
+ {
+  "id": "prints-03",
+  "section": "prints",
+  "answer": 3,
+  "source": "Trade practice; plumbing drawings",
+  "en": {
+   "q": "What does a riser diagram show?",
+   "choices": ["The building's fire escape route", "Only the fixtures on the ground floor", "The landscape around the building", "The piping as a schematic, with the vertical and horizontal relationships, sizes and connections"],
+   "why": "A riser is a one-line schematic of the system: it shows what connects to what, the sizes and the floors, without pretending to be a plan. It is the drawing an inspector reads first."
+  },
+  "ar": {
+   "q": "ماذا يُظهر مخطط الصعود (رايزر)؟",
+   "choices": ["مسار الهروب من الحريق", "قطع الطابق الأرضي فقط", "المحيط حول المبنى", "الأنابيب كمخطط رمزي، مع العلاقات الرأسية والأفقية والمقاسات والتوصيلات"],
+   "why": "الرايزر مخطط رمزي بخط واحد للنظام: يُظهر ما يتصل بماذا والمقاسات والطوابق، بلا ادعاء أنه مسقط أفقي. وهو أول لوحة يقرأها المفتش."
+  }
+ },
+ {
+  "id": "prints-04",
+  "section": "prints",
+  "answer": 0,
+  "source": "Trade practice; isometric drawings",
+  "en": {
+   "q": "On a plumbing isometric, what do the lines drawn at 45 degrees represent?",
+   "choices": ["Horizontal runs, in one of two directions", "Vertical risers", "Only the vent pipe", "The building's walls"],
+   "why": "An isometric shows the three dimensions with vertical lines for risers and 45 degree lines for the two horizontal directions. Reading a 45 degree line as vertical puts a pipe in the wrong plane."
+  },
+  "ar": {
+   "q": "في المخطط الأيزومتري للسباكة، ماذا تمثل الخطوط المرسومة بزاوية 45 درجة؟",
+   "choices": ["مسارات أفقية في أحد اتجاهين", "أعمدة رأسية", "أنبوب التهوية فقط", "جدران المبنى"],
+   "why": "الأيزومتري يُظهر الأبعاد الثلاثة بخطوط رأسية للأعمدة وخطوط 45 درجة للاتجاهين الأفقيين. قراءة خط 45 كأنه رأسي تضع الأنبوب في مستوى خاطئ."
+  }
+ },
+ {
+  "id": "prints-05",
+  "section": "prints",
+  "answer": 2,
+  "source": "Trade practice; drawing types",
+  "en": {
+   "q": "What does a plan view show?",
+   "choices": ["The building from the side", "A cut through the building with heights", "The layout seen from above, with the position of fixtures and piping in the horizontal plane", "The electrical single line"],
+   "why": "A plan is a top-down view, so it places fixtures and runs but says nothing about height. Heights come from sections, elevations and the riser."
+  },
+  "ar": {
+   "q": "ماذا يُظهر المسقط الأفقي (بلان)؟",
+   "choices": ["المبنى من الجانب", "قطعًا في المبنى مع الارتفاعات", "التوزيع من الأعلى، مع مواقع القطع والأنابيب في المستوى الأفقي", "خط الكهرباء الأحادي"],
+   "why": "المسقط الأفقي نظرة من الأعلى، فيحدد مواقع القطع والمسارات ولا يقول شيئًا عن الارتفاع. الارتفاعات تأتي من المقاطع والواجهات والرايزر."
+  }
+ },
+ {
+  "id": "prints-06",
+  "section": "prints",
+  "answer": 1,
+  "source": "Trade practice; drawing types",
+  "en": {
+   "q": "Where do you find the height of a horizontal drain above the floor?",
+   "choices": ["On the plan view only", "On a section or elevation, or on the riser diagram", "In the fixture schedule", "On the cover sheet"],
+   "why": "Height is a vertical dimension, and the plan is flat. Sections and elevations cut the building and dimension the heights, and the riser shows the same relationship in schematic form."
+  },
+  "ar": {
+   "q": "أين تجد ارتفاع خط صرف أفقي عن الأرضية؟",
+   "choices": ["في المسقط الأفقي فقط", "في مقطع أو واجهة أو في مخطط الصعود", "في جدول القطع", "في لوحة الغلاف"],
+   "why": "الارتفاع بُعد رأسي والمسقط الأفقي مسطّح. المقاطع والواجهات تقطع المبنى وتُبعد الارتفاعات، والرايزر يُظهر العلاقة نفسها رمزيًا."
+  }
+ },
+ {
+  "id": "prints-07",
+  "section": "prints",
+  "answer": 3,
+  "source": "Trade practice; line types",
+  "en": {
+   "q": "A drainage line under a slab is drawn with a dashed line. Why?",
+   "choices": ["Because it is a vent", "Because it is a future line", "Because it is not part of the contract", "Because a dashed line shows what is hidden or below the surface"],
+   "why": "Line type is meaning: solid for what is visible, dashed for what is concealed or underground. Reading a dashed line as a solid one puts a pipe where it cannot be seen, which is where the damage happens."
+  },
+  "ar": {
+   "q": "خط صرف تحت البلاطة مرسوم بخط متقطع. لماذا؟",
+   "choices": ["لأنه تهوية", "لأنه خط مستقبلي", "لأنه ليس ضمن العقد", "لأن الخط المتقطع يُظهر ما هو مخفي أو تحت السطح"],
+   "why": "نوع الخط معنى: متصل لما هو ظاهر، ومتقطع لما هو مخفي أو تحت الأرض. قراءة الخط المتقطع كمتصل تضع الأنبوب حيث لا يُرى، وهناك تحدث الأضرار."
+  }
+ },
+ {
+  "id": "prints-08",
+  "section": "prints",
+  "answer": 0,
+  "source": "Trade practice; revision marks",
+  "en": {
+   "q": "A cloud is drawn around part of a plan with a small triangle and a number beside it. What is it?",
+   "choices": ["A revision mark, showing a change and the revision it belongs to", "A detail callout", "A section cut", "A match line"],
+   "why": "The cloud circles what changed and the triangle carries the revision number, which points to the revision block. It is how the person on site knows the drawing they hold is the current one."
+  },
+  "ar": {
+   "q": "سحابة مرسومة حول جزء من المخطط وبجانبها مثلث صغير ورقم. ما هي؟",
+   "choices": ["علامة مراجعة تُظهر تغييرًا والمراجعة التي تنتمي إليها", "إحالة تفصيل", "خط قطع", "خط مطابقة"],
+   "why": "السحابة تحيط بما تغيّر والمثلث يحمل رقم المراجعة الذي يقود إلى جدول المراجعات. بها يعرف من في الموقع أن اللوحة التي بيده هي السارية."
+  }
+ },
+ {
+  "id": "prints-09",
+  "section": "prints",
+  "answer": 2,
+  "source": "Trade practice; detail callouts",
+  "en": {
+   "q": "A circle with a number and a sheet reference points at a floor drain. What does it mean?",
+   "choices": ["The drain is the second of its kind", "The drain is deleted", "There is a detail drawing of that drain on the sheet named", "The drain needs a permit"],
+   "why": "A detail callout sends the reader to a larger-scale drawing of that exact condition. The number is the detail, the other half of the bubble is the sheet it lives on."
+  },
+  "ar": {
+   "q": "دائرة فيها رقم وإشارة إلى لوحة تشير إلى مصرف أرضي. ماذا تعني؟",
+   "choices": ["المصرف هو الثاني من نوعه", "المصرف محذوف", "يوجد تفصيل لذلك المصرف في اللوحة المذكورة", "المصرف يحتاج تصريحًا"],
+   "why": "إحالة التفصيل ترسل القارئ إلى رسم بمقياس أكبر لتلك الحالة بعينها. الرقم هو التفصيل، والنصف الآخر من الدائرة هو اللوحة التي يوجد فيها."
+  }
+ },
+ {
+  "id": "prints-10",
+  "section": "prints",
+  "answer": 1,
+  "source": "Trade practice; sheet orientation",
+  "en": {
+   "q": "What is the north arrow on a plan for?",
+   "choices": ["To show which way the pipes flow", "To show the building's orientation on the site", "To mark the main entrance", "To show the wind direction"],
+   "why": "The arrow fixes the building on the ground so the drawing can be turned to match the site. It has nothing to do with flow direction, which is shown by slope and by the riser."
+  },
+  "ar": {
+   "q": "ما وظيفة سهم الشمال في المخطط؟",
+   "choices": ["إظهار اتجاه جريان الأنابيب", "إظهار اتجاه المبنى في الموقع", "تحديد المدخل الرئيسي", "إظهار اتجاه الريح"],
+   "why": "السهم يثبت المبنى على الأرض حتى يمكن تدوير الرسم ليطابق الموقع. وليس له علاقة باتجاه الجريان الذي يُظهره الميل والرايزر."
+  }
+ },
+ {
+  "id": "prints-11",
+  "section": "prints",
+  "answer": 3,
+  "source": "Trade practice; drawing symbols",
+  "en": {
+   "q": "On a plumbing plan, what does a circle with a cross inside usually mark?",
+   "choices": ["A water heater", "A cleanout", "A gas meter", "A floor drain"],
+   "why": "A circle with a cross is the standard mark for a floor drain; a cleanout is usually a circle with a tag, and a water heater is a labelled rectangle. The legend on the sheet is the authority when a symbol is unusual."
+  },
+  "ar": {
+   "q": "في مخطط السباكة، ماذا تدل عادة دائرة بداخلها صليب؟",
+   "choices": ["سخان ماء", "فتحة تنظيف", "عداد غاز", "مصرف أرضي"],
+   "why": "الدائرة بالصليب هي العلامة المعتادة للمصرف الأرضي، وفتحة التنظيف دائرة بعلامة، والسخان مستطيل مسمّى. ومفتاح الرموز في اللوحة هو المرجع عند غرابة الرمز."
+  }
+ },
+ {
+  "id": "prints-12",
+  "section": "prints",
+  "answer": 0,
+  "source": "Trade practice; fixture schedules",
+  "en": {
+   "q": "What is a fixture schedule on a drawing set?",
+   "choices": ["A table listing each fixture type, its size and how many of each", "A calendar of the installation", "A list of the plumbers on site", "A drawing of one fixture"],
+   "why": "The schedule is the count and the specification in one place, and it is what the take-off and the order are built from. Reading the plan without it is how a job comes up two water closets short."
+  },
+  "ar": {
+   "q": "ما جدول القطع الصحية في مجموعة اللوحات؟",
+   "choices": ["جدول يسرد كل نوع قطعة ومقاسها وعددها", "تقويم للتركيب", "قائمة بالسباكين في الموقع", "رسم لقطعة واحدة"],
+   "why": "الجدول هو العدد والمواصفة في مكان واحد، وهو أساس الحصر والطلب. القراءة من المخطط بدونه هي سبب نقص مرحاضين في العمل."
+  }
+ },
+ {
+  "id": "prints-13",
+  "section": "prints",
+  "answer": 2,
+  "source": "Trade practice; pipe callouts",
+  "en": {
+   "q": "A plan calls out 3 inch PVC-S with a slope arrow of 1/8 inch per foot. What is being specified?",
+   "choices": ["A 3 inch copper water line at a quarter inch per foot", "A 3 inch vent with no slope", "A 3 inch PVC drainage pipe laid at an eighth of an inch per foot", "A 3 inch gas line"],
+   "why": "The callout gives the size, the material and its service, and the arrow gives the direction and rate of fall. Reading the material as copper or the slope as a quarter inch changes the installation."
+  },
+  "ar": {
+   "q": "مخطط يذكر 3 بوصة PVC-S مع سهم ميل 1/8 بوصة لكل قدم. ماذا يُحدَّد؟",
+   "choices": ["خط مياه نحاس 3 بوصات بميل ربع بوصة لكل قدم", "تهوية 3 بوصات بلا ميل", "أنبوب صرف PVC بقطر 3 بوصات بميل ثمن بوصة لكل قدم", "خط غاز 3 بوصات"],
+   "why": "البيان يعطي المقاس والمادة وخدمتها، والسهم يعطي اتجاه الهبوط ومعدله. قراءة المادة نحاسًا أو الميل ربع بوصة يغيّر التركيب."
+  }
+ },
+ {
+  "id": "prints-14",
+  "section": "prints",
+  "answer": 1,
+  "source": "Trade practice; drawings and specifications",
+  "en": {
+   "q": "The drawings show one valve and the specification names a different one. What governs?",
+   "choices": ["The drawing, because it is a picture", "The written specification, unless the drawings clearly say otherwise, and the question is raised before installing", "Whichever is cheaper", "Whichever the supplier has"],
+   "why": "The written specification governs materials and workmanship, and a conflict is raised in writing before anything is installed. Choosing silently is how a job gets a valve nobody approved."
+  },
+  "ar": {
+   "q": "المخططات تُظهر صمامًا والمواصفات تذكر صمامًا آخر. ما الحاكم؟",
+   "choices": ["المخطط لأنه صورة", "المواصفات المكتوبة، إلا إذا نصّت المخططات على غير ذلك بوضوح، ويُرفع السؤال قبل التركيب", "الأرخص", "المتوفر عند المورّد"],
+   "why": "المواصفات المكتوبة تحكم المواد وأسلوب العمل، والتناقض يُرفع كتابةً قبل تركيب أي شيء. الاختيار الصامت هو كيف يدخل العمل صمامًا لم يوافق عليه أحد."
+  }
+ },
+ {
+  "id": "prints-15",
+  "section": "prints",
+  "answer": 3,
+  "source": "Trade practice; elevations and datums",
+  "en": {
+   "q": "A drawing marks the first floor as 0 feet 0 inches and a drain invert at minus 2 feet 6 inches. What does that mean?",
+   "choices": ["The drain is above the ceiling", "The drain is 2 feet 6 inches long", "The drain is on the second floor", "The drain's invert is 2 feet 6 inches below the first floor datum"],
+   "why": "Heights are measured from a datum, and a minus sign means below it. The invert is the inside bottom of the pipe, which is the number that matters for slope and for digging."
+  },
+  "ar": {
+   "q": "مخطط يحدد الطابق الأرضي عند 0 قدم 0 بوصة وقاع أنبوب صرف عند سالب 2 قدم 6 بوصة. ماذا يعني ذلك؟",
+   "choices": ["الأنبوب فوق السقف", "الأنبوب بطول 2 قدم 6 بوصة", "الأنبوب في الطابق الثاني", "قاع الأنبوب على عمق 2 قدم 6 بوصة تحت منسوب الطابق الأرضي"],
+   "why": "الارتفاعات تُقاس من منسوب مرجعي، وإشارة السالب تعني تحته. والقاع هو السطح الداخلي السفلي للأنبوب، وهو الرقم المهم للميل وللحفر."
+  }
+ },
+ {
+  "id": "prints-16",
+  "section": "prints",
+  "answer": 2,
+  "source": "Trade practice; grid lines",
+  "en": {
+   "q": "Column grid lines are drawn across the plan. What are they used for?",
+   "choices": ["To show the pipe slope", "To divide the drawing into sheets", "To locate the structure and give a reference for dimensions", "To mark the property line"],
+   "why": "Grid lines name the structural bays, so a dimension can be given from a grid to a pipe instead of from a wall that may move. Most plumbing dimensions are tied to a grid for that reason."
+  },
+  "ar": {
+   "q": "خطوط شبكة الأعمدة مرسومة على المخطط. فيمَ تُستخدم؟",
+   "choices": ["إظهار ميل الأنابيب", "تقسيم الرسم إلى لوحات", "تحديد موقع الهيكل وإعطاء مرجع للأبعاد", "تحديد حد الملكية"],
+   "why": "خطوط الشبكة تسمّي فتحات الهيكل، فيُعطى البُعد من شبكة إلى أنبوب بدل جدار قد يتحرك. ولهذا معظم أبعاد السباكة مرتبطة بشبكة."
+  }
+ },
+ {
+  "id": "prints-17",
+  "section": "prints",
+  "answer": 0,
+  "source": "Trade practice; match lines",
+  "en": {
+   "q": "Two sheets show the same long corridor, each with a match line. What is the match line for?",
+   "choices": ["To show where the two sheets line up so the run continues correctly", "To mark the end of the contract", "To show a change in pipe size", "To show a fire separation"],
+   "why": "A run longer than one sheet is split, and the match line is the shared reference that puts the two halves together. Ignoring it produces a run that does not meet in the middle."
+  },
+  "ar": {
+   "q": "لوحتان تُظهران الممر الطويل نفسه، وفي كل منهما خط مطابقة. ما وظيفته؟",
+   "choices": ["إظهار مكان تطابق اللوحتين ليكمل المسار بشكل صحيح", "تحديد نهاية العقد", "إظهار تغيّر مقاس الأنبوب", "إظهار فاصل حريق"],
+   "why": "المسار الأطول من لوحة يُقسَّم، وخط المطابقة هو المرجع المشترك الذي يجمع النصفين. تجاهله ينتج مسارًا لا يلتقي في المنتصف."
+  }
+ },
+ {
+  "id": "prints-18",
+  "section": "prints",
+  "answer": 1,
+  "source": "Trade practice; as-built drawings",
+  "en": {
+   "q": "What is an as-built drawing?",
+   "choices": ["The drawing made before construction starts", "The drawing updated to show what was actually installed", "A drawing for the client's brochure", "A drawing with no dimensions"],
+   "why": "As-builts record the changes made in the field, which is what the next person to open a wall needs. A design drawing that was never updated is a guess about what is inside the wall."
+  },
+  "ar": {
+   "q": "ما المخططات التنفيذية النهائية (أز-بيلت)؟",
+   "choices": ["المخطط المعد قبل بدء التنفيذ", "المخطط المحدَّث ليعكس ما رُكّب فعلًا", "مخطط لكتيّب العميل", "مخطط بلا أبعاد"],
+   "why": "الأز-بيلت تسجل التغييرات التي حدثت في الموقع، وهي ما يحتاجه من يفتح الجدار بعدك. مخطط التصميم الذي لم يُحدَّث تخمين لما في الجدار."
+  }
+ },
+ {
+  "id": "prints-19",
+  "section": "prints",
+  "answer": 3,
+  "source": "Trade practice; drawing set organisation",
+  "en": {
+   "q": "Where in a set do you look for the plumbing plan of the second floor?",
+   "choices": ["On the cover sheet", "In the structural drawings", "In the landscape sheets", "In the plumbing sheets, on the plan whose title names the second floor"],
+   "why": "Each trade has its own series and each sheet is titled by floor and discipline. Reading the title block is how a person finds the right sheet instead of guessing from the drawing's shape."
+  },
+  "ar": {
+   "q": "أين تبحث في المجموعة عن مخطط سباكة الطابق الثاني؟",
+   "choices": ["في لوحة الغلاف", "في المخططات الإنشائية", "في لوحات الموقع العام", "في لوحات السباكة، في المسقط الذي يسمّي عنوانه الطابق الثاني"],
+   "why": "لكل تخصص سلسلته ولكل لوحة عنوان بالطابق والتخصص. قراءة كتلة العنوان هي كيف يجد الشخص اللوحة الصحيحة بدل التخمين من شكل الرسم."
+  }
+ },
+ {
+  "id": "prints-20",
+  "section": "prints",
+  "answer": 2,
+  "source": "Trade practice; drawing scales",
+  "en": {
+   "q": "A detail is drawn at 1-1/2 inch equals 1 foot. A fitting measures 3 inches on the detail. How big is it in reality?",
+   "choices": ["1-1/2 inches", "3 inches", "2 feet", "4 feet"],
+   "why": "At an inch and a half per foot, every half inch on the paper is 4 inches of the real thing, so 3 inches is 2 feet. Details are drawn large so a joint can be built exactly."
+  },
+  "ar": {
+   "q": "تفصيل مرسوم بمقياس 1-1/2 بوصة يساوي قدمًا. وصلة تقيس 3 بوصات في التفصيل. كم حجمها الحقيقي؟",
+   "choices": ["1-1/2 بوصة", "3 بوصات", "قدمان", "4 أقدام"],
+   "why": "بمقياس بوصة ونصف لكل قدم، كل نصف بوصة على الورق تساوي 4 بوصات حقيقية، فثلاث بوصات تساوي قدمين. التفاصيل تُرسم كبيرة ليُبنى الوصل بدقة."
+  }
+ }
+]

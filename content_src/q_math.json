@@ -1,0 +1,522 @@
+[
+ {
+  "id": "math-01",
+  "section": "math",
+  "answer": 1,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A 2 inch drain falls at 1/4 inch per foot over a 12 foot run. How much does it drop in total?",
+   "choices": [
+    "2 inches",
+    "3 inches",
+    "4 inches",
+    "6 inches"
+   ],
+   "why": "Twelve feet times a quarter inch is 3 inches. Multiply the rate by the run, and keep both in the same unit before you multiply."
+  },
+  "ar": {
+   "q": "خط صرف بقطر بوصتين بميل ربع بوصة لكل قدم على مسافة 12 قدمًا. كم يهبط إجمالًا؟",
+   "choices": [
+    "2 بوصة",
+    "3 بوصات",
+    "4 بوصات",
+    "6 بوصات"
+   ],
+   "why": "اثنتا عشرة قدمًا في ربع بوصة تساوي 3 بوصات. اضرب المعدل في الطول، ووحّد الوحدتين قبل الضرب."
+  }
+ },
+ {
+  "id": "math-02",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; 45 degree offset constant 1.414",
+  "en": {
+   "q": "A pipe has to offset 10 inches on a 45 degree angle. How long is the travel piece?",
+   "choices": [
+    "10 inches",
+    "12 inches",
+    "14-1/8 inches",
+    "20 inches"
+   ],
+   "why": "A 45 degree offset travels 1.414 times the offset: 10 times 1.414 is 14.14 inches, or 14-1/8. The fitting allowance is subtracted from that travel length."
+  },
+  "ar": {
+   "q": "أنبوب يحتاج إزاحة 10 بوصات بزاوية 45 درجة. كم طول القطعة المائلة؟",
+   "choices": [
+    "10 بوصات",
+    "12 بوصة",
+    "14-1/8 بوصة",
+    "20 بوصة"
+   ],
+   "why": "الإزاحة بزاوية 45 تساوي 1.414 ضرب الإزاحة: 10 في 1.414 تساوي 14.14 بوصة أي 14-1/8. ويُطرح مقدار الوصلات من طول القطعة المائلة."
+  }
+ },
+ {
+  "id": "math-03",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; volume of a cylinder and 7.48 gallons per cubic foot",
+  "en": {
+   "q": "How much water does 20 feet of 2 inch pipe hold? Use 0.023 gallons per foot of 2 inch pipe.",
+   "choices": [
+    "0.46 gallons",
+    "1.2 gallons",
+    "2.3 gallons",
+    "4.6 gallons"
+   ],
+   "why": "A 2 inch pipe holds about 0.023 gallons per foot, so 20 feet holds about 0.46 gallons. The number is small because the pipe is small; the arithmetic is the rate times the length."
+  },
+  "ar": {
+   "q": "كم يحمل 20 قدمًا من أنبوب بقطر بوصتين من الماء؟ استخدم 0.023 غالون لكل قدم لأنبوب بوصتين.",
+   "choices": [
+    "0.46 غالون",
+    "1.2 غالون",
+    "2.3 غالون",
+    "4.6 غالون"
+   ],
+   "why": "أنبوب بوصتين يحمل نحو 0.023 غالون لكل قدم، فالعشرون قدمًا تحمل نحو 0.46 غالون. الرقم صغير لأن الأنبوب صغير، والحساب هو المعدل في الطول."
+  }
+ },
+ {
+  "id": "math-04",
+  "section": "math",
+  "answer": 0,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "A bathroom group has a water closet (3 DFU), a lavatory (1) and a bathtub (2). What is the total in fixture units?",
+   "choices": [
+    "6",
+    "5",
+    "4",
+    "8"
+   ],
+   "why": "Three plus one plus two is six fixture units. The group is then sized from the drainage table for that total, not from the largest single fixture."
+  },
+  "ar": {
+   "q": "مجموعة حمام فيها مرحاض (3 وحدات) ومغسلة (1) وحوض استحمام (2). ما المجموع بوحدات الصرف؟",
+   "choices": [
+    "6",
+    "5",
+    "4",
+    "8"
+   ],
+   "why": "ثلاثة زائد واحد زائد اثنين تساوي ست وحدات صرف. ثم يُحدَّد مقاس المجموعة من جدول الصرف لهذا المجموع، لا من أكبر قطعة منفردة."
+  }
+ },
+ {
+  "id": "math-05",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; 0.433 psi per foot of elevation",
+  "en": {
+   "q": "A fixture is 30 feet above the meter. Ignoring friction, how much pressure does the height alone cost?",
+   "choices": [
+    "About 4 psi",
+    "About 7 psi",
+    "About 13 psi",
+    "About 30 psi"
+   ],
+   "why": "Water gains or loses about 0.433 psi per foot of height, so 30 feet is about 13 psi. Friction loss comes on top of that, which is why the farthest fixture gets less than the meter pressure."
+  },
+  "ar": {
+   "q": "قطعة صحية على ارتفاع 30 قدمًا فوق العداد. بإهمال الاحتكاك، كم يكلف الارتفاع وحده من الضغط؟",
+   "choices": [
+    "نحو 4 psi",
+    "نحو 7 psi",
+    "نحو 13 psi",
+    "نحو 30 psi"
+   ],
+   "why": "الماء يكسب أو يفقد نحو 0.433 psi لكل قدم ارتفاع، فثلاثون قدمًا نحو 13 psi. ويُضاف فقد الاحتكاك إلى ذلك، ولهذا تحصل أبعد قطعة على أقل من ضغط العداد."
+  }
+ },
+ {
+  "id": "math-06",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; tank volume in gallons (231 cubic inches per gallon)",
+  "en": {
+   "q": "A rectangular tank is 24 inches by 24 inches by 48 inches. About how many gallons does it hold?",
+   "choices": [
+    "60 gallons",
+    "120 gallons",
+    "240 gallons",
+    "480 gallons"
+   ],
+   "why": "Volume is 24 times 24 times 48, which is 27,648 cubic inches; divided by 231 that is about 120 gallons. Gallons are cubic inches divided by 231, not by 12."
+  },
+  "ar": {
+   "q": "خزان مستطيل بأبعاد 24 بوصة في 24 بوصة في 48 بوصة. كم غالونًا يحمل تقريبًا؟",
+   "choices": [
+    "60 غالونًا",
+    "120 غالونًا",
+    "240 غالونًا",
+    "480 غالونًا"
+   ],
+   "why": "الحجم 24 في 24 في 48 يساوي 27,648 بوصة مكعبة، وبالقسمة على 231 نحصل على نحو 120 غالونًا. الغالونات هي البوصات المكعبة مقسومة على 231 لا على 12."
+  }
+ },
+ {
+  "id": "math-07",
+  "section": "math",
+  "answer": 3,
+  "source": "IPC 2021 Section 704.1; trade math",
+  "en": {
+   "q": "A 4 inch horizontal drain is allowed 1/8 inch per foot. Over a 40 foot run, what is the total fall?",
+   "choices": [
+    "2-1/2 inches",
+    "4 inches",
+    "6 inches",
+    "5 inches"
+   ],
+   "why": "Forty feet times an eighth of an inch is 5 inches. Larger drains may take the shallower slope, but the total fall still follows the same multiplication."
+  },
+  "ar": {
+   "q": "يُسمح لخط صرف أفقي بقطر 4 بوصات بميل 1/8 بوصة لكل قدم. على مسافة 40 قدمًا، ما مجموع الهبوط؟",
+   "choices": [
+    "2-1/2 بوصة",
+    "4 بوصات",
+    "6 بوصات",
+    "5 بوصات"
+   ],
+   "why": "أربعون قدمًا في ثمن بوصة تساوي 5 بوصات. الخطوط الأكبر يجوز لها الميل الأخف، لكن مجموع الهبوط يتبع الضرب نفسه."
+  }
+ },
+ {
+  "id": "math-08",
+  "section": "math",
+  "answer": 0,
+  "source": "Trade math; circle area",
+  "en": {
+   "q": "What is the cross-sectional area of a pipe with a 4 inch inside diameter? Use 3.14 for pi.",
+   "choices": [
+    "About 12.6 square inches",
+    "About 25 square inches",
+    "About 50 square inches",
+    "About 4 square inches"
+   ],
+   "why": "Area is pi times the radius squared: 3.14 times 2 times 2 is 12.56 square inches. Using the diameter instead of the radius is the mistake that quadruples the answer."
+  },
+  "ar": {
+   "q": "ما مساحة المقطع لأنبوب بقطر داخلي 4 بوصات؟ استخدم 3.14 للنسبة.",
+   "choices": [
+    "نحو 12.6 بوصة مربعة",
+    "نحو 25 بوصة مربعة",
+    "نحو 50 بوصة مربعة",
+    "نحو 4 بوصات مربعة"
+   ],
+   "why": "المساحة هي النسبة في مربع نصف القطر: 3.14 في 2 في 2 تساوي 12.56 بوصة مربعة. استخدام القطر بدل نصف القطر هو الخطأ الذي يضاعف الناتج أربع مرات."
+  }
+ },
+ {
+  "id": "math-09",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; percent grade",
+  "en": {
+   "q": "A drain falls 6 inches over 50 feet. What is the grade in percent?",
+   "choices": [
+    "0.5%",
+    "1%",
+    "2%",
+    "6%"
+   ],
+   "why": "Six inches is half a foot, and half a foot in 50 feet is 1 percent. Convert the fall to feet before dividing by the run."
+  },
+  "ar": {
+   "q": "خط صرف يهبط 6 بوصات على 50 قدمًا. كم الميل بالنسبة المئوية؟",
+   "choices": [
+    "0.5%",
+    "1%",
+    "2%",
+    "6%"
+   ],
+   "why": "ست بوصات نصف قدم، ونصف قدم على 50 قدمًا يساوي 1 بالمئة. حوّل الهبوط إلى أقدام قبل القسمة على الطول."
+  }
+ },
+ {
+  "id": "math-10",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; hanger count",
+  "en": {
+   "q": "A 30 foot run of 1 inch copper needs hangers every 6 feet, starting at the first support within 2 feet of the end. About how many hangers are needed?",
+   "choices": [
+    "5",
+    "6",
+    "8",
+    "10"
+   ],
+   "why": "At 6 foot spacing over 30 feet the supports fall at 0, 6, 12, 18, 24 and 30 feet, which is 6 hangers. Counting spans instead of supports gives one too few."
+  },
+  "ar": {
+   "q": "مسار نحاس بقطر بوصة بطول 30 قدمًا يحتاج معلّقًا كل 6 أقدام، بدءًا من أول سند داخل قدمين من الطرف. كم معلّقًا يحتاج تقريبًا؟",
+   "choices": [
+    "5",
+    "6",
+    "8",
+    "10"
+   ],
+   "why": "بمسافة 6 أقدام على 30 قدمًا تأتي السندات عند 0 و6 و12 و18 و24 و30 قدمًا، أي 6 معلّقات. حساب المسافات بدل السندات يعطي واحدًا أقل."
+  }
+ },
+ {
+  "id": "math-11",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; appliance input totals",
+  "en": {
+   "q": "A range is rated 65,000 Btu/h, a water heater 40,000 and a dryer 22,000. What load is the gas line sized for?",
+   "choices": [
+    "65,000 Btu/h",
+    "102,000 Btu/h",
+    "22,000 Btu/h",
+    "127,000 Btu/h"
+   ],
+   "why": "Sizing uses the sum of every appliance the line serves: 65,000 plus 40,000 plus 22,000 is 127,000 Btu/h. Sizing on the biggest appliance alone starves the others when they run together."
+  },
+  "ar": {
+   "q": "طباخ بقدرة 65,000 وحدة حرارية في الساعة، وسخان 40,000، ونشّاف 22,000. لأي حِمل يُحدَّد مقاس خط الغاز؟",
+   "choices": [
+    "65,000",
+    "102,000",
+    "22,000",
+    "127,000"
+   ],
+   "why": "التحديد يستخدم مجموع كل الأجهزة التي يخدمها الخط: 65,000 زائد 40,000 زائد 22,000 تساوي 127,000 وحدة حرارية في الساعة. التحديد على أكبر جهاز وحده يخنق الباقي عند عملها معًا."
+  }
+ },
+ {
+  "id": "math-12",
+  "section": "math",
+  "answer": 0,
+  "source": "Trade math; unit conversion",
+  "en": {
+   "q": "How many millimetres are in 3/4 inch?",
+   "choices": [
+    "About 19 mm",
+    "About 25 mm",
+    "About 12 mm",
+    "About 32 mm"
+   ],
+   "why": "An inch is 25.4 millimetres, so three quarters of it is about 19 millimetres. Multiplying by 25.4 and keeping the fraction straight is all the conversion needs."
+  },
+  "ar": {
+   "q": "كم مليمترًا في 3/4 بوصة؟",
+   "choices": [
+    "نحو 19 مم",
+    "نحو 25 مم",
+    "نحو 12 مم",
+    "نحو 32 مم"
+   ],
+   "why": "البوصة 25.4 مليمتر، فثلاثة أرباعها نحو 19 مليمترًا. الضرب في 25.4 مع ضبط الكسر هو كل ما يحتاجه التحويل."
+  }
+ },
+ {
+  "id": "math-13",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; water heater recovery",
+  "en": {
+   "q": "A 40 gallon heater with a 40,000 Btu/h input recovers about 41 gallons an hour at a 100 F rise. What does that tell you about a busy household?",
+   "choices": [
+    "The tank size alone decides hot water",
+    "Recovery does not matter",
+    "The first hour's delivery is the tank plus the recovery, which is what a busy morning uses",
+    "A bigger burner always wastes gas"
+   ],
+   "why": "A shower-heavy morning draws more than the tank holds. The first-hour rating, tank plus recovery, is the number that answers the question, which is why the exam asks for it."
+  },
+  "ar": {
+   "q": "سخان 40 غالونًا بقدرة 40,000 وحدة حرارية يستعيد نحو 41 غالونًا في الساعة عند فرق حرارة 100 فهرنهايت. ماذا يعني ذلك لمنزل مزدحم؟",
+   "choices": [
+    "حجم الخزان وحده يحدد الماء الساخن",
+    "الاستعادة لا تهم",
+    "تصريف الساعة الأولى هو الخزان زائد الاستعادة، وهو ما يستهلكه صباح مزدحم",
+    "الشعلة الأكبر تهدر الغاز دائمًا"
+   ],
+   "why": "صباح كثير الدش يستهلك أكثر مما يحمله الخزان. تصنيف الساعة الأولى، الخزان زائد الاستعادة، هو الرقم الذي يجيب على السؤال، ولهذا يطلبه الامتحان."
+  }
+ },
+ {
+  "id": "math-14",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; trench volume",
+  "en": {
+   "q": "A trench is 60 feet long, 2 feet wide and 3 feet deep. How many cubic yards of spoil come out?",
+   "choices": [
+    "About 9 cubic yards",
+    "About 13 cubic yards",
+    "About 20 cubic yards",
+    "About 40 cubic yards"
+   ],
+   "why": "Sixty times two times three is 360 cubic feet, and 27 cubic feet make a cubic yard, so it is about 13 cubic yards. Dividing by 3 instead of 27 is the usual error."
+  },
+  "ar": {
+   "q": "خندق بطول 60 قدمًا وعرض قدمين وعمق 3 أقدام. كم ياردة مكعبة من التراب تخرج منه؟",
+   "choices": [
+    "نحو 9 ياردات مكعبة",
+    "نحو 13 ياردة مكعبة",
+    "نحو 20 ياردة مكعبة",
+    "نحو 40 ياردة مكعبة"
+   ],
+   "why": "ستون في اثنين في ثلاثة تساوي 360 قدمًا مكعبة، و27 قدمًا مكعبة تساوي ياردة مكعبة، فالناتج نحو 13 ياردة. القسمة على 3 بدل 27 هي الخطأ الشائع."
+  }
+ },
+ {
+  "id": "math-15",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; 45 degree fitting allowance",
+  "en": {
+   "q": "The travel of a 45 degree offset is 14-1/8 inches and the two fittings take 1-1/4 inches each. What length of pipe is cut?",
+   "choices": [
+    "14-1/8 inches",
+    "15-3/8 inches",
+    "13 inches",
+    "11-5/8 inches"
+   ],
+   "why": "The fittings sit inside the travel length, so both allowances come off: 14-1/8 minus 2-1/2 is 11-5/8 inches. Adding the allowance instead of subtracting gives a piece that is too long."
+  },
+  "ar": {
+   "q": "طول القطعة المائلة لإزاحة 45 درجة هو 14-1/8 بوصة، والوصلتان تأخذان 1-1/4 بوصة لكل واحدة. ما طول الأنبوب المقطوع؟",
+   "choices": [
+    "14-1/8 بوصة",
+    "15-3/8 بوصة",
+    "13 بوصة",
+    "11-5/8 بوصة"
+   ],
+   "why": "الوصلتان تدخلان داخل الطول المائل، فيُطرح المقداران: 14-1/8 ناقص 2-1/2 تساوي 11-5/8 بوصة. جمع المقدار بدل طرحه يعطي قطعة طويلة."
+  }
+ },
+ {
+  "id": "math-16",
+  "section": "math",
+  "answer": 0,
+  "source": "IPC 2021 Table 709.1; trade math",
+  "en": {
+   "q": "Six lavatories at 1 DFU each and two water closets at 3 DFU each serve one branch. What is the branch load?",
+   "choices": [
+    "12 DFU",
+    "8 DFU",
+    "18 DFU",
+    "6 DFU"
+   ],
+   "why": "Six lavatories are 6 units and two water closets are 6 units, so the branch carries 12. Multiply each fixture by its unit value before adding."
+  },
+  "ar": {
+   "q": "ست مغاسل بوحدة واحدة لكل واحدة، ومرحاضان بثلاث وحدات لكل واحد، على فرع واحد. ما حِمل الفرع؟",
+   "choices": [
+    "12 وحدة",
+    "8 وحدات",
+    "18 وحدة",
+    "6 وحدات"
+   ],
+   "why": "ست مغاسل 6 وحدات ومرحاضان 6 وحدات، فالفرع يحمل 12. اضرب كل قطعة في قيمة وحدتها قبل الجمع."
+  }
+ },
+ {
+  "id": "math-17",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; expansion of water",
+  "en": {
+   "q": "Forty gallons of water is heated from 60 F to 140 F. About how much does it expand?",
+   "choices": [
+    "About 4 gallons",
+    "About 2 gallons",
+    "About 0.4 gallons",
+    "About 10 gallons"
+   ],
+   "why": "Water expands roughly 1 percent over that range, so about 0.4 gallons in a 40 gallon tank, which is why a small expansion tank is enough for a domestic system."
+  },
+  "ar": {
+   "q": "يُسخَّن 40 غالونًا من الماء من 60 إلى 140 فهرنهايت. كم يتمدد تقريبًا؟",
+   "choices": [
+    "نحو 4 غالونات",
+    "نحو 2 غالون",
+    "نحو 0.4 غالون",
+    "نحو 10 غالونات"
+   ],
+   "why": "الماء يتمدد نحو 1 بالمئة في هذا النطاق، أي نحو 0.4 غالون في خزان 40 غالونًا، ولهذا يكفي خزان تمدد صغير لنظام منزلي."
+  }
+ },
+ {
+  "id": "math-18",
+  "section": "math",
+  "answer": 1,
+  "source": "Trade math; pressure and flow",
+  "en": {
+   "q": "A hose bibb flows 5 gallons per minute. How long does it take to fill a 55 gallon drum?",
+   "choices": [
+    "5 minutes",
+    "11 minutes",
+    "22 minutes",
+    "55 minutes"
+   ],
+   "why": "Fifty-five gallons at five gallons a minute is 11 minutes. Divide the volume by the rate, and keep both in the same units."
+  },
+  "ar": {
+   "q": "صنبور خرطوم يصرّف 5 غالونات في الدقيقة. كم يستغرق ملء برميل سعة 55 غالونًا؟",
+   "choices": [
+    "5 دقائق",
+    "11 دقيقة",
+    "22 دقيقة",
+    "55 دقيقة"
+   ],
+   "why": "خمسة وخمسون غالونًا على خمسة غالونات في الدقيقة تساوي 11 دقيقة. اقسم الحجم على المعدل، ووحّد الوحدات."
+  }
+ },
+ {
+  "id": "math-19",
+  "section": "math",
+  "answer": 3,
+  "source": "Trade math; slope as a ratio",
+  "en": {
+   "q": "A pipe falls 1 inch in 8 feet. What is the fall per foot?",
+   "choices": [
+    "1/4 inch",
+    "1/2 inch",
+    "1/16 inch",
+    "1/8 inch"
+   ],
+   "why": "One inch spread over 8 feet is an eighth of an inch per foot. Dividing the total fall by the number of feet, not by the number of inches, gives the rate."
+  },
+  "ar": {
+   "q": "أنبوب يهبط بوصة واحدة في 8 أقدام. كم الهبوط لكل قدم؟",
+   "choices": [
+    "1/4 بوصة",
+    "1/2 بوصة",
+    "1/16 بوصة",
+    "1/8 بوصة"
+   ],
+   "why": "بوصة واحدة موزعة على 8 أقدام تساوي ثمن بوصة لكل قدم. قسمة الهبوط الكلي على عدد الأقدام لا على عدد البوصات تعطي المعدل."
+  }
+ },
+ {
+  "id": "math-20",
+  "section": "math",
+  "answer": 2,
+  "source": "Trade math; material take-off",
+  "en": {
+   "q": "A run needs 24 feet of pipe, sold in 10 foot lengths. How many lengths are bought, and how much is left over?",
+   "choices": [
+    "2 lengths, 4 feet left",
+    "2 lengths, nothing left",
+    "3 lengths, 6 feet left",
+    "3 lengths, 4 feet left"
+   ],
+   "why": "Twenty-four feet needs three 10 foot lengths, since two only give 20. Three lengths give 30 feet, so 6 feet are left, and the offcuts are useful on the next joint."
+  },
+  "ar": {
+   "q": "يحتاج مسار 24 قدمًا من الأنبوب، ويُباع بأطوال 10 أقدام. كم طولًا يُشترى وكم يتبقى؟",
+   "choices": [
+    "طولان ويتبقى 4 أقدام",
+    "طولان ولا يتبقى شيء",
+    "ثلاثة أطوال ويتبقى 6 أقدام",
+    "ثلاثة أطوال ويتبقى 4 أقدام"
+   ],
+   "why": "أربعة وعشرون قدمًا تحتاج ثلاثة أطوال من 10 أقدام، لأن الطولين يعطيان 20 فقط. الثلاثة تعطي 30 قدمًا فيتبقى 6 أقدام، والباقي يفيد في وصل تالٍ."
+  }
+ }
+]
