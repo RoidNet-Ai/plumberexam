@@ -1,117 +1,83 @@
-import 'dart:convert';
-import 'dart:io';
-
+// The Android back button, in one place: first press on home says what a
+// second press does and stays, second press inside two seconds leaves, and
+// back from another tab returns home first. Pages pushed on top are their own
+// routes and are not this test's business.
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:plumberexam/app.dart';
+import 'package:plumberexam/data/models.dart';
+import 'package:plumberexam/data/store.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'package:airfryerrecipes/app.dart';
-import 'package:airfryerrecipes/data/models.dart';
-import 'package:airfryerrecipes/data/store.dart';
+import 'support/fixture.dart';
 
-/// The back button is the one control every Android owner presses without
-/// reading anything. The promise: back on a tab returns home, back on home
-/// warns once and stays, a second press inside two seconds leaves, and a page
-/// pushed on top of the shell pops one step.
-///
-/// The source guard at the bottom fails the build rather than a screen: delete
-/// the PopScope, the notice or the window and this file goes red before a build
-/// that exits on the first press can ship.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  /// The pack comes off disk, the way the other widget tests read it.
-  ///
-  /// `AppController.load()` goes through `rootBundle`, and an asset load
-  /// inside a widget test's fake clock can sit unresolved and burn the whole
-  /// suite's timeout. The content is the same file; only the reader differs.
-  late final ContentPack pack;
-  setUpAll(() {
-    final raw = File('assets/content.json').readAsStringSync();
-    pack = ContentPack.from(jsonDecode(raw) as Map<String, dynamic>);
+  late List<String> systemCalls;
+
+  setUp(() {
+    systemCalls = <String>[];
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(SystemChannels.platform, (call) async {
+      systemCalls.add(call.method);
+      return null;
+    });
   });
 
-  Future<void> pumpApp(WidgetTester tester) async {
-    SharedPreferences.setMockInitialValues({'language': 'en'});
-    debugPrint('back_guard: pack ready');
+  tearDown(() {
+    TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
+        .setMockMethodCallHandler(SystemChannels.platform, null);
+  });
+
+  Future<AppController> boot() async {
+    SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();
-    debugPrint('back_guard: prefs ready');
-    final controller = AppController.forTest(pack, prefs);
+    final content = ContentPack.from(fixtureContent());
+    return AppController.forTest(content, prefs);
+  }
+
+  testWidgets('first back on home shows the notice and stays', (tester) async {
+    final controller = await boot();
     await tester.pumpWidget(RoidApp(controller: controller));
-    debugPrint('back_guard: widget pumped');
-    await tester.pump(const Duration(milliseconds: 400));
-  }
+    await tester.pumpAndSettle();
 
-  List<String> watchExit(WidgetTester tester) {
-    final calls = <String>[];
-    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
-      SystemChannels.platform,
-      (call) async {
-        if (call.method == 'SystemNavigator.pop') calls.add(call.method);
-        return null;
-      },
-    );
-    addTearDown(() => tester.binding.defaultBinaryMessenger
-        .setMockMethodCallHandler(SystemChannels.platform, null));
-    return calls;
-  }
+    await tester.binding.handlePopRoute();
+    await tester.pump();
 
-  /// Presses the Android back button by running the shell's own handler.
-  ///
-  /// The platform round-trip (`handlePopRoute`, or the popRoute message) is
-  /// not used here: in this Flutter version its future can sit unresolved,
-  /// and a test that waits on it burns the whole suite's timeout instead of
-  /// failing. The shell answers a back press in one callback, and this file
-  /// is about that answer, so the callback is called the way the framework
-  /// calls it: didPop false, no result.
-  Future<void> pressBack(WidgetTester tester) async {
-    // Matched as PopScope<dynamic>, not PopScope<Object?>: the shell's own
-    // type argument comes from inference, and a finder that names the wrong
-    // one finds nothing while the widget sits in the tree.
-    final finder = find.byWidgetPredicate((w) => w is PopScope<dynamic>);
-    final shell = tester.widget<PopScope<dynamic>>(finder.first);
-    shell.onPopInvokedWithResult?.call(false, null);
-    await tester.pump(const Duration(milliseconds: 400));
-  }
-
-  testWidgets('back from another tab returns home and never exits',
-      (tester) async {
-    await pumpApp(tester);
-    debugPrint('back_guard: app pumped');
-    final exits = watchExit(tester);
-    await tester.tap(find.byIcon(Icons.timer_outlined).first);
-    debugPrint('back_guard: tab tapped');
-    await tester.pump(const Duration(milliseconds: 400));
-
-    await pressBack(tester);
-
-    expect(exits, isEmpty, reason: 'back on a tab must not close the app');
+    expect(systemCalls.where((c) => c == 'SystemNavigator.pop'), isEmpty,
+        reason: 'the app must not exit on one press');
+    expect(find.text(controller.strings.t('backToExit')), findsOneWidget);
   });
 
-  testWidgets('the first back on home warns and stays, the second leaves',
-      (tester) async {
-    await pumpApp(tester);
-    debugPrint('back_guard: app pumped');
-    final exits = watchExit(tester);
+  testWidgets('second back inside two seconds leaves', (tester) async {
+    final controller = await boot();
+    await tester.pumpWidget(RoidApp(controller: controller));
+    await tester.pumpAndSettle();
 
-    await pressBack(tester);
-    expect(exits, isEmpty, reason: 'the first press must not close the app');
-    expect(find.text('Press back again to exit'), findsOneWidget);
+    await tester.binding.handlePopRoute();
+    await tester.pump(const Duration(milliseconds: 200));
+    await tester.binding.handlePopRoute();
+    await tester.pump();
 
-    await pressBack(tester);
-    expect(exits, isNotEmpty, reason: 'the second press inside 2s must leave');
+    expect(systemCalls, contains('SystemNavigator.pop'));
   });
 
-  test('the shell keeps the guard, the notice and the two-second window', () {
-    final source = File('lib/app.dart').readAsStringSync();
-    expect(source.contains('PopScope'), isTrue,
-        reason: 'the shell lost its PopScope');
-    expect(source.contains('canPop: false'), isTrue,
-        reason: 'the shell lets the route pop itself');
-    expect(source.contains("s.t('backToExit')"), isTrue,
-        reason: 'the first press no longer explains itself');
-    expect(source.contains('Duration(seconds: 2)'), isTrue,
-        reason: 'the two-second window is gone');
+  testWidgets('back from another tab returns home first', (tester) async {
+    final controller = await boot();
+    await tester.pumpWidget(RoidApp(controller: controller));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text(controller.strings.t('tabSettings')));
+    await tester.pumpAndSettle();
+    expect(find.text(controller.strings.t('settingsTitle')), findsWidgets);
+
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+
+    expect(systemCalls.where((c) => c == 'SystemNavigator.pop'), isEmpty,
+        reason: 'a tab is not an exit');
+    expect(find.text(controller.strings.t('backToExit')), findsNothing);
+    expect(find.text(controller.strings.t('homeTitle')), findsWidgets);
   });
 }

@@ -495,7 +495,7 @@ class _ReviewTile extends StatelessWidget {
         collapsedShape: const Border(),
         leading: Icon(
           skipped
-              ? Icons.remove_circle_outline
+              ? Icons.radio_button_unchecked
               : (right ? Icons.check_circle : Icons.cancel),
           color: skipped ? p.inkSoft : (right ? p.accent : p.primary),
           size: 20,
