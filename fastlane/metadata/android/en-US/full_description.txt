@@ -1,19 +1,41 @@
-Prepare for your journeyman plumber exam with original, code-based practice questions covering both the International Plumbing Code (IPC) and the Uniform Plumbing Code (UPC).
+Air fryer recipes with the two numbers that decide dinner: how hot and how long. Every recipe here opens with a temperature and a time range written for a one-layer basket, and every one of them has written steps, real ingredients and the one tip that stops the usual mistake.
 
-Practice by topic
-Original questions with explanations and code citations on IPC essentials (traps, vents, cleanouts, backflow, permits), UPC essentials (venting rules and fixture units for western states), drainage-waste-vent sizing with DFU tables, water supply and distribution with WSFU sizing and pressure rules, gas piping sizing and safety, and trade math with jobsite practice.
+The Times tab is the part people come back for. It is a chart of 60 foods with a temperature, a time range and whether the food needs shaking halfway, from frozen french fries and chicken wings to salmon, halloumi and a whole small chicken. Search it, or filter by category, before you open a single recipe. It works offline, it is free, and it does not ask you to sign in.
 
-Mock exams
-Full mocks mix all topics like the real journeyman plumbing exam, including sizing and calculation questions. Answers stay hidden until the end, then you review every miss. You can also run a timed exam on a single topic.
+WHAT IS INSIDE
 
-Mistake review
-Missed questions return until you answer them correctly twice. Bookmark questions, search the whole bank, set a daily goal and track accuracy by topic. Your progress stays on your device and no account is needed.
+- 64 air fryer recipes across chicken, beef and lamb, fish and seafood, vegetables, potatoes, breakfast, snacks and desserts, in English and Arabic.
+- Cooking mode: one step per screen, large type, and a timer on the step that needs one, so you are not scrolling a page with wet hands.
+- The times and temperatures chart: 60 foods, raw, frozen and bakery, each with a range rather than one number.
+- An oven-to-air-fryer converter: it drops the oven temperature by 20 °C and the time by about 20 percent, and shows you both.
+- Celsius and Fahrenheit, switchable, with the same number behind both.
+- A shopping list that collects the ingredients of any recipe you open, with a tick per line and a share button.
+- Guides that answer the questions the reviews of other apps are full of: why it came out soggy, why the outside burnt while the middle stayed raw, how much oil it really needs, when to preheat, when to use baking paper, and how to cook from frozen.
+- Everything is stored on your phone. No account, no sign-in, no sync, no analytics.
 
-Languages
-App screens are in English and Arabic (Arabic is not native-reviewed). Questions stay in English.
+FREE AND PRO
 
-Free and Pro
-Core practice and one mock exam a day are free with ads. A monthly or yearly subscription unlocks unlimited mocks and supports ongoing development; it renews automatically at the price shown in the store until you cancel it in your store account. A one-time lifetime purchase is also available.
+35 percent of the recipes are free, and the whole times chart, the converter, the guides and the shopping list are free with them. Pro opens the rest of the library and removes every ad. Pro is sold as a monthly subscription, a yearly subscription, or a one-time lifetime unlock, and the price you see is the price the store charges, in your own currency.
 
-Please note
-All questions are original and are not official exam questions. Code editions and exam formats differ by state: verify against the edition adopted by your jurisdiction and your licensing board. The app does not predict your score. Plumber Exam Prep is independent and is not affiliated with ICC, IAPMO, any licensing board or any testing agency. Questions are in English, like the real exam; the app screens are in English, Spanish and Arabic.
+Subscriptions renew automatically unless you cancel at least 24 hours before the period ends, and you can manage or cancel them in your store account at any time. The lifetime option is a single payment and never renews.
+
+HONEST ABOUT WHAT THIS IS
+
+Every temperature and time here is a starting point for a one-layer basket, not a promise about your machine: baskets differ, wattage differs, and the size you cut something changes everything. Where your air fryer's own manual gives a number for a food, follow the manual. The food-safety temperatures follow the safe minimum internal temperatures published by the US Food and Drug Administration and the UK Food Standards Agency, with the official link inside the app.
+
+This app is independent. It is not affiliated with, endorsed by or sponsored by any air fryer manufacturer, and it gives no medical advice.
+
+THREE STEPS TO USE IT
+
+Search the food in the Times tab, set the temperature and the time, and open a recipe if you want the full steps. If the food is frozen, start at the top of the range and add two minutes: most packet instructions are written for a bigger basket than yours.
+
+WHO IT IS FOR
+
+For someone who has just bought an air fryer and needs numbers to start from instead of guesses, and for someone who cooks in Arabic and wants a clear Arabic interface with Latin digits and no odd translations.
+
+WHAT WE DO NOT PROMISE
+
+We do not promise a library of thousands of recipes: 64 written with care, a times chart wider than most apps carry, and guides that explain the mistakes. That is what we cover, and we say so plainly.
+
+Terms of Use: https://roidnet.com/links/app-terms.html
+Privacy Policy: https://roidnet.com/links/app-privacy.html

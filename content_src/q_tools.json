@@ -1,0 +1,322 @@
+[
+ {
+  "id": "tools-01",
+  "section": "tools",
+  "answer": 2,
+  "source": "IPC 2021 Section 605 (installation of pipe); tool maker's instructions",
+  "en": {
+   "q": "Which tool cuts copper tube square and leaves a clean end ready for soldering?",
+   "choices": ["A hacksaw with a fine blade", "An angle grinder with a cut-off wheel", "A wheel-type tubing cutter", "A reciprocating saw with a wood blade"],
+   "why": "A wheel cutter rolls a square cut with no blade wander, which is what a soldered joint needs. A hacksaw can work but the cut must then be squared and reamed; an abrasive wheel leaves grit inside the tube."
+  },
+  "ar": {
+   "q": "أي أداة تقطع أنبوب النحاس بزاوية قائمة وتترك طرفًا نظيفًا صالحًا للحام؟",
+   "choices": ["منشار حديد بشفرة ناعمة", "جلاخة زاوية بقرص قطع", "قاطع أنابيب بعجلة", "منشار ترددي بشفرة خشب"],
+   "why": "القاطع ذو العجلة يلفّ قطعًا مستقيمًا بلا انحراف، وهذا ما يحتاجه الوصل الملحوم. المنشار يصلح لكن القطع يجب أن يُعدّل ويُنظّف بعده، والقرص الكاشط يترك حبيبات داخل الأنبوب."
+  }
+ },
+ {
+  "id": "tools-02",
+  "section": "tools",
+  "answer": 1,
+  "source": "IPC 2021 Section 605.6 (burred ends); copper tube handbook",
+  "en": {
+   "q": "Why is the inside of a cut copper tube reamed before it is joined?",
+   "choices": ["To make the tube lighter", "To remove the burr that would disturb flow and wear the wall", "To widen the tube so the fitting slides on", "To clean the outside of the tube"],
+   "why": "The burr left by the cutter narrows the bore, sets up turbulence and can break off into the line. Reaming restores the full bore; it is not a way to enlarge a tube."
+  },
+  "ar": {
+   "q": "لماذا يُنظّف داخل أنبوب النحاس المقطوع قبل وصله؟",
+   "choices": ["لجعله أخف وزنًا", "لإزالة النتوء الذي يعكّر الجريان ويُتلف الجدار", "لتوسيع الأنبوب ليدخل فيه الوصل", "لتنظيف خارج الأنبوب"],
+   "why": "النتوء الذي يتركه القاطع يضيّق المقطع ويُحدث اضطرابًا في الجريان وقد ينفصل داخل الخط. التنظيف يعيد المقطع كاملًا، وهو ليس طريقة لتكبير الأنبوب."
+  }
+ },
+ {
+  "id": "tools-03",
+  "section": "tools",
+  "answer": 3,
+  "source": "Trade practice; pipe wrench maker's instructions",
+  "en": {
+   "q": "How should a pipe wrench be used on a fitting?",
+   "choices": ["Push the handle away from you", "Use two wrenches on the same fitting in the same direction", "Strike the handle with a hammer to break the joint loose", "Pull the handle toward you, with the jaws biting in the direction of the pull"],
+   "why": "A pipe wrench bites when it is pulled. Pushing can make the jaws slip and round the fitting, and two wrenches on one fitting in the same direction strain the joint instead of breaking it."
+  },
+  "ar": {
+   "q": "كيف يُستخدم مفتاح الأنابيب على الوصلة؟",
+   "choices": ["تدفع المقبض بعيدًا عنك", "تستخدم مفتاحين على الوصلة نفسها في الاتجاه نفسه", "تضرب المقبض بمطرقة لتفكيك الوصلة", "تسحب المقبض نحوك، فت عضّتها في اتجاه السحب"],
+   "why": "مفتاح الأنابيب يعضّ عند السحب. الدفع قد يجعل الفكّين ينزلقان فيدور رأس الوصلة، ومفتاحان على وصلة واحدة في الاتجاه نفسه يجهدانها بدل أن يفكّاها."
+  }
+ },
+ {
+  "id": "tools-04",
+  "section": "tools",
+  "answer": 0,
+  "source": "Trade practice; fixture manufacturer's instructions",
+  "en": {
+   "q": "Which tool reaches the supply nuts behind a close-coupled lavatory bowl?",
+   "choices": ["A basin wrench", "An adjustable wrench", "A pipe wrench", "A torque wrench"],
+   "why": "The basin wrench has a long shank and a pivoting jaw so the nut can be turned from below, where a normal wrench cannot swing. It also lets you tighten without over-straining the china."
+  },
+  "ar": {
+   "q": "أي أداة تصل إلى صواميل التغذية خلف حوض مغسلة ملتصق بالجدار؟",
+   "choices": ["مفتاح الحوض (باسن رنش)", "مفتاح إنجليزي قابل للتعديل", "مفتاح أنابيب", "مفتاح عزم"],
+   "why": "مفتاح الحوض له ذراع طويل وفكّ دوّار فيُدار الصامول من الأسفل حيث لا يستطيع المفتاح العادي الدوران، ويمنعك من إجهاد الخزف بالشد الزائد."
+  }
+ },
+ {
+  "id": "tools-05",
+  "section": "tools",
+  "answer": 2,
+  "source": "Trade practice; drain cleaning equipment instructions",
+  "en": {
+   "q": "What is a closet auger for?",
+   "choices": ["Clearing a main sewer line from a manhole", "Cutting roots out of a cast iron stack", "Clearing a blockage close to the bowl of a water closet", "Measuring the slope of a drain line"],
+   "why": "A closet auger is short, has a protective sleeve and a drop head, so it clears the trap and the first metres without scratching the china. A main line needs a machine snake or a jetter."
+  },
+  "ar": {
+   "q": "ما وظيفة مسحار المرحاض (كلوزيت أوغر)؟",
+   "choices": ["تسليك خط الصرف الرئيسي من المطفحة", "قطع الجذور من عمود حديد الزهر", "تسليك انسداد قريب من قاعدة المرحاض", "قياس ميل خط الصرف"],
+   "why": "مسحار المرحاض قصير وله غلاف واقٍ ورأس مرن، فيسلك المصيدة والأمتار الأولى بلا خدش الخزف. الخط الرئيسي يحتاج ماكينة تسليك أو ضخ ماء عالي الضغط."
+  }
+ },
+ {
+  "id": "tools-06",
+  "section": "tools",
+  "answer": 1,
+  "source": "IFGC 2021 Section 406 (testing); trade practice",
+  "en": {
+   "q": "How is a gas piping joint checked for leaks after assembly?",
+   "choices": ["With a lit match along the joint", "With a soap and water solution, or an approved electronic leak detector", "By listening with a stethoscope", "By pressurising with oxygen and watching the gauge"],
+   "why": "A soap solution bubbles at a leak and an approved detector senses gas, both without an ignition source. A flame is never used, and oxygen must never be put into a fuel gas line."
+  },
+  "ar": {
+   "q": "كيف يُفحص وصل الغاز بحثًا عن تسريب بعد التركيب؟",
+   "choices": ["بعود ثقاب مشتعل على طول الوصل", "بمحلول صابون وماء أو كاشف تسريب إلكتروني معتمد", "بالسماع بسماعة طبية", "بملء الخط بالأكسجين ومراقبة المقياس"],
+   "why": "محلول الصابون يُظهر فقاعات عند التسريب، والكاشف المعتمد يحسّ بالغاز، وكلاهما بلا مصدر إشعال. اللهب ممنوع تمامًا، والأكسجين لا يُدخل أبدًا في خط غاز وقود."
+  }
+ },
+ {
+  "id": "tools-07",
+  "section": "tools",
+  "answer": 3,
+  "source": "Trade practice; soldering and brazing instructions",
+  "en": {
+   "q": "What flame setting is used to solder a copper joint?",
+   "choices": ["A large roaring flame with a long yellow tip", "A pure oxidising flame with a short bright cone", "The torch tip buried in the fitting", "A soft blue flame, with the inner cone just touching the tube"],
+   "why": "Copper is soldered, not melted: a soft flame heats the tube evenly so the solder draws into the joint. A roaring or oxidising flame overheats the tube and burns the flux."
+  },
+  "ar": {
+   "q": "ما ضبط اللهب المستخدم للحام النحاس بالنحاس الأصفر (سولدر)؟",
+   "choices": ["لهب كبير هادر بطرف أصفر طويل", "لهب مؤكسد صافٍ بمخروط ساطع قصير", "إدخال رأس الشعلة داخل الوصلة", "لهب أزرق هادئ، مع لمس المخروط الداخلي للأنبوب"],
+   "why": "النحاس يُلحم ولا يُصهر: اللهب الهادئ يسخّن الأنبوب بانتظام فيسحب السولدر إلى داخل الوصل. اللهب الهادر أو المؤكسد يفرط في تسخين الأنبوب ويحرق مادة اللحام."
+  }
+ },
+ {
+  "id": "tools-08",
+  "section": "tools",
+  "answer": 0,
+  "source": "Manufacturer's instructions for the PEX system in use; IPC 2021 Section 605",
+  "en": {
+   "q": "A crimp-ring PEX system is being installed. What decides which crimp tool is used?",
+   "choices": ["The tool the manufacturer of the fitting and ring specifies, with its own go/no-go gauge", "Any crimp tool that closes fully", "The largest tool that fits in the space", "Whichever tool the supplier has in stock"],
+   "why": "PEX systems are not interchangeable. Each maker specifies its own ring, tool and gauge, and the gauge check is what proves the joint. Mixing brands is how a joint that looks closed leaks behind a wall."
+  },
+  "ar": {
+   "q": "يُركَّب نظام PEX بحلقات عصر. ما الذي يحدد أداة العصر المستخدمة؟",
+   "choices": ["ما تحدده جهة تصنيع الوصلة والحلقة، مع مقياس الفحص الخاص بها", "أي أداة عصر تُغلق بالكامل", "أكبر أداة تدخل في المكان", "الأداة المتوفرة عند المورّد"],
+   "why": "أنظمة PEX لا تُستبدل ببعضها. كل صانع يحدد حلقته وأداته ومقياسه، وفحص المقياس هو ما يثبت صحة الوصل. خلط الماركات هو سبب تسريب وصل يبدو مغلقًا خلف الجدار."
+  }
+ },
+ {
+  "id": "tools-09",
+  "section": "tools",
+  "answer": 2,
+  "source": "Trade practice; PVC manufacturer's instructions",
+  "en": {
+   "q": "What is done to the end of a cut PVC pipe before it is solvent-welded into a socket?",
+   "choices": ["It is heated until soft", "It is threaded", "It is chamfered and the burr removed, then cleaned with primer", "It is sanded round and left dry"],
+   "why": "A chamfer lets the pipe enter the socket without wiping the cement off, and the burr is removed so it cannot hold the pipe short. Primer cleans and softens the surface the cement bonds to."
+  },
+  "ar": {
+   "q": "ماذا يُعمل لطرف أنبوب PVC المقطوع قبل لحامه بالمذيب داخل الجلبة؟",
+   "choices": ["يُسخَّن حتى يلين", "يُسنَّن (يُقصّ له سنّ)", "يُشطَّف وتُزال النتوءات ثم يُنظَّف بالبرايمر", "يُصنفر بشكل دائري ويُترك جافًا"],
+   "why": "الشطف يُدخل الأنبوب في الجلبة بلا مسح اللاصق، وإزالة النتوء تمنع أن يقف الأنبوب قبل نهايته. البرايمر ينظّف السطح ويطرّيه ليتشبّك اللاصق."
+  }
+ },
+ {
+  "id": "tools-10",
+  "section": "tools",
+  "answer": 1,
+  "source": "Trade practice; cast iron pipe cutting tools",
+  "en": {
+   "q": "Which tool cuts a service-weight cast iron soil pipe in a trench without a power source?",
+   "choices": ["A tubing cutter", "A snap cutter (soil pipe cutter)", "A hacksaw with a bi-metal blade", "A hole saw"],
+   "why": "A snap cutter scores the pipe all round and a wedge breaks it on the score, which is fast and square in a trench. A tubing cutter is for copper, and a hole saw is for making an opening, not cutting a pipe to length."
+  },
+  "ar": {
+   "q": "أي أداة تقطع أنبوب صرف من حديد الزهر خفيف الوزن داخل الخندق بلا مصدر طاقة؟",
+   "choices": ["قاطع أنابيب بعجلة", "قاطع كسري (سناب كتر) لأنابيب الصرف", "منشار حديد بشفرة مزدوجة المعدن", "منشار دائري (هول سо)"],
+   "why": "القاطع الكسري يحزّ الأنبوب من كل الجهات ثم يكسرها إسفين على الحزّ، وهو سريع ومستقيم داخل الخندق. قاطع العجلة للنحاس، والمنشار الدائري لعمل فتحة لا لقطع أنبوب بطوله."
+  }
+ },
+ {
+  "id": "tools-11",
+  "section": "tools",
+  "answer": 3,
+  "source": "IFGC 2021 Section 411 (connectors); manufacturer's instructions",
+  "en": {
+   "q": "A flexible gas connector is being fitted to a range. What is the correct way to tighten it?",
+   "choices": ["As tight as a pipe wrench will take it", "Hand tight only, with no sealant", "With thread tape on the flare seat", "To the torque the connector maker specifies, using two wrenches so the connector is not twisted"],
+   "why": "A connector has a rated torque and a flare or gasket seat that sealant must not touch. Two wrenches hold the body still, because twisting the connector is what cracks it."
+  },
+  "ar": {
+   "q": "يُركَّب وصلة غاز مرنة لطباخ. ما الطريقة الصحيحة لشدّها؟",
+   "choices": ["بأقصى قوة يتحملها مفتاح الأنابيب", "باليد فقط وبلا مادة عازلة", "بشريط سنّ على مقعد التفليج", "إلى العزم الذي تحدده جهة التصنيع، بمفتاحين حتى لا تلتوي الوصلة"],
+   "why": "للوصلة عزم محدد ومقعد تفليج أو حشوة لا تلمسها المواد العازلة. المفتاحان يثبّتان الجسم، لأن ليّ الوصلة هو ما يشقّقها."
+  }
+ },
+ {
+  "id": "tools-12",
+  "section": "tools",
+  "answer": 0,
+  "source": "IFGC 2021 Section 406; trade practice",
+  "en": {
+   "q": "What does a manometer measure on a gas installation?",
+   "choices": ["Gas pressure, in inches of water column", "Gas volume in cubic feet per minute", "The temperature of the flue gases", "The length of the piping run"],
+   "why": "Gas pressure is measured in inches of water column with a manometer, and the same instrument proves a line holds pressure during the test. Volume and flue temperature need different instruments."
+  },
+  "ar": {
+   "q": "ماذا يقيس مقياس الضغط (مانومتر) في تركيب الغاز؟",
+   "choices": ["ضغط الغاز بوحدة بوصة عمود ماء", "حجم الغاز بالقدم المكعب في الدقيقة", "درجة حرارة غازات المداخن", "طول مسار المواسير"],
+   "why": "ضغط الغاز يُقاس ببوصة عمود الماء بالمانومتر، والأداة نفسها تُثبت ثبات الضغط أثناء الاختبار. الحجم وحرارة المداخن يحتاجان أدوات أخرى."
+  }
+ },
+ {
+  "id": "tools-13",
+  "section": "tools",
+  "answer": 2,
+  "source": "Trade practice; press tool manufacturer's calibration requirements",
+  "en": {
+   "q": "What must be true before a press tool is used on a potable water line?",
+   "choices": ["The jaws may be any size that fits the fitting", "The tool may be used without its battery check", "The jaws are the maker's own for that fitting, and the tool is within its calibration interval", "The fitting is lubricated with oil first"],
+   "why": "A press joint is made by the tool, not by the installer's eye, so the jaw has to match the fitting system and the tool has to be calibrated and logged. A wrong jaw or a tired tool makes a joint that passes a glance and fails a pressure test."
+  },
+  "ar": {
+   "q": "ما الذي يجب أن يتحقق قبل استخدام أداة العصر (برس تول) على خط مياه شرب؟",
+   "choices": ["أن يكون الفكّان بأي مقاس يدخل في الوصلة", "أن تُستخدم الأداة بلا فحص بطاريتها", "أن يكون الفكّان من صنع الجهة نفسها لهذه الوصلة، وأن تكون الأداة داخل فترة معايرتها", "أن تُزيّت الوصلة قبل العصر"],
+   "why": "وصل العصر تصنعه الأداة لا عين المركّب، لذلك يجب أن يطابق الفكّان نظام الوصلة وأن تكون الأداة معايَرة ومسجَّلة. الفكّ الخاطئ أو الأداة المستهلكة تصنع وصلًا يبدو سليمًا ويفشل في اختبار الضغط."
+  }
+ },
+ {
+  "id": "tools-14",
+  "section": "tools",
+  "answer": 1,
+  "source": "Trade practice; IPC 2021 Section 305 (support and slope)",
+  "en": {
+   "q": "A 2 foot level is used to check the slope of a drain line. How much packing under one end gives a quarter inch per foot?",
+   "choices": ["1/4 inch", "1/2 inch", "1 inch", "2 inches"],
+   "why": "A quarter inch per foot over a 2 foot level is a half inch of fall across the level's length, so the packing is 1/2 inch. Reading the fall over the whole length of the level is the mistake that halves or doubles a slope."
+  },
+  "ar": {
+   "q": "يُستخدم ميزان بطول قدمين لفحص ميل خط صرف. كم يجب أن تكون الحشوة تحت أحد طرفيه ليعطي ربع بوصة لكل قدم؟",
+   "choices": ["ربع بوصة", "نصف بوصة", "بوصة واحدة", "بوصتان"],
+   "why": "ربع بوصة لكل قدم على ميزان بطول قدمين يعني نصف بوصة هبوطًا على طول الميزان، فالحشوة نصف بوصة. قراءة الهبوط على طول الميزان كأنه قدم واحدة هي الخطأ الذي يضاعف الميل أو ينصّفه."
+  }
+ },
+ {
+  "id": "tools-15",
+  "section": "tools",
+  "answer": 3,
+  "source": "Trade practice; pipe extraction tools",
+  "en": {
+   "q": "A galvanised nipple has broken off flush inside a cast iron fitting. Which tool is made for removing it?",
+   "choices": ["A spud wrench", "A strap wrench", "A basin wrench", "An internal pipe wrench or a nipple extractor"],
+   "why": "An internal wrench grips the inside wall of the remaining nipple and turns it out. A strap or basin wrench needs an outside surface to grip, and a spud wrench is for aligning bolt holes."
+  },
+  "ar": {
+   "q": "انكسر نبل مجلفن ملامسًا للسطح داخل وصلة حديد زهر. أي أداة صُنعت لإخراجه؟",
+   "choices": ["مفتاح سبَد (سباد رنش)", "مفتاح شريطي", "مفتاح حوض", "مفتاح أنابيب داخلي أو مستخرج نبل"],
+   "why": "المفتاح الداخلي يعضّ الجدار الداخلي لما بقي من النبل ويلفه للخارج. المفتاح الشريطي ومفتاح الحوض يحتاجان سطحًا خارجيًا، والسباد يستخدم لمحاذاة فتحات البراغي."
+  }
+ },
+ {
+  "id": "tools-16",
+  "section": "tools",
+  "answer": 0,
+  "source": "OSHA 1910.146 (permit-required confined spaces); trade practice",
+  "en": {
+   "q": "Before a plumber enters a sewer manhole, which instrument comes first?",
+   "choices": ["A calibrated multi-gas meter, read before entry and kept running", "A torch to look down the hole", "A pressure gauge on the water line", "A moisture meter"],
+   "why": "A manhole can hold hydrogen sulphide, methane or a lack of oxygen, and none of them can be seen or smelled reliably. A calibrated four-gas meter is read before entry and stays with the person inside."
+  },
+  "ar": {
+   "q": "قبل دخول سباك إلى مطفحة صرف، أي جهاز يأتي أولًا؟",
+   "choices": ["جهاز قياس غازات متعدد ومعاير، يُقرأ قبل الدخول ويبقى يعمل", "شعلة للنظر في الفتحة", "مقياس ضغط على خط المياه", "مقياس رطوبة"],
+   "why": "المطفحة قد تحمل كبريتيد الهيدروجين أو الميثان أو نقص أكسجين، ولا شيء منها يُرى أو يُشم بثقة. جهاز الغازات الرباعي المعاير يُقرأ قبل الدخول ويبقى مع الشخص في الداخل."
+  }
+ },
+ {
+  "id": "tools-17",
+  "section": "tools",
+  "answer": 2,
+  "source": "Trade practice; leak detection equipment",
+  "en": {
+   "q": "A water line under a slab is losing pressure and no water shows at the surface. Which tool is used to find the leak point?",
+   "choices": ["A metal detector", "A moisture meter only", "A listening device (geophone) or a correlator, after the line is isolated and pressurised", "A drain camera pushed through the water line"],
+   "why": "An isolated, pressurised line makes the leak audible, and a geophone or correlator pinpoints it from the surface. A drain camera needs an open pipe end and is made for drains, not pressurised supply lines."
+  },
+  "ar": {
+   "q": "خط مياه تحت البلاطة يفقد الضغط ولا يظهر ماء على السطح. أي أداة تُستخدم لتحديد مكان التسريب؟",
+   "choices": ["كاشف معادن", "مقياس رطوبة فقط", "جهاز استماع (جيوفون) أو جهاز ارتباط بعد عزل الخط وضغطه", "كاميرا صرف تُدفع في خط المياه"],
+   "why": "الخط المعزول المضغوط يجعل التسريب مسموعًا، وجهاز الاستماع أو الارتباط يحدد مكانه من السطح. كاميرا الصرف تحتاج طرف أنبوب مفتوحًا وهي مصنوعة للصرف لا لخطوط التغذية المضغوطة."
+  }
+ },
+ {
+  "id": "tools-18",
+  "section": "tools",
+  "answer": 1,
+  "source": "Trade practice; drain cleaning equipment instructions",
+  "en": {
+   "q": "After a drain has been opened with a snake, when is a water jetter the right next tool?",
+   "choices": ["Always, because a jetter replaces a snake", "When the line is open but still fouled with grease, scale or roots, and the pipe can take the pressure", "When the pipe is old cast iron with a crack", "When the blockage is a solid object in the trap"],
+   "why": "A snake opens a path; a jetter scours the wall. It is used when the line is already flowing and the pipe is sound, because high pressure on a cracked or fragile pipe can destroy it."
+  },
+  "ar": {
+   "q": "بعد فتح خط صرف بمسحار، متى يكون ضخ الماء عالي الضغط (جيتر) الأداة التالية الصحيحة؟",
+   "choices": ["دائمًا، لأن الجيتر يغني عن المسحار", "عندما يكون الخط مفتوحًا لكنه ما زال ملوثًا بالشحم أو التكلس أو الجذور، ويحتمل الأنبوب الضغط", "عندما يكون الأنبوب حديد زهر قديمًا ومشقوقًا", "عندما يكون الانسداد جسمًا صلبًا في المصيدة"],
+   "why": "المسحار يفتح مسارًا، والجيتر ينظّف الجدار. يُستخدم بعد أن يصبح الجريان عائدًا والأنبوب سليمًا، لأن الضغط العالي على أنبوب مشقوق أو هشّ قد يدمّره."
+  }
+ },
+ {
+  "id": "tools-19",
+  "section": "tools",
+  "answer": 3,
+  "source": "Trade practice; press-fit and grooved system instructions",
+  "en": {
+   "q": "A grooved coupling is being fitted to a steel water main. What proves the joint is assembled correctly?",
+   "choices": ["The coupling looks straight by eye", "The bolts are finger tight", "The pipe ends touch inside the coupling", "The coupling is centred with both pipe ends fully in it, and the gauge or the maker's mark shows the grooves match the coupling"],
+   "why": "A grooved joint holds because the coupling's key seats in both grooves. Centring and a gauge check show both ends are seated; a joint that is only eyeballed can blow off under pressure."
+  },
+  "ar": {
+   "q": "يُركَّب وصل مجلّز (جروفد) على خط مياه من الصلب. ما الذي يثبت أن الوصل مركّب بشكل صحيح؟",
+   "choices": ["أن يبدو الوصل مستقيمًا بالعين", "أن تكون البراغي مشدودة بالأصابع", "أن يتلامس طرفا الأنبوب داخل الوصل", "أن يكون الوصل في الوسط وطرفا الأنبوب داخلاه بالكامل، وأن يُظهر المقياس أو علامة الصانع تطابق الحلزون مع الوصل"],
+   "why": "الوصل المجلّز يثبت لأن مفتاحه يستقر في حلزونَي الطرفين. التوسيط وفحص المقياس يُثبتان استقرار الطرفين، والوصل الذي يُفحص بالعين قد يُقذف بالضغط."
+  }
+ },
+ {
+  "id": "tools-20",
+  "section": "tools",
+  "answer": 0,
+  "source": "Trade practice; IPC 2021 Section 312 (tests)",
+  "en": {
+   "q": "What is a hydrostatic test pump used for on a new water system?",
+   "choices": ["Filling the system with water and raising it to the test pressure on the gauge", "Flushing the system with air", "Measuring the flow at the last fixture", "Draining the system after the inspection"],
+   "why": "The pump fills and pressurises the system so the gauge can be watched for a drop over the test period. Air is not used to prove a water system's joints, and a pump does not measure flow."
+  },
+  "ar": {
+   "q": "فيمَ تُستخدم مضخة الاختبار الهيدروستاتيكي في نظام مياه جديد؟",
+   "choices": ["ملء النظام بالماء ورفعه إلى ضغط الاختبار على المقياس", "غسل النظام بالهواء", "قياس التصريف عند آخر قطعة صحية", "تفريغ النظام بعد التفتيش"],
+   "why": "المضخة تملأ النظام وتضغطه حتى يُراقب المقياس بحثًا عن هبوط خلال مدة الاختبار. الهواء لا يُستخدم لإثبات وصلات نظام مياه، والمضخة لا تقيس التصريف."
+  }
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "id": "water-01",
+  "section": "water",
+  "answer": 2,
+  "source": "IPC 2021 Table 604.5 (water pipe sizing); trade practice",
+  "en": {
+   "q": "Water supply pipe is sized from what?",
+   "choices": ["The building's height only", "The number of taps only", "The water supply fixture units it serves and the pressure available", "The diameter of the water main in the street"],
+   "why": "Sizing starts from the fixture units, then the length of the run and the pressure available decide the size that keeps pressure at the farthest fixture. Height alone ignores friction in the pipe."
+  },
+  "ar": {
+   "q": "على أي أساس يُحدَّد مقاس أنبوب تغذية المياه؟",
+   "choices": ["ارتفاع المبنى فقط", "عدد الصنابير فقط", "وحدات تغذية المياه التي يخدمها والضغط المتوفر", "قطر الخط الرئيسي في الشارع"],
+   "why": "التحديد يبدأ من وحدات التغذية، ثم يحدد طول المسار والضغط المتوفر المقاس الذي يحفظ الضغط عند أبعد قطعة. الارتفاع وحده يتجاهل الاحتكاك في الأنبوب."
+  }
+ },
+ {
+  "id": "water-02",
+  "section": "water",
+  "answer": 1,
+  "source": "IPC 2021 Section 604.9 (pressure); trade practice",
+  "en": {
+   "q": "What is the usual minimum residual pressure wanted at a fixture for it to work properly?",
+   "choices": ["About 1 psi", "About 8 psi at the fixture, more for flush valves", "About 60 psi at every fixture", "Pressure does not matter as long as water flows"],
+   "why": "Fixtures are listed to work at a minimum pressure, around 8 psi for most, and flush valves need more. Below that a tap dribbles and a flush valve does not reset."
+  },
+  "ar": {
+   "q": "ما أقل ضغط متبقٍّ مطلوب عادة عند القطعة الصحية لتعمل بشكل صحيح؟",
+   "choices": ["نحو 1 psi", "نحو 8 psi عند القطعة، وأكثر لصمامات الطرد", "نحو 60 psi عند كل قطعة", "الضغط لا يهم ما دام الماء يجري"],
+   "why": "القطع الصحية معتمدة للعمل عند ضغط أدنى، نحو 8 psi لمعظمها، وصمامات الطرد تحتاج أكثر. تحت ذلك يرشح الصنبور ولا يعود صمام الطرد إلى وضعه."
+  }
+ },
+ {
+  "id": "water-03",
+  "section": "water",
+  "answer": 3,
+  "source": "IPC 2021 Section 608 (backflow prevention)",
+  "en": {
+   "q": "What is a cross connection?",
+   "choices": ["Two pipes that cross in a drawing", "A pipe that changes size", "A joint with two fittings", "Any arrangement where used water or another liquid can be drawn back into the drinking water"],
+   "why": "A cross connection is any actual or potential link between the potable supply and something that could contaminate it. A hose left in a bucket of soap is a cross connection as surely as a pipe."
+  },
+  "ar": {
+   "q": "ما الوصلة المتقاطعة (كرَوس كونكشن)؟",
+   "choices": ["أنبوبان يتقاطعان في المخطط", "أنبوب يتغير مقاسه", "وصل بقطعتين", "أي ترتيب يمكن أن يُسحب فيه ماء مستعمل أو سائل آخر إلى مياه الشرب"],
+   "why": "الوصلة المتقاطعة أي ارتباط فعلي أو محتمل بين مياه الشرب وشيء قد يلوّثها. خرطوم متروك في دلو صابون وصلة متقاطعة كالأنبوب تمامًا."
+  }
+ },
+ {
+  "id": "water-04",
+  "section": "water",
+  "answer": 0,
+  "source": "IPC 2021 Section 608.3 (backflow devices); trade practice",
+  "en": {
+   "q": "A boiler chemical feed line is connected to the domestic water. What protects the water?",
+   "choices": ["A reduced pressure zone assembly, tested every year", "A single check valve", "A vacuum breaker on a hose bibb", "A strainer"],
+   "why": "Chemicals are a high hazard, so the protection is an RPZ assembly with test cocks, tested annually by a certified tester. A single check valve is not a backflow preventer for a health hazard."
+  },
+  "ar": {
+   "q": "خط تغذية كيماويات لغلاية موصول بمياه الشرب. ما الذي يحمي الماء؟",
+   "choices": ["منظومة منطقة ضغط منخفض (RPZ) تُختبر كل سنة", "صمام عدم رجوع واحد", "كاسر تفريغ على صنبور خرطوم", "مصفاة"],
+   "why": "الكيماويات خطر عالٍ، فالحماية منظومة RPZ بصنابير اختبار، تُختبر سنويًا بيد فاحص معتمد. صمام عدم رجوع واحد ليس مانع رجوع لخطر صحي."
+  }
+ },
+ {
+  "id": "water-05",
+  "section": "water",
+  "answer": 2,
+  "source": "IPC 2021 Section 501 (water heaters); manufacturer's instructions",
+  "en": {
+   "q": "What does the temperature and pressure relief valve on a water heater do?",
+   "choices": ["It lets air in when the tank drains", "It turns the burner off", "It opens to release pressure or temperature before the tank fails", "It measures the water level"],
+   "why": "A tank with a failed thermostat can raise pressure past its strength. The T&P valve opens first, which is why its discharge must run to a safe place and why it is never capped or plugged."
+  },
+  "ar": {
+   "q": "ما وظيفة صمام الأمان للحرارة والضغط في سخان الماء؟",
+   "choices": ["يُدخل الهواء عند تفريغ الخزان", "يطفئ الشعلة", "يفتح ليصرّف الضغط أو الحرارة قبل أن يتلف الخزان", "يقيس مستوى الماء"],
+   "why": "خزان بثرموستات معطوب قد يرفع الضغط فوق تحمله. صمام الأمان يفتح أولًا، ولهذا يجب أن يصرّف مخرجه إلى مكان آمن، ولا يُغطى أو يُسد أبدًا."
+  }
+ },
+ {
+  "id": "water-06",
+  "section": "water",
+  "answer": 1,
+  "source": "IPC 2021 Section 504 (water heater installation); manufacturer's instructions",
+  "en": {
+   "q": "Where does the discharge pipe from a T&P valve have to go?",
+   "choices": ["Into the drain pan under the heater", "To a safe place of disposal, with no trap, no reduction in size and no threaded end", "Into the wall behind the heater", "It can end anywhere as long as it is capped"],
+   "why": "The discharge has to run full size to a safe place where nobody is standing, and it must not be trapped, reduced or threaded, because each of those can block it. A pan is for leaks, not for a valve opening."
+  },
+  "ar": {
+   "q": "إلى أين يجب أن يذهب أنبوب تصريف صمام الأمان؟",
+   "choices": ["إلى حوض التجميع تحت السخان", "إلى مكان تصريف آمن، بلا مصيدة وبلا تصغير للمقاس وبلا طرف ملولب", "إلى الجدار خلف السخان", "يمكن أن ينتهي في أي مكان ما دام مغطى"],
+   "why": "التصريف يجب أن يجري بالمقاس الكامل إلى مكان آمن لا يقف فيه أحد، وألا يكون بمصيدة أو مصغّرًا أو ملولبًا، لأن كل واحدة منها قد تسدّه. الحوض للتسريبات لا لفتح الصمام."
+  }
+ },
+ {
+  "id": "water-07",
+  "section": "water",
+  "answer": 3,
+  "source": "IPC 2021 Section 504.6; trade practice",
+  "en": {
+   "q": "A water heater sits in a garage at floor level. What is required around it?",
+   "choices": ["A lid on top", "A second relief valve", "Nothing if the garage is ventilated", "Protection from vehicle impact, and the ignition source raised where the code requires it"],
+   "why": "A garage heater can be hit by a car and its burner can ignite petrol vapour that collects at floor level. The code asks for a barrier and for the ignition source to be elevated."
+  },
+  "ar": {
+   "q": "سخان ماء في مرآب على مستوى الأرضية. ما المطلوب حوله؟",
+   "choices": ["غطاء من الأعلى", "صمام أمان ثانٍ", "لا شيء إذا كان المرآب مهوّى", "حماية من صدم السيارات، ورفع مصدر الإشعال حيث يشترط الكود ذلك"],
+   "why": "سخان المرآب قد تصدمه سيارة، وشعلته قد تُشعل بخار البنزين المتراكم عند الأرضية. الكود يطلب حاجزًا ورفع مصدر الإشعال."
+  }
+ },
+ {
+  "id": "water-08",
+  "section": "water",
+  "answer": 0,
+  "source": "IPC 2021 Section 604.3 (thermal expansion); trade practice",
+  "en": {
+   "q": "A closed water system with a check valve and a backflow preventer is installed. What is added for thermal expansion?",
+   "choices": ["A thermal expansion tank", "A bigger water heater", "A second check valve", "A pressure gauge only"],
+   "why": "Heated water expands, and in a closed system there is nowhere for it to go, so pressure climbs until something gives. An expansion tank gives it somewhere to go."
+  },
+  "ar": {
+   "q": "يُركَّب نظام مياه مغلق فيه صمام عدم رجوع ومانع رجوع. ما الذي يُضاف للتمدد الحراري؟",
+   "choices": ["خزان تمدد حراري", "سخان أكبر", "صمام عدم رجوع ثانٍ", "مقياس ضغط فقط"],
+   "why": "الماء المسخّن يتمدد، وفي نظام مغلق لا مكان له فيرتفع الضغط حتى يتلف شيء. خزان التمدد يمنحه مكانًا."
+  }
+ },
+ {
+  "id": "water-09",
+  "section": "water",
+  "answer": 2,
+  "source": "IPC 2021 Section 413 (floor drains and pans); manufacturer's instructions",
+  "en": {
+   "q": "A water heater is installed above a finished ceiling. What catches a leak?",
+   "choices": ["Nothing; leaks are rare", "A sheet of plastic", "A drain pan piped to a safe place", "A second heater"],
+   "why": "A pan under the heater with a drain to somewhere safe turns a tank failure into a wet pan instead of a ruined ceiling. The pipe from the pan must not be trapped or reduced."
+  },
+  "ar": {
+   "q": "سخان ماء مركّب فوق سقف مشطّب. ما الذي يلتقط التسريب؟",
+   "choices": ["لا شيء؛ التسريبات نادرة", "قطعة بلاستيك", "حوض تجميع يُصرَّف إلى مكان آمن", "سخان ثانٍ"],
+   "why": "حوض تحت السخان بأنبوب تصريف إلى مكان آمن يحوّل تلف الخزان إلى حوض مبلول بدل سقف خرب. وأنبوب الحوض يجب ألا يكون بمصيدة أو مصغّرًا."
+  }
+ },
+ {
+  "id": "water-10",
+  "section": "water",
+  "answer": 1,
+  "source": "IPC 2021 Section 603 (water distribution); trade practice",
+  "en": {
+   "q": "Why is a water line run with a slight rise toward the fixtures where air can collect?",
+   "choices": ["To make it look straight", "So air can be carried to a point where it is released instead of forming a pocket that stops flow", "To increase the pressure", "Because the pipe is heavier at one end"],
+   "why": "Air in a high point becomes a pocket that blocks flow and makes the line noisy. A slight rise with a vent or a draw-off at the top lets the air out."
+  },
+  "ar": {
+   "q": "لماذا يُمدّ خط المياه بصعود خفيف نحو القطع حيث يمكن أن يتجمع الهواء؟",
+   "choices": ["ليبدو مستقيمًا", "ليُحمل الهواء إلى نقطة يُخرج منها بدل أن يصنع جيبًا يوقف الجريان", "لزيادة الضغط", "لأن الأنبوب أثقل من طرف"],
+   "why": "الهواء في أعلى نقطة يصبح جيبًا يسدّ الجريان ويجعل الخط صاخبًا. الصعود الخفيف مع تهوية أو مصرف في القمة يخرج الهواء."
+  }
+ },
+ {
+  "id": "water-11",
+  "section": "water",
+  "answer": 3,
+  "source": "IPC 2021 Section 604.4 (maximum flow); fixture flow rates",
+  "en": {
+   "q": "A shower valve is being replaced. What flow rate is the replacement held to?",
+   "choices": ["Whatever the store sells", "As high as possible", "The flow of the old valve", "The maximum flow the federal and local rules set for a showerhead"],
+   "why": "Showerheads and faucets have a legal maximum flow, and a replacement has to meet it. Fitting a high-flow head is not a plumbing improvement; it is a violation that shows up in an inspection."
+  },
+  "ar": {
+   "q": "يُستبدل خلاط دش. بأي تصريف يجب أن يلتزم البديل؟",
+   "choices": ["ما يبيعه المتجر", "أعلى تصريف ممكن", "تصريف الخلاط القديم", "أقصى تصريف تحدده القواعد الفدرالية والمحلية لرأس الدش"],
+   "why": "رؤوس الدش والصنابير لها حد أقصى قانوني للتصريف، ويجب أن يلتزم به البديل. تركيب رأس عالي التصريف ليس تحسينًا صحيًا بل مخالفة تظهر في التفتيش."
+  }
+ },
+ {
+  "id": "water-12",
+  "section": "water",
+  "answer": 0,
+  "source": "IPC 2021 Section 402 (fixture clearances); manufacturer's instructions",
+  "en": {
+   "q": "A water closet is being set in a new bathroom. What clearance is checked at the sides?",
+   "choices": ["At least 15 inches from the centre line to each side wall or fixture", "6 inches", "There is no rule", "30 inches to the wall on both sides"],
+   "why": "A water closet needs about 15 inches of clear space each side of its centre line, and about 21 inches in front of the bowl, so a person can sit and stand. The dimensions come from the fixture clearances in the code."
+  },
+  "ar": {
+   "q": "يُركَّب مرحاض في حمام جديد. أي خلوص يُفحص على الجانبين؟",
+   "choices": ["15 بوصة على الأقل من المحور إلى كل جدار أو قطعة", "6 بوصات", "لا قاعدة", "30 بوصة إلى الجدار على الجانبين"],
+   "why": "المرحاض يحتاج نحو 15 بوصة خلوصًا على كل جانب من محوره، ونحو 21 بوصة أمام الحوضة، ليتمكن الشخص من الجلوس والوقوف. المقاسات من خلوصات القطع في الكود."
+  }
+ },
+ {
+  "id": "water-13",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade practice; manufacturer's instructions",
+  "en": {
+   "q": "A tap drips from the spout when it is closed. What is the usual cause?",
+   "choices": ["The water pressure is too low", "The supply line is blocked", "A worn washer or cartridge seat", "The drain is slow"],
+   "why": "A drip at a closed tap is the valve's own seal failing: a worn washer, a scored seat or a tired cartridge. Pressure and drains have nothing to do with a drip from the spout."
+  },
+  "ar": {
+   "q": "صنبور يقطر من مخرجه وهو مغلق. ما السبب المعتاد؟",
+   "choices": ["ضغط الماء منخفض جدًا", "خط التغذية مسدود", "جلدة أو مقعد خرطوشة متآكل", "الصرف بطيء"],
+   "why": "القطر من صنبور مغلق هو فشل ختم الصمام نفسه: جلدة متآكلة أو مقعد محزوز أو خرطوشة مستهلكة. الضغط والصرف لا علاقة لهما بقطر المخرج."
+  }
+ },
+ {
+  "id": "water-14",
+  "section": "water",
+  "answer": 1,
+  "source": "IPC 2021 Section 607 (hot water); trade practice",
+  "en": {
+   "q": "How is hot and cold identified at a fixture?",
+   "choices": ["By feel only", "Hot on the left as you face the fixture, cold on the right, with the pipe marked where it is accessible", "Cold on the left and hot on the right", "It does not matter if the tap works"],
+   "why": "The convention is hot left, cold right, and the pipe is marked so the next person does not have to guess. Reversed supplies are a common inspection failure and a scald risk."
+  },
+  "ar": {
+   "q": "كيف يُميَّز الساخن عن البارد عند القطعة الصحية؟",
+   "choices": ["باللمس فقط", "الساخن على اليسار وأنت تواجه القطعة، والبارد على اليمين، مع تعليم الأنبوب حيث يمكن الوصول", "البارد على اليسار والساخن على اليمين", "لا يهم ما دام الصنبور يعمل"],
+   "why": "العرف: الساخن يسارًا والبارد يمينًا، ويُعلَّم الأنبوب حتى لا يخمّن من يأتي بعده. عكس التغذية مخالفة تفتيش شائعة وخطر حروق."
+  }
+ },
+ {
+  "id": "water-15",
+  "section": "water",
+  "answer": 3,
+  "source": "IPC 2021 Section 608.16 (hose bibbs); trade practice",
+  "en": {
+   "q": "A hose bibb is installed on the outside of a house. What does it need?",
+   "choices": ["A screen", "A pressure gauge", "A second valve indoors", "A vacuum breaker or an approved backflow device"],
+   "why": "A hose can sit in a pool, a bucket or a chemical sprayer, and a pressure drop in the main will pull that back through the bibb. A vacuum breaker on the bibb is the minimum protection."
+  },
+  "ar": {
+   "q": "يُركَّب صنبور خرطوم خارج المنزل. ما الذي يحتاجه؟",
+   "choices": ["مصفاة", "مقياس ضغط", "صمامًا ثانيًا في الداخل", "كاسر تفريغ أو مانع رجوع معتمد"],
+   "why": "الخرطوم قد يبقى في بركة أو دلو أو مرشّة كيماويات، وهبوط الضغط في الشبكة سيسحب ذلك عبر الصنبور. كاسر التفريغ على الصنبور هو الحد الأدنى للحماية."
+  }
+ },
+ {
+  "id": "water-16",
+  "section": "water",
+  "answer": 0,
+  "source": "IPC 2021 Section 504.7 (pan and drain); trade practice",
+  "en": {
+   "q": "What is the minimum size of the drain from a water heater pan?",
+   "choices": ["The size the code sets for the pan drain, run full size to a safe place", "1/4 inch tubing", "Any size, as long as it drains", "The same size as the relief valve outlet only"],
+   "why": "A pan drain has a code size because a tank can empty fast, and a small tube cannot carry it. It runs full size, without a trap, to somewhere the water does no damage."
+  },
+  "ar": {
+   "q": "ما أقل مقاس لأنبوب تصريف حوض السخان؟",
+   "choices": ["المقاس الذي يحدده الكود لتصريف الحوض، بالمقاس الكامل إلى مكان آمن", "أنبوب 1/4 بوصة", "أي مقاس ما دام يصرّف", "مقاس مخرج صمام الأمان فقط"],
+   "why": "لتصريف الحوض مقاس في الكود لأن الخزان قد يفرغ بسرعة، والأنبوب الصغير لا يحمل ذلك. يُمدّ بالمقاس الكامل وبلا مصيدة إلى مكان لا يسبب فيه الماء ضررًا."
+  }
+ },
+ {
+  "id": "water-17",
+  "section": "water",
+  "answer": 2,
+  "source": "Trade practice; IPC 2021 Section 605",
+  "en": {
+   "q": "A shutoff valve is being installed on a branch to a toilet. Which valve is the right choice?",
+   "choices": ["A gate valve under the floor", "A valve with no access panel", "A stop valve on the branch, reachable without cutting the wall", "A valve buried in the slab"],
+   "why": "Every fixture needs a shutoff that can be reached for repair, so the valve goes on the branch where a person can get to it. A valve behind a sealed wall is a valve nobody can use."
+  },
+  "ar": {
+   "q": "يُركَّب صمام إغلاق على فرع يغذي مرحاضًا. أي صمام هو الخيار الصحيح؟",
+   "choices": ["صمام بوابي تحت الأرضية", "صمام بلا لوحة وصول", "صمام إغلاق على الفرع يمكن الوصول إليه بلا تكسير الجدار", "صمام مدفون في البلاطة"],
+   "why": "كل قطعة تحتاج إغلاقًا يمكن الوصول إليه للإصلاح، فيُركَّب الصمام على الفرع حيث يصل إليه الشخص. الصمام خلف جدار مغلق صمام لا يستخدمه أحد."
+  }
+ },
+ {
+  "id": "water-18",
+  "section": "water",
+  "answer": 1,
+  "source": "Trade practice; IPC 2021 Section 609 (fixture fittings)",
+  "en": {
+   "q": "A lavatory drains slowly and gurgles, and the water in the bowl moves when the toilet next to it is flushed. What does that suggest?",
+   "choices": ["The tap is too small", "A venting problem on the shared branch", "The water pressure is high", "The water heater is failing"],
+   "why": "A gurgle and a moving seal when a nearby fixture flushes are the classic signs of a vent that is blocked or missing, so the trap is being siphoned. The fix is in the vent, not the trap."
+  },
+  "ar": {
+   "q": "مغسلة تصرّف ببطء وتُصدر قرقرة، والماء في حوضها يتحرك عند طرد المرحاض المجاور. إلى ماذا يشير ذلك؟",
+   "choices": ["الصنبور صغير جدًا", "مشكلة تهوية في الفرع المشترك", "ضغط الماء مرتفع", "السخان على وشك التلف"],
+   "why": "القرقرة وحركة الختم عند طرد قطعة قريبة علامتان كلاسيكيتان على تهوية مسدودة أو مفقودة، فتُشفط المصيدة. الإصلاح في التهوية لا في المصيدة."
+  }
+ },
+ {
+  "id": "water-19",
+  "section": "water",
+  "answer": 3,
+  "source": "IPC 2021 Section 604.7 (water hammer); trade practice",
+  "en": {
+   "q": "A pipe bangs when a washing machine valve closes. What is the fix?",
+   "choices": ["A bigger pipe", "A second valve", "Higher pressure", "Water hammer arrestors, and checking for loose or unsupported pipe"],
+   "why": "The bang is the momentum of moving water stopping suddenly. An arrestor absorbs it near the valve, and the pipe is checked for support because a loose run amplifies the noise."
+  },
+  "ar": {
+   "q": "يُحدث الأنبوب طرقًا عند إغلاق صمام غسالة. ما الحل؟",
+   "choices": ["أنبوب أكبر", "صمام ثانٍ", "ضغط أعلى", "مانعات طرق الماء، مع فحص الأنابيب المرتخية أو غير المسنودة"],
+   "why": "الطرق هو زخم الماء المتحرك يتوقف فجأة. المانع يمتصه قرب الصمام، ويُفحص الأنبوب من حيث السند لأن المسار المرتخي يضخّم الصوت."
+  }
+ },
+ {
+  "id": "water-20",
+  "section": "water",
+  "answer": 0,
+  "source": "Trade practice; IPC 2021 Section 606 (installation)",
+  "en": {
+   "q": "Why is a water line flushed before fixtures are connected?",
+   "choices": ["To clear solder, chips and debris that would block aerators and valves", "To test the colour of the water", "To raise the pressure", "To warm the pipe"],
+   "why": "Cutting, soldering and threading leave debris in the pipe, and the first fixture to see it is the one that clogs. Flushing to a drain before the fixtures go on is the cheap step that saves a callback."
+  },
+  "ar": {
+   "q": "لماذا تُغسل خطوط المياه قبل توصيل القطع الصحية؟",
+   "choices": ["لإزالة السولدر والرقائق والشوائب التي تسدّ المهوّيات والصمامات", "لفحص لون الماء", "لرفع الضغط", "لتدفئة الأنبوب"],
+   "why": "القطع واللحام والجلز يتركون شوائب في الأنبوب، وأول قطعة تصادفها هي التي تنسد. الغسل إلى المصرف قبل تركيب القطع خطوة رخيصة تمنع زيارة إصلاح."
+  }
+ }
+]

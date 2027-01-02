@@ -1,0 +1,322 @@
+[
+ {
+  "id": "safety-01",
+  "section": "safety",
+  "answer": 2,
+  "source": "OSHA 1926.652 (excavations); trade practice",
+  "en": {
+   "q": "At what depth does a trench need a protective system for a person to work in it?",
+   "choices": ["2 feet", "3 feet", "5 feet, unless the excavation is made entirely in stable rock", "10 feet"],
+   "why": "Five feet is the depth at which a cubic yard of soil can weigh more than a ton and a wall can fail without warning, so a protective system is required from there. A competent person decides sooner if the soil is bad."
+  },
+  "ar": {
+   "q": "عند أي عمق يحتاج الخندق نظام حماية ليعمل فيه شخص؟",
+   "choices": ["قدمين", "3 أقدام", "5 أقدام، إلا إذا كان الحفر كله في صخر مستقر", "10 أقدام"],
+   "why": "خمسة أقدام هي العمق الذي قد يزن فيه ياردة مكعبة من التراب أكثر من طن وينهار الجدار بلا إنذار، فيُشترط نظام حماية من هذا العمق. ويقرر الشخص المؤهل أبكر إذا كانت التربة سيئة."
+  }
+ },
+ {
+  "id": "safety-02",
+  "section": "safety",
+  "answer": 1,
+  "source": "OSHA 1926.651 (excavations); trade practice",
+  "en": {
+   "q": "Where is excavated spoil placed?",
+   "choices": ["At the edge of the trench, so it is easy to backfill", "At least 2 feet back from the edge, so it does not load the wall or fall in", "Inside the trench", "On the road, wherever there is room"],
+   "why": "Spoil at the edge adds load to the very wall that is trying to stay up and can roll back in on the person. Two feet back is the minimum the standard sets, and more is better."
+  },
+  "ar": {
+   "q": "أين يُوضع التراب المخرَج من الحفر؟",
+   "choices": ["عند حافة الخندق ليسهل الردم", "على بعد قدمين على الأقل من الحافة، حتى لا يحمّل الجدار ولا يسقط فيه", "داخل الخندق", "على الطريق حيث توجد مساحة"],
+   "why": "التراب عند الحافة يزيد الحِمل على الجدار الذي يحاول الثبات وقد يتدحرج على الشخص. القدمان حد أدنى في المعيار، والأبعد أفضل."
+  }
+ },
+ {
+  "id": "safety-03",
+  "section": "safety",
+  "answer": 3,
+  "source": "OSHA 1926.651 (access and egress)",
+  "en": {
+   "q": "A trench is 4 feet deep and 60 feet long. What access is required?",
+   "choices": ["None, because it is under 5 feet", "One ladder at one end", "A ramp only", "A means of exit such as a ladder, within 25 feet of travel for every worker"],
+   "why": "Access is required from 4 feet, and the 25 foot travel rule applies to trenches 4 feet and deeper. A worker at the far end of a 60 foot trench is 30 feet from one ladder."
+  },
+  "ar": {
+   "q": "خندق بعمق 4 أقدام وطول 60 قدمًا. ما وسيلة الوصول المطلوبة؟",
+   "choices": ["لا شيء لأنه أقل من 5 أقدام", "سلّم واحد عند طرف", "منحدر فقط", "وسيلة خروج كسلّم على مسافة لا تزيد على 25 قدمًا لكل عامل"],
+   "why": "الوصول مطلوب من عمق 4 أقدام، وقاعدة 25 قدمًا تنطبق على الخنادق بعمق 4 أقدام وأكثر. العامل في الطرف البعيد من خندق 60 قدمًا يبعد 30 قدمًا عن السلّم الوحيد."
+  }
+ },
+ {
+  "id": "safety-04",
+  "section": "safety",
+  "answer": 0,
+  "source": "OSHA 1910.146 (permit-required confined spaces)",
+  "en": {
+   "q": "A plumber is going into a sewer lift station wet well. What is required before entry?",
+   "choices": ["A permit, an attendant outside, air testing and rescue arrangements", "A torch and a rope", "A second worker inside", "Nothing if the entry is short"],
+   "why": "A wet well can hold hydrogen sulphide, methane or no oxygen, and a rescuer who goes in without equipment becomes the second victim. The permit, the attendant and the test are the system that keeps it from happening."
+  },
+  "ar": {
+   "q": "سباك سيدخل بئرًا رطبًا في محطة رفع مجاري. ما المطلوب قبل الدخول؟",
+   "choices": ["تصريح، ومراقب في الخارج، وفحص هواء، وترتيبات إنقاذ", "شعلة وحبل", "عامل ثانٍ في الداخل", "لا شيء إذا كان الدخول قصيرًا"],
+   "why": "البئر الرطب قد يحمل كبريتيد الهيدروجين أو ميثانًا أو انعدام أكسجين، والمنقذ الذي يدخل بلا تجهيزات يصبح الضحية الثانية. التصريح والمراقب والفحص هي المنظومة التي تمنع ذلك."
+  }
+ },
+ {
+  "id": "safety-05",
+  "section": "safety",
+  "answer": 2,
+  "source": "OSHA 1910.133 (eye and face protection); trade practice",
+  "en": {
+   "q": "When is eye protection required on a plumbing job?",
+   "choices": ["Only when using a grinder", "Only in a workshop", "Whenever there is a risk of flying particles, chemical splash or hot solder, which covers cutting, drilling, soldering and drain work", "Only when the client asks"],
+   "why": "Cutting, drilling, snaking and soldering all throw something at eye level, and drain work splashes. Safety glasses are worn for the task, not for the room."
+  },
+  "ar": {
+   "q": "متى تُشترط حماية العين في عمل السباكة؟",
+   "choices": ["عند استخدام الجلاخة فقط", "في الورشة فقط", "كلما وُجد خطر تطاير جزيئات أو تناثر كيماوي أو سولدر ساخن، وهذا يشمل القطع والثقب واللحام والتسليك", "عندما يطلب العميل فقط"],
+   "why": "القطع والثقب والتسليك واللحام كلها تقذف شيئًا في مستوى العين، وأعمال الصرف تتناثر. تُلبس النظارة للعمل لا للغرفة."
+  }
+ },
+ {
+  "id": "safety-06",
+  "section": "safety",
+  "answer": 1,
+  "source": "NFPA 51B (hot work); trade practice",
+  "en": {
+   "q": "Before soldering near a stud wall, what is done?",
+   "choices": ["Nothing; solder is cool", "Combustibles are moved away or protected, a fire watch is kept, and the area is checked after the work", "The wall is wetted once", "The torch is left burning while you fetch a fitting"],
+   "why": "A torch flame and a hot pipe ignite dust, paper and wood slowly, often after the plumber has left. Clearing and protecting the area, watching it during the work and checking it afterwards is the hot work rule."
+  },
+  "ar": {
+   "q": "قبل اللحام قرب جدار خشبي، ماذا يُعمل؟",
+   "choices": ["لا شيء؛ السولدر بارد", "تُبعَد المواد القابلة للاشتعال أو تُحمى، ويُبقى مراقب حريق، ويُفحص المكان بعد العمل", "يُبلَّل الجدار مرة", "تُترك الشعلة مشتعلة أثناء إحضار وصلة"],
+   "why": "لهب الشعلة والأنبوب الساخن يشعلان الغبار والورق والخشب ببطء، وغالبًا بعد انصراف السباك. إبعاد المواد وحمايتها والمراقبة أثناء العمل والفحص بعده هي قاعدة الأعمال الساخنة."
+  }
+ },
+ {
+  "id": "safety-07",
+  "section": "safety",
+  "answer": 3,
+  "source": "OSHA 1910.1025 (lead); trade practice",
+  "en": {
+   "q": "A plumber is cutting out old lead pipe and leaded joints in a basement. What protection applies?",
+   "choices": ["None, because the pipe is old", "A dust mask from the van", "Gloves only", "Respiratory protection, gloves, eye protection and control of the dust and fumes, with the waste handled as lead"],
+   "why": "Cutting and heating leaded joints makes dust and fume that enter the body by breathing and by mouth. Lead has no safe sweet taste: the protection is a respirator rated for the exposure, plus gloves and containment."
+  },
+  "ar": {
+   "q": "سباك يقطع أنابيب رصاص قديمة ووصلات رصاصية في قبو. ما الحماية المطبقة؟",
+   "choices": ["لا شيء؛ الأنبوب قديم", "كمامة غبار من السيارة", "قفازات فقط", "حماية تنفسية وقفازات وحماية عين وضبط الغبار والأبخرة، مع التعامل مع المخلفات كرصاص"],
+   "why": "قطع الوصلات الرصاصية وتسخينها ينتج غبارًا وأبخرة تدخل الجسم بالتنفس والفم. الرصاص لا طعم حلو آمن: الحماية كمامة مناسبة لمستوى التعرض مع قفازات واحتواء."
+  }
+ },
+ {
+  "id": "safety-08",
+  "section": "safety",
+  "answer": 1,
+  "source": "OSHA 1910.147 (lockout/tagout); trade practice",
+  "en": {
+   "q": "A circulator pump on a heating loop is being replaced. What comes first?",
+   "choices": ["Draining the loop", "Isolating the energy, locking and tagging it out, and proving it is dead", "Unplugging it and leaving the plug on the floor", "Asking the owner to switch it off"],
+   "why": "A pump can be started by a timer, a thermostat or someone at the panel, so the circuit is locked out and the isolation is proved before work starts. Draining a loop does not stop it starting."
+  },
+  "ar": {
+   "q": "يُستبدل مضخة تدوير في حلقة تدفئة. ما الذي يأتي أولًا؟",
+   "choices": ["تفريغ الحلقة", "عزل الطاقة وقفلها وتعليمها وإثبات انقطاعها", "فصل القابس وتركه على الأرض", "طلب من المالك إطفاءها"],
+   "why": "المضخة قد تُشغَّل بمؤقت أو ثرموستات أو شخص عند اللوحة، فيُقفل القاطع ويُثبت العزل قبل بدء العمل. تفريغ الحلقة لا يمنع تشغيلها."
+  }
+ },
+ {
+  "id": "safety-09",
+  "section": "safety",
+  "answer": 2,
+  "source": "OSHA 1926.501 (fall protection)",
+  "en": {
+   "q": "A plumber is working on a roof edge 12 feet above the ground. What is required?",
+   "choices": ["Careful footing", "A warning line only", "Fall protection, because the height is above the threshold where it is required", "Nothing if the job is short"],
+   "why": "Falls are the leading cause of death in construction, and the protection threshold is far below 12 feet. A short job at height is still a job at height."
+  },
+  "ar": {
+   "q": "سباك يعمل عند حافة سطح على ارتفاع 12 قدمًا. ما المطلوب؟",
+   "choices": ["الانتباه للقدمين", "خط تحذير فقط", "حماية من السقوط، لأن الارتفاع فوق الحد الذي تُشترط عنده", "لا شيء إذا كان العمل قصيرًا"],
+   "why": "السقوط السبب الأول للوفاة في البناء، وحد الحماية أقل بكثير من 12 قدمًا. العمل القصير على ارتفاع يبقى عملًا على ارتفاع."
+  }
+ },
+ {
+  "id": "safety-10",
+  "section": "safety",
+  "answer": 0,
+  "source": "811 call-before-you-dig; trade practice",
+  "en": {
+   "q": "A sewer line is being replaced across a front garden. What is done before the machine digs?",
+   "choices": ["The utility locating service is called and the marks are respected", "The owner is asked where the lines are", "The machine digs slowly", "Nothing; a sewer is not a utility"],
+   "why": "Water, gas, electric and communications lines are buried in the same strip, and a hit can kill. The free locate call and the marked tolerances are the step that prevents it."
+  },
+  "ar": {
+   "q": "يُستبدل خط صرف عبر حديقة أمامية. ما الذي يُعمل قبل حفر الآلة؟",
+   "choices": ["يُتصل بخدمة تحديد المرافق وتُحترم العلامات", "يُسأل المالك عن أماكن الخطوط", "تحفر الآلة ببطء", "لا شيء؛ الصرف ليس مرفقًا"],
+   "why": "خطوط المياه والغاز والكهرباء والاتصالات مدفونة في الشريط نفسه، وإصابة أحدها قد تقتل. اتصال التحديد المجاني واحترام هوامش العلامات هما الخطوة التي تمنع ذلك."
+  }
+ },
+ {
+  "id": "safety-11",
+  "section": "safety",
+  "answer": 3,
+  "source": "Trade practice; manual handling guidance",
+  "en": {
+   "q": "A cast iron radiator has to be moved across a basement. What is the safe approach?",
+   "choices": ["Lift it with a straight back and a jerk", "Drag it by one end", "Ask one person to take the heavy end", "Break the load down, use a cart or a helper, and lift with the legs close to the body"],
+   "why": "A radiator is heavier than it looks and awkward to hold. Splitting the load, using equipment and lifting with the legs keeps the strain off the lower back, which is the injury that ends a career."
+  },
+  "ar": {
+   "q": "يجب نقل مشعاع حديد زهر عبر قبو. ما الأسلوب الآمن؟",
+   "choices": ["رفعه بظهر مستقيم وحركة خاطفة", "سحبه من طرف", "أن يحمل شخص واحد الطرف الثقيل", "تجزئة الحِمل، واستخدام عربة أو مساعد، والرفع بالساقين قريبًا من الجسم"],
+   "why": "المشعاع أثقل مما يبدو وصعب الإمساك. تجزئة الحِمل واستخدام العتاد والرفع بالساقين تُبعد الإجهاد عن أسفل الظهر، وهي الإصابة التي تُنهي المهنة."
+  }
+ },
+ {
+  "id": "safety-12",
+  "section": "safety",
+  "answer": 1,
+  "source": "OSHA 1926.300 (hand and power tools); trade practice",
+  "en": {
+   "q": "A cold chisel's head has mushroomed. What is done?",
+   "choices": ["Keep using it until it cracks", "It is dressed or replaced, because a mushroomed head can spall and throw steel", "It is used only with gloves", "It is used only on wood"],
+   "why": "The mushroomed edge breaks off as a sharp chip that travels fast. Dressing the head back to shape or replacing the chisel is the fix; gloves do not stop a flying chip."
+  },
+  "ar": {
+   "q": "رأس إزميل بارد تشكّل على شكل عش الغراب. ماذا يُعمل؟",
+   "choices": ["يُستخدم حتى يتشقق", "يُجلخ أو يُستبدل، لأن الرأس المتشكّل يتقشّر ويقذف صلبًا", "يُستخدم بقفازات فقط", "يُستخدم على الخشب فقط"],
+   "why": "الحافة المتشكلة تنفصل كشظية حادة سريعة. الحل جلخ الرأس إلى شكله أو استبدال الإزميل؛ والقفازات لا توقف شظية طائرة."
+  }
+ },
+ {
+  "id": "safety-13",
+  "section": "safety",
+  "answer": 2,
+  "source": "Trade practice; ladder safety guidance",
+  "en": {
+   "q": "A 20 foot extension ladder is set against a wall. What is the right setup?",
+   "choices": ["Straight up against the wall", "At 1 to 4 (one foot out for every four feet up)", "At 1 to 4 with the base on firm ground, the top above the landing and the ladder tied off", "At any angle if someone holds it"],
+   "why": "The 4 to 1 rule puts the ladder at the angle it is designed to carry load, and the top has to extend past the landing so a person has something to hold. Tying it off stops it sliding."
+  },
+  "ar": {
+   "q": "يُسند سلّم امتداد بطول 20 قدمًا إلى جدار. ما التركيب الصحيح؟",
+   "choices": ["عموديًا على الجدار", "بنسبة 1 إلى 4 (قدم للخارج لكل 4 أقدام ارتفاع)", "بنسبة 1 إلى 4 مع قاعدة على أرض ثابتة ورأس فوق السطح وربط السلّم", "بأي زاوية إذا أمسكه أحد"],
+   "why": "قاعدة 4 إلى 1 تضع السلّم بالزاوية المصمم لحمل الحِمل عندها، والرأس يجب أن يمتد فوق السطح ليجد الشخص ما يمسكه. الربط يمنع انزلاقه."
+  }
+ },
+ {
+  "id": "safety-14",
+  "section": "safety",
+  "answer": 0,
+  "source": "Trade practice; licensing and permitting",
+  "en": {
+   "q": "Who may take out a plumbing permit for a house?",
+   "choices": ["The licensed plumbing contractor of record, or the owner where the local rules allow an owner permit", "Any worker on the job", "The supplier of the pipe", "Whoever answers the phone"],
+   "why": "A permit is tied to a licensed contractor who is accountable for the work and the inspection, and only some jurisdictions allow an owner to pull one for their own home. Guessing wrong makes the work illegal and uninsurable."
+  },
+  "ar": {
+   "q": "من يجوز له استخراج تصريح سباكة لمنزل؟",
+   "choices": ["مقاول السباكة المرخّص المسجّل، أو المالك حيث تسمح القواعد المحلية بتصريح للمالك", "أي عامل في الموقع", "مورّد الأنابيب", "من يرد على الهاتف"],
+   "why": "التصريح مرتبط بمقاول مرخّص مسؤول عن العمل والتفتيش، وبعض الجهات فقط تسمح للمالك باستخراج تصريح لمنزله. التخمين الخاطئ يجعل العمل غير قانوني وغير قابل للتأمين."
+  }
+ },
+ {
+  "id": "safety-15",
+  "section": "safety",
+  "answer": 3,
+  "source": "Trade practice; inspection stages",
+  "en": {
+   "q": "When is the rough-in inspection called?",
+   "choices": ["After the walls are closed", "After the fixtures are set", "At the end of the job only", "After the piping is installed and tested and before it is covered"],
+   "why": "The rough-in is the only moment the piping can be seen and tested. Once it is covered, the inspector can only look at what is visible, and a defect behind the wall stays there."
+  },
+  "ar": {
+   "q": "متى يُطلب تفتيش التمديدات الأولي (راف-إن)؟",
+   "choices": ["بعد إغلاق الجدران", "بعد تركيب القطع", "في نهاية العمل فقط", "بعد تركيب الأنابيب واختبارها وقبل تغطيتها"],
+   "why": "الراف-إن هو اللحظة الوحيدة التي يمكن فيها رؤية الأنابيب واختبارها. بعد التغطية لا يرى المفتش إلا الظاهر، والعيب خلف الجدار يبقى هناك."
+  }
+ },
+ {
+  "id": "safety-16",
+  "section": "safety",
+  "answer": 1,
+  "source": "Trade practice; licensing categories",
+  "en": {
+   "q": "What is the usual difference between a journeyman and a master plumber?",
+   "choices": ["The master works faster", "A master may hold the licence for the business, pull permits and supervise, while a journeyman works under a master's licence", "A journeyman may not solder", "There is no difference"],
+   "why": "The master holds the contracting licence and carries the legal responsibility for the work; the journeyman is licensed to do the work under that. Knowing which licence the job needs is part of the exam."
+  },
+  "ar": {
+   "q": "ما الفرق المعتاد بين سباك ماهر (جورني مان) وسباك معلم (ماستر)؟",
+   "choices": ["المعلم يعمل أسرع", "المعلم يحمل ترخيص العمل ويستخرج التصاريح ويشرف، والماهر يعمل تحت ترخيص المعلم", "الماهر لا يجوز له اللحام", "لا فرق"],
+   "why": "المعلم يحمل ترخيص المقاولة والمسؤولية القانونية عن العمل، والماهر مرخّص لأداء العمل تحت ذلك. معرفة الترخيص الذي يحتاجه العمل جزء من الامتحان."
+  }
+ },
+ {
+  "id": "safety-17",
+  "section": "safety",
+  "answer": 2,
+  "source": "OSHA 1910.334 (electrical safety); trade practice",
+  "en": {
+   "q": "A pump is being wired in a wet basement. What protects the person doing it?",
+   "choices": ["Rubber boots only", "Working quickly", "A GFCI-protected supply, the circuit isolated and locked, and the right PPE", "A second person watching"],
+   "why": "Water and electricity together are lethal, and a GFCI is the device that trips before a person is the path. Isolation and lockout stop the circuit being energised while hands are in the box."
+  },
+  "ar": {
+   "q": "يُوصَّل سلك مضخة في قبو مبلول. ما الذي يحمي من يقوم بالعمل؟",
+   "choices": ["حذاء مطاطي فقط", "العمل بسرعة", "تغذية محمية بقاطع تفريغ أرضي (GFCI)، والدائرة معزولة ومقفلة، ومعدات وقاية مناسبة", "شخص ثانٍ يراقب"],
+   "why": "الماء والكهرباء معًا قاتلان، والقاطع التفريغي هو ما يفصل قبل أن يصبح الشخص مسارًا. العزل والقفل يمنعان تنشيط الدائرة واليدان داخل الصندوق."
+  }
+ },
+ {
+  "id": "safety-18",
+  "section": "safety",
+  "answer": 0,
+  "source": "Trade practice; asbestos guidance",
+  "en": {
+   "q": "Old pipe insulation in a basement crumbles to a white dust when touched. What is the correct response?",
+   "choices": ["Stop, do not disturb it, and treat it as possibly containing asbestos until it is tested", "Wet it and carry on", "Vacuum it up", "Cover it with paint and continue"],
+   "why": "Asbestos fibres are released by exactly that crumbling, and a vacuum spreads them. Work stops, the material is tested, and a licensed abatement contractor handles it if it is positive."
+  },
+  "ar": {
+   "q": "عزل قديم على أنبوب في قبو يتفتت إلى غبار أبيض عند اللمس. ما الاستجابة الصحيحة؟",
+   "choices": ["التوقف وعدم لمسه والتعامل معه كأنه قد يحتوي أسبست حتى يُفحص", "تبليله والمتابعة", "شفطه بالمكنسة", "تغطيته بدهان والمتابعة"],
+   "why": "ألياف الأسبست تنطلق بالتفتت نفسه، والمكنسة تنشرها. يتوقف العمل ويُفحص المواد، ويتولى مقاول إزالة مرخّص إزالتها إذا ثبت وجودها."
+  }
+ },
+ {
+  "id": "safety-19",
+  "section": "safety",
+  "answer": 3,
+  "source": "Trade practice; PPE and site conduct",
+  "en": {
+   "q": "What is the minimum a plumber wears on an active construction site?",
+   "choices": ["Whatever is comfortable", "A high-visibility vest only", "Steel-toe boots only", "The site's required PPE, which normally means a hard hat, safety glasses, hearing protection where needed, gloves and safety footwear"],
+   "why": "The site sets the minimum and the tasks add to it. A hard hat for overhead work, glasses for cutting, hearing protection for the grinder and boots for everything are the baseline, not optional extras."
+  },
+  "ar": {
+   "q": "ما الحد الأدنى الذي يلبسه سباك في موقع بناء فعّال؟",
+   "choices": ["ما هو مريح", "سترة عالية الوضوح فقط", "حذاء بمقدمة فولاذية فقط", "معدات الوقاية التي يطلبها الموقع، وتعني عادة خوذة ونظارة وواقي سمع حيث يلزم وقفازات وحذاء سلامة"],
+   "why": "الموقع يحدد الحد الأدنى والمهام تضيف عليه. خوذة للعمل العلوي ونظارة للقطع وواقي سمع للجلاخة وحذاء لكل شيء هي الأساس لا الكماليات."
+  }
+ },
+ {
+  "id": "safety-20",
+  "section": "safety",
+  "answer": 1,
+  "source": "Trade practice; gas safety",
+  "en": {
+   "q": "A plumber smells gas strongly at a meter. What is the first action?",
+   "choices": ["Look for the leak with a lighter", "Leave the area, keep people away, avoid switches and flames, and call the gas utility from outside", "Open a window and keep working", "Shut the door and finish the joint"],
+   "why": "A strong smell means the space may already be in the explosive range. The safe order is to get out, keep ignition sources out of the area and let the utility, which has the equipment, deal with it."
+  },
+  "ar": {
+   "q": "يشمّ سباك رائحة غاز قوية عند العداد. ما الإجراء الأول؟",
+   "choices": ["البحث عن التسريب بقداحة", "مغادرة المكان وإبعاد الناس وتجنب المفاتيح واللهب والاتصال بشركة الغاز من الخارج", "فتح نافذة والمتابعة", "إغلاق الباب وإكمال الوصل"],
+   "why": "الرائحة القوية تعني أن المكان قد يكون في نطاق الانفجار. الترتيب الآمن هو الخروج وإبعاد مصادر الإشعال عن المكان وترك الأمر للشركة التي تملك العتاد."
+  }
+ }
+]

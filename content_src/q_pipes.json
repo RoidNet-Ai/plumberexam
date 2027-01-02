@@ -1,0 +1,322 @@
+[
+ {
+  "id": "pipes-01",
+  "section": "pipes",
+  "answer": 1,
+  "source": "ASTM B88 (copper tube types); IPC 2021 Section 605",
+  "en": {
+   "q": "Copper tube is sold as type K, L and M. Which statement is right?",
+   "choices": ["K is the thinnest wall", "K has the thickest wall and M the thinnest", "All three have the same wall and differ only in length", "M is the only type allowed underground"],
+   "why": "The letters run from heaviest to lightest: K is the thickest wall and is used where burial or damage is likely, L is the common plumbing tube, and M is the lightest wall for above-ground work where the code allows it."
+  },
+  "ar": {
+   "q": "يُباع أنبوب النحاس بأنواع K وL وM. أي عبارة صحيحة؟",
+   "choices": ["K هو الأنحف جدارًا", "K هو الأثخن جدارًا وM هو الأنحف", "الأنواع الثلاثة بالجدار نفسه وتختلف بالطول فقط", "M هو النوع الوحيد المسموح تحت الأرض"],
+   "why": "الحروف من الأثقل إلى الأخف: K أثخن جدارًا ويُستخدم حيث يُتوقع الدفن أو الضرر، وL هو الأنبوب الشائع في السباكة، وM الأخف جدارًا للأعمال فوق الأرض حيث يسمح الكود."
+  }
+ },
+ {
+  "id": "pipes-02",
+  "section": "pipes",
+  "answer": 2,
+  "source": "Manufacturer's instructions; IPC 2021 Section 605",
+  "en": {
+   "q": "Where may PEX tubing not be installed?",
+   "choices": ["Inside a wall", "Under a floor", "Where it is exposed to sunlight or UV for long periods", "In a ceiling void"],
+   "why": "PEX degrades under ultraviolet light, so it is kept out of direct sun and protected where it passes outside. Inside walls, floors and ceilings is exactly where it is designed to go."
+  },
+  "ar": {
+   "q": "أين لا يجوز تركيب أنابيب PEX؟",
+   "choices": ["داخل الجدار", "تحت الأرضية", "حيث تتعرض لأشعة الشمس أو الأشعة فوق البنفسجية لفترات طويلة", "داخل فراغ السقف"],
+   "why": "PEX يتلف بالأشعة فوق البنفسجية، فيُبعَد عن الشمس المباشرة ويُحمى حيث يمرّ خارج المبنى. أما داخل الجدران والأرضيات والأسقف فهو مكانه المصمم له."
+  }
+ },
+ {
+  "id": "pipes-03",
+  "section": "pipes",
+  "answer": 0,
+  "source": "ASTM D2846 / D2665 (CPVC and PVC); manufacturer's temperature ratings",
+  "en": {
+   "q": "Why is CPVC used instead of PVC on a hot water line?",
+   "choices": ["CPVC keeps its strength at the higher temperature of hot water", "CPVC is cheaper than PVC", "PVC cannot be joined with cement", "CPVC has a larger inside diameter"],
+   "why": "PVC is a cold water and drainage material with a low temperature limit. CPVC is rated for domestic hot water, which is why the two are never swapped on a hot line."
+  },
+  "ar": {
+   "q": "لماذا يُستخدم CPVC بدل PVC في خط الماء الساخن؟",
+   "choices": ["لأن CPVC يحفظ متانته في حرارة الماء الساخن الأعلى", "لأن CPVC أرخص من PVC", "لأن PVC لا يُلحم باللاصق", "لأن قطر CPVC الداخلي أكبر"],
+   "why": "PVC مادة للماء البارد والصرف وحدّها الحراري منخفض. CPVC معتمد لمياه الاستخدام الساخنة، ولذلك لا يُستبدل أحدهما بالآخر في خط ساخن."
+  }
+ },
+ {
+  "id": "pipes-04",
+  "section": "pipes",
+  "answer": 3,
+  "source": "IPC 2021 Section 605; ASTM D2661 (ABS) and D2665 (PVC)",
+  "en": {
+   "q": "A joint is being made between ABS and PVC drainage pipe. What is required?",
+   "choices": ["PVC cement, because it works on both", "ABS cement, because ABS is softer", "No cement at all; the pipes push together", "A transition fitting or a mechanical coupling approved for both materials, with each pipe joined in its own cement"],
+   "why": "ABS and PVC use different solvents and do not weld to each other. The approved way is a transition fitting or a mechanical coupling rated for both, with each side joined by its own material's cement."
+  },
+  "ar": {
+   "q": "يُراد وصل أنبوب صرف ABS بأنبوب PVC. ما المطلوب؟",
+   "choices": ["لاصق PVC لأنه يعمل على الاثنين", "لاصق ABS لأن ABS أطرى", "بلا لاصق؛ يُدخل الأنبوبان ببعضهما", "وصلة انتقالية أو وصلة ميكانيكية معتمدة للمادتين، ويُلحم كل أنبوب بلاصق مادته"],
+   "why": "ABS وPVC يستخدمان مذيبات مختلفة ولا يلتحمان ببعضهما. الطريقة المعتمدة وصلة انتقالية أو وصلة ميكانيكية معتمدة للمادتين، مع لحام كل جهة بلاصق مادتها."
+  }
+ },
+ {
+  "id": "pipes-05",
+  "section": "pipes",
+  "answer": 1,
+  "source": "CISPI 310 (no-hub couplings); IPC 2021 Section 605",
+  "en": {
+   "q": "A no-hub cast iron joint is made with a neoprene sleeve and a stainless clamp. What makes it a code joint?",
+   "choices": ["The sleeve is pushed on by hand", "The clamp is tightened to the maker's torque with all bands in place over a pipe end that is cut square and clean", "The joint is wrapped in tape", "The pipe ends are welded first"],
+   "why": "A no-hub coupling seals on a clean, square pipe end with every band torqued in turn, usually to a stated value with a torque wrench. A coupling that is only hand tight is the classic leak behind a ceiling."
+  },
+  "ar": {
+   "q": "يُعمل وصل حديد زهر بلا حواف (نو-هَب) بغلاف نيوبرين ومشبك ستانلس. ما الذي يجعله وصلًا مطابقًا للكود؟",
+   "choices": ["أن يُدفع الغلاف باليد", "أن يُشدّ المشبك إلى عزم الجهة المصنّعة وكل الأطواق في مكانها على طرف مقطوع مستقيمًا ونظيفًا", "أن يُلفّ الوصل بشريط لاصق", "أن يُلحم طرفا الأنبوب أولًا"],
+   "why": "وصلة نو-هَب تُحكم على طرف نظيف مستقيم مع شدّ كل طوق بالدور إلى قيمة محددة غالبًا بمفتاح عزم. الوصلة المشدودة باليد فقط هي التسريب الكلاسيكي خلف السقف."
+  }
+ },
+ {
+  "id": "pipes-06",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Section 605.15 (dissimilar metals)",
+  "en": {
+   "q": "Copper tube is being connected to a steel pipe. Why is a dielectric union used?",
+   "choices": ["To make the joint stronger", "To allow the pipe to expand", "To break the electrical path between the two metals and stop galvanic corrosion", "To filter the water"],
+   "why": "Two different metals in contact in water make a small battery, and the less noble one corrodes. A dielectric union separates them, which is why the code requires it at that transition."
+  },
+  "ar": {
+   "q": "يُوصل أنبوب نحاس بأنبوب صلب. لماذا تُستخدم وصلة عازلة (داي إلكتريك)؟",
+   "choices": ["لجعل الوصل أقوى", "للسماح للأنبوب بالتمدد", "لقطع المسار الكهربائي بين المعدنين وإيقاف التآكل الجلفاني", "لتنقية الماء"],
+   "why": "معدنان مختلفان متلامسان في الماء يصنعان بطارية صغيرة، ويتآكل الأقل نبالة. الوصلة العازلة تفصلهما، ولهذا يشترطها الكود عند هذا الانتقال."
+  }
+ },
+ {
+  "id": "pipes-07",
+  "section": "pipes",
+  "answer": 1,
+  "source": "IPC 2021 Table 308.5 (hanger spacing)",
+  "en": {
+   "q": "How often is 1 inch copper tube supported horizontally?",
+   "choices": ["Every 3 feet", "Every 6 feet", "Every 10 feet", "Every 12 feet"],
+   "why": "The support table gives 6 feet for 1 inch copper, closer for smaller sizes and further apart for larger ones. The spacing is measured between hangers, not from the last fitting."
+  },
+  "ar": {
+   "q": "كل كم يُثبَّت أنبوب نحاس بقطر بوصة واحدة أفقيًا؟",
+   "choices": ["كل 3 أقدام", "كل 6 أقدام", "كل 10 أقدام", "كل 12 قدمًا"],
+   "why": "جدول التثبيت يعطي 6 أقدام للنحاس بقطر بوصة، وأقرب للمقاسات الأصغر وأبعد للأكبر. المسافة تُقاس بين المعلّقين لا من آخر وصلة."
+  }
+ },
+ {
+  "id": "pipes-08",
+  "section": "pipes",
+  "answer": 0,
+  "source": "IPC 2021 Section 308 (support); manufacturer's instructions",
+  "en": {
+   "q": "A horizontal run of plastic drainage pipe is being hung. What does the support have to do?",
+   "choices": ["Hold the pipe at the spacing the code lists for that material and size, without a sharp edge cutting the wall", "Support the pipe only at the ends", "Be tight enough to squeeze the pipe", "Be made of the same plastic as the pipe"],
+   "why": "Plastic pipe sags between supports and is easily notched by a sharp hanger, so the spacing and a smooth contact surface both matter. Squeezing it deforms the bore and can crack it."
+  },
+  "ar": {
+   "q": "يُعلَّق مسار أفقي من أنبوب صرف بلاستيكي. ما المطلوب من التثبيت؟",
+   "choices": ["أن يحمل الأنبوب بالمسافات التي يذكرها الكود لتلك المادة والمقاس، بلا حافة حادة تقطع الجدار", "أن يحمل الأنبوب عند الطرفين فقط", "أن يكون مشدودًا حتى يعصر الأنبوب", "أن يكون من البلاستيك نفسه"],
+   "why": "الأنبوب البلاستيكي يترهّل بين المعلّقين وتسهل خدشته بحامل حاد، فالمسافة وسطح التلامس الملساء مهمان. عصره يشوّه المقطع وقد يشفقه."
+  }
+ },
+ {
+  "id": "pipes-09",
+  "section": "pipes",
+  "answer": 3,
+  "source": "Trade practice; IPC 2021 Section 308",
+  "en": {
+   "q": "Which hanger is made for a horizontal steel pipe that has to be held without crushing it?",
+   "choices": ["A nail strap", "A wire tie", "A perforated strap", "A clevis hanger"],
+   "why": "A clevis hanger cradles the pipe from below and carries the load on a rod, so the pipe is supported rather than squeezed. Straps and wire cut into insulation and rust through."
+  },
+  "ar": {
+   "q": "أي معلّق صُنع لأنبوب صلب أفقي يجب حمله بلا عصر؟",
+   "choices": ["رباط مسماري", "رباط سلكي", "شريط مثقّب", "معلّق كليفِس"],
+   "why": "معلّق الكليفِس يحتضن الأنبوب من الأسفل ويحمل الحِمل على قضيب، فيُسند الأنبوب بدل عصره. الأشرطة والأسلاك تقطع العزل وتصدأ."
+  }
+ },
+ {
+  "id": "pipes-10",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Section 308; PEX manufacturer's instructions",
+  "en": {
+   "q": "A long straight PEX run is installed in a hot water line. What is done about expansion?",
+   "choices": ["Nothing; PEX does not move", "The pipe is clamped tight at every support", "The run is given room to move, with an offset or expansion loop as the maker specifies", "The pipe is buried in concrete to hold it"],
+   "why": "PEX expands and contracts with temperature and must be able to slide at its supports, with an offset or loop on long runs. Clamping it tight turns the movement into stress at the fittings."
+  },
+  "ar": {
+   "q": "يُركَّب مسار طويل مستقيم من PEX في خط ماء ساخن. ماذا يُعمل للتمدد؟",
+   "choices": ["لا شيء؛ PEX لا يتحرك", "يُشدّ الأنبوب بإحكام عند كل مثبّت", "يُمنح المسار مجالًا للحركة بإزاحة أو حلقة تمدد كما تحدد الجهة المصنّعة", "يُدفن الأنبوب في الخرسانة لتثبيته"],
+   "why": "PEX يتمدد وينكمش مع الحرارة ويجب أن ينزلق عند مثبّتاته، مع إزاحة أو حلقة في المسارات الطويلة. شده بإحكام يحوّل الحركة إلى إجهاد عند الوصلات."
+  }
+ },
+ {
+  "id": "pipes-11",
+  "section": "pipes",
+  "answer": 0,
+  "source": "ANSI/ASME B1.20.1 (pipe threads); trade practice",
+  "en": {
+   "q": "What thread standard is used on a 3/4 inch threaded steel water pipe?",
+   "choices": ["Tapered pipe thread (NPT), 14 threads per inch", "Straight machine thread, 16 threads per inch", "A metric thread", "A buttress thread"],
+   "why": "Plumbing steel pipe uses tapered NPT threads so the joint tightens and seals as it is made up. A straight machine thread will not seal, however much sealant is used."
+  },
+  "ar": {
+   "q": "ما معيار السنّ المستخدم في أنبوب صلب مجلّز بقطر 3/4 بوصة لمياه؟",
+   "choices": ["سنّ أنابيب مخروطي (NPT) بـ14 سنًّا في البوصة", "سنّ آلي مستقيم بـ16 سنًّا في البوصة", "سنّ متري", "سنّ مسنّد (بتريس)"],
+   "why": "أنابيب الصلب في السباكة تستخدم سنًّا مخروطيًا NPT فيحكم الوصل ويُحكم إغلاقه عند الشد. السنّ الآلي المستقيم لا يُحكم الإغلاق مهما كثرت المادة العازلة."
+  }
+ },
+ {
+  "id": "pipes-12",
+  "section": "pipes",
+  "answer": 1,
+  "source": "Safe Drinking Water Act amendments (lead-free); IPC 2021 Section 605",
+  "en": {
+   "q": "What does lead-free mean for solder and flux used on a potable water line?",
+   "choices": ["It contains no tin", "It meets the lead content limit the law sets for drinking water plumbing", "It is only used on drains", "It is a brand name"],
+   "why": "Federal law limits lead in pipe, fittings, solder and flux that touch drinking water, and the material has to be marked as meeting it. Solder bought for a drain line may not be legal on a potable line."
+  },
+  "ar": {
+   "q": "ماذا يعني خالٍ من الرصاص في السولدر ومادة اللحام المستخدمة على خط مياه شرب؟",
+   "choices": ["أنه لا يحتوي قصديرًا", "أنه مطابق لحدّ الرصاص الذي يحدده القانون لسباكة مياه الشرب", "أنه يُستخدم في الصرف فقط", "أنه اسم تجاري"],
+   "why": "القانون يحدّ الرصاص في الأنابيب والوصلات والسولدر ومادة اللحام التي تلامس مياه الشرب، ويجب أن تكون المادة معلَّمة بمطابقتها. سولدر مُشترى لخط صرف قد لا يكون قانونيًا على خط شرب."
+  }
+ },
+ {
+  "id": "pipes-13",
+  "section": "pipes",
+  "answer": 3,
+  "source": "IPC 2021 Section 605; manufacturer's instructions",
+  "en": {
+   "q": "Where is a compression fitting not allowed?",
+   "choices": ["Above a floor", "In a basement", "Behind an access panel", "Buried in a wall or underground where it cannot be reached"],
+   "why": "A compression fitting depends on a nut that can loosen, so it must stay accessible. Concealed in a wall or buried, a weep becomes a soaked structure with no way to tighten it."
+  },
+  "ar": {
+   "q": "أين لا يُسمح بوصلة الضغط (كومبريشن)؟",
+   "choices": ["فوق الأرضية", "في القبو", "خلف لوحة وصول", "مدفونة في جدار أو تحت الأرض حيث لا يمكن الوصول إليها"],
+   "why": "وصلة الضغط تعتمد على صامول قد يرتخي، فيجب أن تبقى قابلة للوصول. مدفونة في جدار أو تحت الأرض يتحول الرشح إلى بنية مشبعة بالماء بلا وسيلة لشدّها."
+  }
+ },
+ {
+  "id": "pipes-14",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Section 305.5 (protection from framing)",
+  "en": {
+   "q": "A pipe passes through a stud 1-1/4 inches from the face of the stud. What is required?",
+   "choices": ["Nothing, because the hole is drilled", "A larger hole", "A nail plate or shield over the pipe at that point", "The pipe is wrapped in tape"],
+   "why": "A pipe close to the face of a stud can be hit by a drywall screw or a nail, so the code requires a steel shield to protect it. Wrapping it does nothing against a screw."
+  },
+  "ar": {
+   "q": "يمرّ أنبوب عبر قائمة خشبية على مسافة 1-1/4 بوصة من وجهها. ما المطلوب؟",
+   "choices": ["لا شيء، لأن الفتحة محفورة", "فتحة أكبر", "لوح حماية معدني (نيل بلِيت) فوق الأنبوب عند تلك النقطة", "لفّ الأنبوب بشريط"],
+   "why": "الأنبوب القريب من وجه القائمة قد يصيبه برغي جبس أو مسمار، فيشترط الكود درعًا فولذيًا لحمايته. اللفّ بالشريط لا يمنع البرغي."
+  }
+ },
+ {
+  "id": "pipes-15",
+  "section": "pipes",
+  "answer": 1,
+  "source": "IPC 2021 Section 605; manufacturer's instructions",
+  "en": {
+   "q": "Which joint is approved for connecting copper tube to a gas appliance connector?",
+   "choices": ["A push-fit joint", "A flared joint made with the correct flaring tool and nut", "A compression joint with tape", "A soldered joint on the flexible section"],
+   "why": "Gas connectors join with a flare, made with a proper flaring tool so the cone seats on the fitting. Push-fit and compression joints are not approved for gas, and nothing is soldered on a flexible connector."
+  },
+  "ar": {
+   "q": "أي وصل معتمد لتوصيل أنبوب نحاس بوصلة جهاز غاز؟",
+   "choices": ["وصل دفع (بوش-فِت)", "وصل تفليج يُعمل بأداة تفليج وصامول صحيحين", "وصل ضغط مع شريط", "وصل ملحوم على الجزء المرن"],
+   "why": "وصلات الغاز تُعمل بالتفليج بأداة تفليج صحيحة ليستقر المخروط على الوصلة. وصلات الدفع والضغط غير معتمدة للغاز، ولا يُلحم شيء على وصلة مرنة."
+  }
+ },
+ {
+  "id": "pipes-16",
+  "section": "pipes",
+  "answer": 0,
+  "source": "IPC 2021 Section 305.4 (freezing); trade practice",
+  "en": {
+   "q": "A water line runs through an unheated crawl space in a cold climate. What protects it?",
+   "choices": ["Insulation on the pipe, plus heat or draining where the code or the climate requires it", "Paint on the pipe", "A larger pipe size", "Nothing; moving water cannot freeze"],
+   "why": "Insulation slows heat loss but does not make heat, so a line in a freezing space also needs a heat source, a warm chase or a drain-down. Moving water freezes as soon as it stops moving."
+  },
+  "ar": {
+   "q": "يمرّ خط مياه في فراغ سفلي غير مدفأ في مناخ بارد. ما الذي يحميه؟",
+   "choices": ["عزل على الأنبوب، مع تدفئة أو تفريغ حيث يشترط الكود أو المناخ ذلك", "طلاء على الأنبوب", "مقاس أنبوب أكبر", "لا شيء؛ الماء المتحرك لا يتجمد"],
+   "why": "العزل يبطئ فقد الحرارة ولا يولّدها، فالخط في مكان متجمد يحتاج أيضًا مصدر حرارة أو مسارًا دافئًا أو تفريغًا. الماء المتحرك يتجمد بمجرد توقفه."
+  }
+ },
+ {
+  "id": "pipes-17",
+  "section": "pipes",
+  "answer": 3,
+  "source": "IPC 2021 Section 306 (trenching and bedding for underground pipe)",
+  "en": {
+   "q": "A PVC sewer line is being laid in a trench. What bedding does it need?",
+   "choices": ["Large rocks under the pipe for drainage", "No bedding at all", "Concrete under every length", "A bed free of sharp stones, with the pipe supported along its length and the backfill compacted in layers"],
+   "why": "Plastic pipe carries load through its wall, and a sharp stone under it is a point load that cracks it. A smooth bed, uniform support and layered backfill are what the installation instructions ask for."
+  },
+  "ar": {
+   "q": "يُمدّ خط صرف PVC في خندق. ما الفرشة التي يحتاجها؟",
+   "choices": ["حجارة كبيرة تحت الأنبوب للتصريف", "بلا فرشة إطلاقًا", "خرسانة تحت كل قطعة", "فرشة خالية من الحجارة الحادة، مع سند الأنبوب بطوله وردم مدكوك على طبقات"],
+   "why": "الأنبوب البلاستيكي يحمل الحِمل عبر جداره، والحجر الحاد تحته حِمل نقطي يشفقه. الفرشة الناعمة والسند المنتظم والردم الطبقي هي ما تطلبه تعليمات التركيب."
+  }
+ },
+ {
+  "id": "pipes-18",
+  "section": "pipes",
+  "answer": 1,
+  "source": "Trade practice; IPC 2021 Section 605",
+  "en": {
+   "q": "A brass ball valve is being fitted to a copper line. What has to be checked about the valve?",
+   "choices": ["That it is painted", "That its body and ends are rated for potable water and for the pressure of the line", "That it turns the other way", "That it is heavier than the pipe"],
+   "why": "Every valve in a potable line has to be listed for drinking water and rated above the system pressure. A valve sold for heating or irrigation may not be legal on a domestic water line."
+  },
+  "ar": {
+   "q": "يُركَّب صمام كرة نحاسي على خط نحاس. ما الذي يجب فحصه في الصمام؟",
+   "choices": ["أنه مطلي", "أن جسمه وطرفيه معتمدان لمياه الشرب ولضغط الخط", "أنه يدور في الاتجاه الآخر", "أنه أثقل من الأنبوب"],
+   "why": "كل صمام في خط شرب يجب أن يكون معتمدًا لمياه الشرب ومصنّفًا فوق ضغط النظام. صمام مُباع للتدفئة أو الري قد لا يكون قانونيًا على خط مياه منزلي."
+  }
+ },
+ {
+  "id": "pipes-19",
+  "section": "pipes",
+  "answer": 2,
+  "source": "IPC 2021 Section 305.6 (corrosion); trade practice",
+  "en": {
+   "q": "A copper line is run through a chase filled with cinders or ash. What is the problem?",
+   "choices": ["The pipe is too small", "The chase is too narrow", "Cinders and ash can corrode copper, so the pipe needs a protective wrap or a different route", "The pipe will expand too much"],
+   "why": "Cinders, ash and some soils carry salts that attack copper from the outside. The fix is a protective sleeve or wrap, or another route, not a thicker pipe."
+  },
+  "ar": {
+   "q": "يُمرَّر خط نحاس في مسار مملوء بالرماد أو الخبث. ما المشكلة؟",
+   "choices": ["الأنبوب صغير جدًا", "المسار ضيق جدًا", "الرماد والخبث قد يتلفان النحاس، فيحتاج الأنبوب غلافًا واقيًا أو مسارًا آخر", "الأنبوب سيتمدد كثيرًا"],
+   "why": "الرماد والخبث وبعض التربة تحمل أملاحًا تهاجم النحاس من الخارج. الحل غلاف أو لفّ واقٍ أو مسار آخر، لا أنبوب أثخن."
+  }
+ },
+ {
+  "id": "pipes-20",
+  "section": "pipes",
+  "answer": 0,
+  "source": "Trade practice; manufacturer's instructions for transition fittings",
+  "en": {
+   "q": "What is the right way to join stainless steel to copper in a water line?",
+   "choices": ["An approved transition fitting or a dielectric coupling rated for both metals", "A brass nipple tightened hard", "Solder between the two metals", "A rubber hose and two clamps"],
+   "why": "Stainless and copper are far apart on the galvanic scale, and a plain threaded joint between them corrodes. The approved transition fitting has the dielectric break built in."
+  },
+  "ar": {
+   "q": "ما الطريقة الصحيحة لوصل الستانلس ستيل بالنحاس في خط مياه؟",
+   "choices": ["وصلة انتقالية معتمدة أو وصلة عازلة معتمدة للمعدنين", "نبل نحاسي مشدود بقوة", "لحام بين المعدنين", "خرطوم مطاطي ومشبكان"],
+   "why": "الستانلس والنحاس متباعدان جدًا في السلسلة الجلفانية، والوصل الملولب المباشر بينهما يتآكل. الوصلة الانتقالية المعتمدة تحمل القطع العازل مدمجًا."
+  }
+ }
+]

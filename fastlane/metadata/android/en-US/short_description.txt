@@ -1,1 +1,1 @@
-Original IPC & UPC code questions, mocks and sizing for the journeyman exam.
+Times, temperatures and step-by-step air fryer recipes. Works offline.

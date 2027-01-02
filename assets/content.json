@@ -1,0 +1,4813 @@
+{
+ "version": 1,
+ "categories": [
+  {
+   "id": "chicken",
+   "en": "Chicken",
+   "ar": "الدجاج",
+   "icon": "chicken"
+  },
+  {
+   "id": "beef",
+   "en": "Beef and Lamb",
+   "ar": "اللحم البقري والغنم",
+   "icon": "beef"
+  },
+  {
+   "id": "fish",
+   "en": "Fish and Seafood",
+   "ar": "السمك والمأكولات البحرية",
+   "icon": "fish"
+  },
+  {
+   "id": "vegetables",
+   "en": "Vegetables",
+   "ar": "الخضار",
+   "icon": "veg"
+  },
+  {
+   "id": "potatoes",
+   "en": "Potatoes",
+   "ar": "البطاطس",
+   "icon": "potato"
+  },
+  {
+   "id": "breakfast",
+   "en": "Breakfast",
+   "ar": "الفطور",
+   "icon": "egg"
+  },
+  {
+   "id": "snacks",
+   "en": "Snacks and Sides",
+   "ar": "المقبلات والأطباق الجانبية",
+   "icon": "snack"
+  },
+  {
+   "id": "desserts",
+   "en": "Desserts",
+   "ar": "الحلويات",
+   "icon": "sweet"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "wings-crispy",
+   "cat": "chicken",
+   "tempC": 190,
+   "minutes": 18,
+   "timeMax": 22,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "starter",
+    "family"
+   ],
+   "en": {
+    "title": "Crispy Chicken Wings",
+    "note": "Dry wings, no flour, still shatteringly crisp.",
+    "ingredients": [
+     "1 kg chicken wings, split at the joint",
+     "1 tbsp olive oil",
+     "1 tsp fine salt",
+     "1 tsp smoked paprika",
+     "1/2 tsp black pepper",
+     "1/2 tsp garlic powder"
+    ],
+    "steps": [
+     "Pat the wings completely dry with kitchen paper. Wet skin steams instead of crisping.",
+     "Toss with the oil, salt, paprika, pepper and garlic powder until every piece is coated.",
+     "Heat the air fryer to 190 C for 3 minutes.",
+     "Arrange the wings in one layer, skin side up. Do not stack them.",
+     "Cook 10 minutes, then pull the basket out and turn every wing.",
+     "Cook 8 to 12 minutes more, until the skin is deep gold and the juices run clear.",
+     "Rest 3 minutes before serving."
+    ],
+    "tip": "A meat thermometer in the thickest part should read 75 C or more. If your basket is small, cook in two batches: a crowded basket gives pale, rubbery skin."
+   },
+   "ar": {
+    "title": "أجنحة دجاج مقرمشة",
+    "note": "بلا طحين، وبقشرة مقرمشة تمامًا.",
+    "ingredients": [
+     "1 كغ أجنحة دجاج مقطعة عند المفصل",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة ملح ناعم",
+     "1 ملعقة صغيرة بابريكا مدخنة",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "1/2 ملعقة صغيرة ثوم بودرة"
+    ],
+    "steps": [
+     "جفف الأجنحة تمامًا بمنديل مطبخ. الجلد المبلل يتبخر بدل أن يقرمش.",
+     "قلبها مع الزيت والملح والبابريكا والفلفل والثوم حتى تتغطى كل قطعة.",
+     "سخن القلاية على 190 درجة لمدة 3 دقائق.",
+     "رتب الأجنحة في طبقة واحدة والجلد للأعلى، بلا تراكم.",
+     "اطبخ 10 دقائق ثم اسحب السلة واقلب كل قطعة.",
+     "اطبخ 8 إلى 12 دقيقة أخرى حتى يصبح الجلد ذهبيًا غامقًا والعصارة صافية.",
+     "اتركها ترتاح 3 دقائق قبل التقديم."
+    ],
+    "tip": "ميزان حرارة اللحم في أسمك جزء يجب أن يقرأ 75 درجة أو أكثر. إذا كانت السلة صغيرة اطبخ على دفعتين: السلة المزدحمة تعطي جلدًا شاحبًا ومطاطيًا."
+   }
+  },
+  {
+   "id": "thighs-lemon-herb",
+   "cat": "chicken",
+   "tempC": 190,
+   "minutes": 22,
+   "timeMax": 26,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "dinner",
+    "meal-prep"
+   ],
+   "en": {
+    "title": "Lemon Herb Chicken Thighs",
+    "note": "Juicy skin-on thighs with a bright lemon crust.",
+    "ingredients": [
+     "8 skin-on chicken thighs",
+     "1 lemon, juice and zest",
+     "2 tbsp olive oil",
+     "1 tsp dried oregano",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "3 garlic cloves, crushed"
+    ],
+    "steps": [
+     "Mix the lemon juice and zest, oil, oregano, salt, pepper and garlic in a bowl.",
+     "Add the thighs and turn them so the marinade reaches under the skin. Rest 15 minutes.",
+     "Heat the air fryer to 190 C for 3 minutes.",
+     "Place the thighs skin side up in one layer.",
+     "Cook 22 to 26 minutes without turning, until the skin is browned and crisp.",
+     "Check the thickest thigh reads 75 C, then rest 5 minutes."
+    ],
+    "tip": "Skin side up the whole way: the top element browns the skin while the meat stays juicy underneath."
+   },
+   "ar": {
+    "title": "أفخاذ دجاج بالليمون والأعشاب",
+    "note": "أفخاذ طرية وجلدها مقرمش بنكهة الليمون.",
+    "ingredients": [
+     "8 أفخاذ دجاج بالجلد",
+     "1 ليمونة عصيرًا وقشرًا",
+     "2 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة أوريغانو مجفف",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "3 فصوص ثوم مهروسة"
+    ],
+    "steps": [
+     "اخلط عصير الليمون وقشره والزيت والأوريغانو والملح والفلفل والثوم في وعاء.",
+     "أضف الأفخاذ وقلبها حتى يصل التتبيلة تحت الجلد، واتركها 15 دقيقة.",
+     "سخن القلاية على 190 درجة لمدة 3 دقائق.",
+     "ضع الأفخاذ في طبقة واحدة والجلد للأعلى.",
+     "اطبخ 22 إلى 26 دقيقة بلا تقليب حتى يتحول الجلد إلى بني مقرمش.",
+     "تأكد أن أسمك جزء يقرأ 75 درجة ثم اتركه 5 دقائق."
+    ],
+    "tip": "الجلد للأعلى طوال الوقت: العنصر العلوي يحمّر الجلد ويبقي اللحم طريًا من الأسفل."
+   }
+  },
+  {
+   "id": "breast-strips",
+   "cat": "chicken",
+   "tempC": 190,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 3,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "en": {
+    "title": "Chicken Breast Strips",
+    "note": "Ten minutes from raw to sliced, no dry edges.",
+    "ingredients": [
+     "600 g chicken breast",
+     "1 tbsp olive oil",
+     "1 tsp paprika",
+     "1/2 tsp garlic powder",
+     "1/2 tsp salt",
+     "1/4 tsp black pepper"
+    ],
+    "steps": [
+     "Slice the breast into strips 2 cm thick so they cook evenly.",
+     "Toss with the oil and spices.",
+     "Heat the air fryer to 190 C for 3 minutes.",
+     "Lay the strips in a single layer, not touching.",
+     "Cook 6 minutes, then turn each strip.",
+     "Cook 4 to 7 minutes more until the centre is white and reads 75 C."
+    ],
+    "tip": "Do not go past 75 C: chicken breast loses its moisture fast after that point. Pull it out the moment the thermometer reads 74 to 75 C and rest it 3 minutes."
+   },
+   "ar": {
+    "title": "شرائح صدر الدجاج",
+    "note": "من النيء إلى الشرائح في عشر دقائق بلا حواف جافة.",
+    "ingredients": [
+     "600 غ صدر دجاج",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة بابريكا",
+     "1/2 ملعقة صغيرة ثوم بودرة",
+     "1/2 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة فلفل أسود"
+    ],
+    "steps": [
+     "قطع الصدر إلى شرائح بسماكة 2 سم حتى ينضج بالتساوي.",
+     "قلبها مع الزيت والبهارات.",
+     "سخن القلاية على 190 درجة لمدة 3 دقائق.",
+     "رتب الشرائح في طبقة واحدة بلا تلامس.",
+     "اطبخ 6 دقائق ثم اقلب كل شريحة.",
+     "اطبخ 4 إلى 7 دقائق أخرى حتى يصبح الوسط أبيض ويقرأ 75 درجة."
+    ],
+    "tip": "لا تتجاوز 75 درجة: صدر الدجاج يفقد عصارته بسرعة بعدها. أخرجه لحظة وصول الترمومتر إلى 74 أو 75 درجة واتركه 3 دقائق."
+   }
+  },
+  {
+   "id": "whole-chicken-small",
+   "cat": "chicken",
+   "tempC": 180,
+   "minutes": 45,
+   "timeMax": 55,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "dinner",
+    "weekend"
+   ],
+   "en": {
+    "title": "Small Whole Chicken",
+    "note": "A 1.2 kg bird fits a large basket and comes out golden.",
+    "ingredients": [
+     "1 whole chicken, about 1.2 kg",
+     "1 tbsp olive oil",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "1 tsp sweet paprika",
+     "1/2 lemon, halved again"
+    ],
+    "steps": [
+     "Dry the chicken inside and out, then rub it with oil, salt, pepper and paprika.",
+     "Put the lemon pieces inside the cavity.",
+     "Heat the air fryer to 180 C for 5 minutes.",
+     "Set the chicken breast side down in the basket.",
+     "Cook 25 minutes, then turn it breast side up with tongs.",
+     "Cook 20 to 30 minutes more until the thickest part of the thigh reads 75 C.",
+     "Rest 10 minutes before carving."
+    ],
+    "tip": "Measure the bird against the basket before you start. If the lid or the top element touches it, cook a spatchcocked chicken instead."
+   },
+   "ar": {
+    "title": "دجاجة كاملة صغيرة",
+    "note": "دجاجة 1.2 كغ تدخل سلة كبيرة وتخرج ذهبية.",
+    "ingredients": [
+     "1 دجاجة كاملة حوالي 1.2 كغ",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة صغيرة بابريكا حلوة",
+     "1/2 ليمونة مقطعة نصفين"
+    ],
+    "steps": [
+     "جفف الدجاجة من الداخل والخارج ثم افركها بالزيت والملح والفلفل والبابريكا.",
+     "ضع قطع الليمون داخل التجويف.",
+     "سخن القلاية على 180 درجة لمدة 5 دقائق.",
+     "ضع الدجاجة في السلة وصدرها للأسفل.",
+     "اطبخ 25 دقيقة ثم اقلبها بالملقط ليصبح الصدر للأعلى.",
+     "اطبخ 20 إلى 30 دقيقة أخرى حتى يقرأ أسمك جزء في الفخذ 75 درجة.",
+     "اتركها 10 دقائق قبل التقطيع."
+    ],
+    "tip": "قارن حجم الدجاجة بالسلة قبل البدء. إذا لامست الغطاء أو العنصر العلوي فاطبخ دجاجة مفتوحة من الصدر بدلًا منها."
+   }
+  },
+  {
+   "id": "nuggets-homemade",
+   "cat": "chicken",
+   "tempC": 190,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "kids",
+    "family"
+   ],
+   "en": {
+    "title": "Homemade Chicken Nuggets",
+    "note": "Real breast meat, a crisp crumb, no additives.",
+    "ingredients": [
+     "500 g chicken breast, cut in chunks",
+     "1 egg",
+     "60 g breadcrumbs",
+     "30 g grated parmesan",
+     "1/2 tsp salt",
+     "1/2 tsp paprika",
+     "1 tbsp olive oil spray"
+    ],
+    "steps": [
+     "Blitz the chicken in a food processor to a coarse mince, about 10 pulses.",
+     "Mix the mince with the salt and paprika and shape 20 small nuggets.",
+     "Beat the egg in one bowl and mix the breadcrumbs with the parmesan in another.",
+     "Dip each nugget in egg, then in the crumbs, pressing so the crumb sticks.",
+     "Chill 10 minutes so the coating sets.",
+     "Heat the air fryer to 190 C, spray the basket, and cook 12 to 15 minutes, turning once at 7 minutes."
+    ],
+    "tip": "Chilling before cooking is what stops the crumb sliding off. Nuggets are done at 75 C in the centre."
+   },
+   "ar": {
+    "title": "ناغتس دجاج منزلي",
+    "note": "لحم صدر حقيقي وقشرة مقرمشة بلا إضافات.",
+    "ingredients": [
+     "500 غ صدر دجاج مقطع",
+     "1 بيضة",
+     "60 غ بقسماط",
+     "30 غ جبن بارميزان مبشور",
+     "1/2 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة بابريكا",
+     "1 ملعقة كبيرة زيت زيتون للرش"
+    ],
+    "steps": [
+     "افرم الدجاج في محضرة الطعام فرمًا خشنًا، حوالي 10 نبضات.",
+     "اخلط الفرمة مع الملح والبابريكا وشكل 20 قطعة صغيرة.",
+     "اخفق البيضة في وعاء واخلط البقسماط مع البارميزان في وعاء آخر.",
+     "اغمس كل قطعة في البيض ثم في البقسماط واضغط حتى يلتصق.",
+     "ضعها في الثلاجة 10 دقائق حتى تتماسك الطبقة.",
+     "سخن القلاية على 190 درجة ورش السلة واطبخ 12 إلى 15 دقيقة مع تقليب مرة عند 7 دقائق."
+    ],
+    "tip": "التبريد قبل الطبخ هو ما يمنع البقسماط من الانفصال. تنضج القطع عند 75 درجة في الوسط."
+   }
+  },
+  {
+   "id": "chicken-shawarma",
+   "cat": "chicken",
+   "tempC": 200,
+   "minutes": 16,
+   "timeMax": 20,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "middle-eastern",
+    "dinner"
+   ],
+   "en": {
+    "title": "Chicken Shawarma Strips",
+    "note": "The spice mix of a shawarma spit, in a basket.",
+    "ingredients": [
+     "800 g chicken thighs, cut in strips",
+     "2 tbsp olive oil",
+     "1 tsp ground cumin",
+     "1 tsp ground coriander",
+     "1 tsp paprika",
+     "1/2 tsp ground cinnamon",
+     "1/2 tsp turmeric",
+     "1 tsp salt",
+     "2 garlic cloves, crushed",
+     "1 tbsp lemon juice"
+    ],
+    "steps": [
+     "Mix all the spices with the oil, garlic and lemon juice to a paste.",
+     "Coat the strips and marinate 30 minutes, or overnight in the fridge.",
+     "Heat the air fryer to 200 C for 3 minutes.",
+     "Spread the strips in one layer.",
+     "Cook 8 minutes, shake, then cook 8 to 12 minutes more until the edges char.",
+     "Serve in flatbread with tahini sauce and pickles."
+    ],
+    "tip": "Thigh meat, not breast: shawarma needs the fat to stay juicy at 200 C."
+   },
+   "ar": {
+    "title": "شرائح شاورما دجاج",
+    "note": "بهارات الشاورما نفسها داخل السلة.",
+    "ingredients": [
+     "800 غ أفخاذ دجاج مقطعة شرائح",
+     "2 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة كمون مطحون",
+     "1 ملعقة صغيرة كزبرة مطحونة",
+     "1 ملعقة صغيرة بابريكا",
+     "1/2 ملعقة صغيرة قرفة مطحونة",
+     "1/2 ملعقة صغيرة كركم",
+     "1 ملعقة صغيرة ملح",
+     "2 فص ثوم مهروس",
+     "1 ملعقة كبيرة عصير ليمون"
+    ],
+    "steps": [
+     "اخلط البهارات مع الزيت والثوم وعصير الليمون حتى تصبح معجونًا.",
+     "غلف الشرائح واتركها 30 دقيقة أو ليلة كاملة في الثلاجة.",
+     "سخن القلاية على 200 درجة لمدة 3 دقائق.",
+     "وزع الشرائح في طبقة واحدة.",
+     "اطبخ 8 دقائق ثم رج السلة واطبخ 8 إلى 12 دقيقة أخرى حتى تتفحم الأطراف.",
+     "قدمها في خبز مع صلصة الطحينة والمخلل."
+    ],
+    "tip": "استخدم الأفخاذ لا الصدر: الشاورما تحتاج الدهن لتبقى طرية على 200 درجة."
+   }
+  },
+  {
+   "id": "chicken-parmesan",
+   "cat": "chicken",
+   "tempC": 190,
+   "minutes": 16,
+   "timeMax": 19,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "dinner",
+    "comfort"
+   ],
+   "en": {
+    "title": "Chicken Parmesan",
+    "note": "Crisp cutlets, melted cheese, no frying pan.",
+    "ingredients": [
+     "4 thin chicken breasts",
+     "1 egg, beaten",
+     "80 g breadcrumbs",
+     "40 g grated parmesan",
+     "1 tsp Italian herbs",
+     "1/2 tsp salt",
+     "120 g mozzarella, sliced",
+     "200 ml tomato sauce"
+    ],
+    "steps": [
+     "Mix the breadcrumbs, half the parmesan, the herbs and salt.",
+     "Dip each cutlet in egg, then in the crumb mix.",
+     "Heat the air fryer to 190 C and spray the basket.",
+     "Cook the cutlets 10 minutes, turning once at 6 minutes.",
+     "Spoon tomato sauce on each, add mozzarella and the rest of the parmesan.",
+     "Cook 5 to 8 minutes more until the cheese bubbles."
+    ],
+    "tip": "Add the sauce only after the crumb has set, or the coating turns soft."
+   },
+   "ar": {
+    "title": "دجاج بارميزان",
+    "note": "شرائح مقرمشة وجبن سائح بلا مقلاة.",
+    "ingredients": [
+     "4 صدور دجاج رقيقة",
+     "1 بيضة مخفوقة",
+     "80 غ بقسماط",
+     "40 غ بارميزان مبشور",
+     "1 ملعقة صغيرة أعشاب إيطالية",
+     "1/2 ملعقة صغيرة ملح",
+     "120 غ موزاريلا شرائح",
+     "200 مل صلصة طماطم"
+    ],
+    "steps": [
+     "اخلط البقسماط مع نصف البارميزان والأعشاب والملح.",
+     "اغمس كل شريحة في البيض ثم في خليط البقسماط.",
+     "سخن القلاية على 190 درجة ورش السلة.",
+     "اطبخ الشرائح 10 دقائق مع تقليب مرة عند 6 دقائق.",
+     "ضع الصلصة على كل شريحة ثم الموزاريلا وباقي البارميزان.",
+     "اطبخ 5 إلى 8 دقائق أخرى حتى ت bubbling الجبن."
+    ],
+    "tip": "أضف الصلصة بعد أن تتماسك القشرة، وإلا أصبحت طرية."
+   }
+  },
+  {
+   "id": "chicken-satay",
+   "cat": "chicken",
+   "tempC": 190,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "asian",
+    "dinner"
+   ],
+   "en": {
+    "title": "Chicken Satay Skewers",
+    "note": "Peanut marinade, charred edges, 15 minutes.",
+    "ingredients": [
+     "600 g chicken thigh, cubed",
+     "3 tbsp peanut butter",
+     "2 tbsp soy sauce",
+     "1 tbsp honey",
+     "1 tsp curry powder",
+     "1/2 tsp salt",
+     "8 wooden skewers, soaked"
+    ],
+    "steps": [
+     "Whisk the peanut butter, soy, honey, curry powder and salt with 3 tbsp water.",
+     "Coat the chicken and marinate 20 minutes.",
+     "Thread 4 to 5 cubes on each soaked skewer.",
+     "Heat the air fryer to 190 C for 3 minutes.",
+     "Cook 8 minutes, turn the skewers, then 4 to 7 minutes more.",
+     "Serve with the rest of the marinade warmed as a sauce."
+    ],
+    "tip": "Soak the skewers 20 minutes so they do not char before the chicken is cooked."
+   },
+   "ar": {
+    "title": "أسياخ ساتيه دجاج",
+    "note": "تتبيلة فول سوداني وأطراف محمرة في 15 دقيقة.",
+    "ingredients": [
+     "600 غ فخذ دجاج مكعبات",
+     "3 ملاعق كبيرة زبدة فول سوداني",
+     "2 ملعقة كبيرة صويا صوص",
+     "1 ملعقة كبيرة عسل",
+     "1 ملعقة صغيرة كاري بودرة",
+     "1/2 ملعقة صغيرة ملح",
+     "8 أسياخ خشب منقوعة"
+    ],
+    "steps": [
+     "اخفق زبدة الفول السوداني والصويا والعسل والكاري والملح مع 3 ملاعق ماء.",
+     "غلف الدجاج واتركه 20 دقيقة.",
+     "ضع 4 إلى 5 مكعبات في كل سيخ منقوع.",
+     "سخن القلاية على 190 درجة لمدة 3 دقائق.",
+     "اطبخ 8 دقائق ثم اقلب الأسياخ واطبخ 4 إلى 7 دقائق أخرى.",
+     "قدمها مع بقية التتبيلة مسخنة كصلصة."
+    ],
+    "tip": "انقع الأسياخ 20 دقيقة حتى لا تتفحم قبل نضج الدجاج."
+   }
+  },
+  {
+   "id": "steak-sirloin",
+   "cat": "beef",
+   "tempC": 200,
+   "minutes": 10,
+   "timeMax": 14,
+   "serves": 2,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "dinner",
+    "quick"
+   ],
+   "en": {
+    "title": "Sirloin Steak",
+    "note": "A 2.5 cm steak, crust outside, medium inside.",
+    "ingredients": [
+     "2 sirloin steaks, 2.5 cm thick",
+     "1 tbsp olive oil",
+     "1 tsp coarse salt",
+     "1/2 tsp black pepper",
+     "1 tsp butter, for resting"
+    ],
+    "steps": [
+     "Take the steaks out of the fridge 20 minutes before cooking and dry them.",
+     "Rub with oil, salt and pepper on both sides.",
+     "Heat the air fryer to 200 C for 5 minutes.",
+     "Cook 5 minutes, turn, then 5 minutes more for medium.",
+     "Check the centre with a thermometer: 54 C for medium rare, 60 C for medium.",
+     "Rest 5 minutes with the butter on top."
+    ],
+    "tip": "Thickness decides the time, not weight. A 1.5 cm steak needs about 3 minutes a side; a 4 cm one needs 7."
+   },
+   "ar": {
+    "title": "ستيك سيرلوين",
+    "note": "ستيك بسماكة 2.5 سم، قشرة محمرة ووسط متوسط النضج.",
+    "ingredients": [
+     "2 قطعة ستيك سيرلوين بسماكة 2.5 سم",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة ملح خشن",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة صغيرة زبدة للراحة"
+    ],
+    "steps": [
+     "أخرج الستيك من الثلاجة 20 دقيقة قبل الطبخ وجففه.",
+     "افركه بالزيت والملح والفلفل من الوجهين.",
+     "سخن القلاية على 200 درجة لمدة 5 دقائق.",
+     "اطبخ 5 دقائق ثم اقلب واطبخ 5 دقائق أخرى لمتوسط النضج.",
+     "افحص الوسط بالترمومتر: 54 درجة للنضج الخفيف و60 للمتوسط.",
+     "اتركه 5 دقائق مع الزبدة على الوجه."
+    ],
+    "tip": "السماكة هي التي تحدد الوقت لا الوزن. ستيك 1.5 سم يحتاج حوالي 3 دقائق لكل وجه، و4 سم يحتاج 7."
+   }
+  },
+  {
+   "id": "beef-kofta",
+   "cat": "beef",
+   "tempC": 200,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "middle-eastern",
+    "family"
+   ],
+   "en": {
+    "title": "Beef Kofta",
+    "note": "Spiced mince fingers that hold their shape.",
+    "ingredients": [
+     "600 g beef mince, 20% fat",
+     "1 onion, grated and squeezed dry",
+     "1 tsp ground cumin",
+     "1 tsp ground coriander",
+     "1/2 tsp cinnamon",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "2 tbsp chopped parsley"
+    ],
+    "steps": [
+     "Mix everything by hand for 2 minutes until the mince becomes sticky.",
+     "Shape 12 fingers about 2 cm thick.",
+     "Chill 15 minutes.",
+     "Heat the air fryer to 200 C and spray the basket.",
+     "Cook 6 minutes, turn, then 6 to 9 minutes more.",
+     "Serve with flatbread, tahini and tomato."
+    ],
+    "tip": "Squeeze the onion dry: its water makes the kofta fall apart in the basket."
+   },
+   "ar": {
+    "title": "كفتة لحم بقري",
+    "note": "أصابع مفرومة متبلة تحافظ على شكلها.",
+    "ingredients": [
+     "600 غ لحم بقري مفروم 20% دهن",
+     "1 بصلة مبشورة ومعصورة",
+     "1 ملعقة صغيرة كمون مطحون",
+     "1 ملعقة صغيرة كزبرة مطحونة",
+     "1/2 ملعقة صغيرة قرفة",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "2 ملعقة كبيرة بقدونس مفروم"
+    ],
+    "steps": [
+     "اخلط كل المكونات بيدك دقيقتين حتى يصبح المفروم لزجًا.",
+     "شكل 12 إصبعًا بسماكة 2 سم.",
+     "ضعها في الثلاجة 15 دقيقة.",
+     "سخن القلاية على 200 درجة ورش السلة.",
+     "اطبخ 6 دقائق ثم اقلب واطبخ 6 إلى 9 دقائق أخرى.",
+     "قدمها مع خبز وطحينة وطماطم."
+    ],
+    "tip": "اعصر البصل جيدًا: ماؤه يجعل الكفتة تتفتت في السلة."
+   }
+  },
+  {
+   "id": "beef-brisket-slices",
+   "cat": "beef",
+   "tempC": 160,
+   "minutes": 60,
+   "timeMax": 75,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "slow",
+    "weekend"
+   ],
+   "en": {
+    "title": "Slow Brisket Slices",
+    "note": "Low heat for an hour turns a tough cut tender.",
+    "ingredients": [
+     "800 g beef brisket, sliced 2 cm thick",
+     "1 tbsp olive oil",
+     "1 tsp smoked paprika",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "1 tsp brown sugar",
+     "100 ml beef stock"
+    ],
+    "steps": [
+     "Rub the slices with oil, paprika, salt, pepper and sugar.",
+     "Heat the air fryer to 160 C for 5 minutes.",
+     "Put the slices in the basket and pour the stock into the bottom tray, not over the meat.",
+     "Cook 30 minutes, then turn the slices.",
+     "Cook 30 to 45 minutes more, checking every 15 minutes.",
+     "The brisket is ready when a fork slides in with little resistance."
+    ],
+    "tip": "Brisket needs moisture. If your model has no bottom tray, cover the basket with foil for the first 30 minutes and uncover for the last 15 to brown."
+   },
+   "ar": {
+    "title": "شرائح بريسكيت على نار هادئة",
+    "note": "حرارة منخفضة لساعة تجعل القطعة القاسية طرية.",
+    "ingredients": [
+     "800 غ لحم بريسكيت مقطع شرائح بسماكة 2 سم",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة بابريكا مدخنة",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة صغيرة سكر بني",
+     "100 مل مرق لحم"
+    ],
+    "steps": [
+     "افرك الشرائح بالزيت والبابريكا والملح والفلفل والسكر.",
+     "سخن القلاية على 160 درجة لمدة 5 دقائق.",
+     "ضع الشرائح في السلة واسكب المرق في الصينية السفلية لا على اللحم.",
+     "اطبخ 30 دقيقة ثم اقلب الشرائح.",
+     "اطبخ 30 إلى 45 دقيقة أخرى مع فحص كل 15 دقيقة.",
+     "ينضج البريسكيت عندما تدخل الشوكة بمقاومة قليلة."
+    ],
+    "tip": "البريسكيت يحتاج رطوبة. إذا لم يكن في موديلك صينية سفلية فغط السلة بورق قصدير أول 30 دقيقة واكشفه آخر 15 دقيقة للتحمير."
+   }
+  },
+  {
+   "id": "beef-burger-patties",
+   "cat": "beef",
+   "tempC": 200,
+   "minutes": 11,
+   "timeMax": 14,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "quick",
+    "family"
+   ],
+   "en": {
+    "title": "Burger Patties",
+    "note": "Juicy patties with a browned crust and no grill.",
+    "ingredients": [
+     "500 g beef mince, 20% fat",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "1 tsp Worcestershire sauce",
+     "4 slices cheese, optional"
+    ],
+    "steps": [
+     "Mix the mince lightly with the salt, pepper and sauce. Do not overwork it.",
+     "Shape 4 patties slightly wider than the buns, with a dip in the middle.",
+     "Heat the air fryer to 200 C for 5 minutes.",
+     "Cook 6 minutes, turn, then 4 minutes for medium.",
+     "Add cheese in the last minute if you want it melted.",
+     "Rest 2 minutes before building the burger."
+    ],
+    "tip": "The dip in the middle stops the patty doming as it cooks, so the cheese and bun sit flat."
+   },
+   "ar": {
+    "title": "أقراص برغر لحم",
+    "note": "أقراص طرية بقشرة محمرة بلا شواية.",
+    "ingredients": [
+     "500 غ لحم بقري مفروم 20% دهن",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة صغيرة صوص ورشستر",
+     "4 شرائح جبن اختياري"
+    ],
+    "steps": [
+     "اخلط المفروم بلطف مع الملح والفلفل والصوص، بلا عجن زائد.",
+     "شكل 4 أقراص أعرض قليلًا من الخبز مع ضغطة خفيفة في الوسط.",
+     "سخن القلاية على 200 درجة لمدة 5 دقائق.",
+     "اطبخ 6 دقائق ثم اقلب واطبخ 4 دقائق لمتوسط النضج.",
+     "أضف الجبن في الدقيقة الأخيرة إن رغبت.",
+     "اتركها دقيقتين قبل تركيب البرغر."
+    ],
+    "tip": "الضغطة في الوسط تمنع القرص من الانتفاخ فتجلس الجبنة والخبز بشكل مستوٍ."
+   }
+  },
+  {
+   "id": "lamb-chops",
+   "cat": "beef",
+   "tempC": 200,
+   "minutes": 9,
+   "timeMax": 12,
+   "serves": 3,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "dinner",
+    "weekend"
+   ],
+   "en": {
+    "title": "Lamb Chops",
+    "note": "Rosemary and garlic, pink in the middle.",
+    "ingredients": [
+     "6 lamb chops, 2 cm thick",
+     "2 tbsp olive oil",
+     "2 garlic cloves, crushed",
+     "1 tsp dried rosemary",
+     "1 tsp salt",
+     "1/2 tsp black pepper"
+    ],
+    "steps": [
+     "Rub the chops with oil, garlic, rosemary, salt and pepper. Rest 20 minutes.",
+     "Heat the air fryer to 200 C for 5 minutes.",
+     "Stand the chops on their fat edge for 2 minutes to render it.",
+     "Lay them flat and cook 4 minutes.",
+     "Turn and cook 3 to 6 minutes more, depending on thickness.",
+     "Rest 4 minutes; the centre should read 57 C for pink."
+    ],
+    "tip": "Standing them on the fat edge first is what makes the fat crisp instead of chewy."
+   },
+   "ar": {
+    "title": "ريش غنم مشوية",
+    "note": "إكليل الجبل والثوم ووسط وردي.",
+    "ingredients": [
+     "6 ريش غنم بسماكة 2 سم",
+     "2 ملعقة كبيرة زيت زيتون",
+     "2 فص ثوم مهروس",
+     "1 ملعقة صغيرة إكليل الجبل المجفف",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود"
+    ],
+    "steps": [
+     "افرك الريش بالزيت والثوم وإكليل الجبل والملح والفلفل واتركها 20 دقيقة.",
+     "سخن القلاية على 200 درجة لمدة 5 دقائق.",
+     "أوقف الريش على حافة الدهن دقيقتين حتى يذوب الدهن.",
+     "ضعها مسطحة واطبخ 4 دقائق.",
+     "اقلب واطبخ 3 إلى 6 دقائق أخرى حسب السماكة.",
+     "اتركها 4 دقائق؛ يجب أن يقرأ الوسط 57 درجة للون الوردي."
+    ],
+    "tip": "إيقافها على حافة الدهن أولًا هو ما يجعل الدهن مقرمشًا بدل أن يكون مطاطيًا."
+   }
+  },
+  {
+   "id": "beef-stir-fry",
+   "cat": "beef",
+   "tempC": 200,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "asian",
+    "quick"
+   ],
+   "en": {
+    "title": "Beef and Pepper Stir-fry",
+    "note": "Thin strips that sear instead of steam.",
+    "ingredients": [
+     "500 g beef sirloin, sliced thin",
+     "1 tbsp soy sauce",
+     "1 tbsp oyster sauce",
+     "1 tsp cornflour",
+     "1 red pepper, sliced",
+     "1 onion, sliced",
+     "1 tbsp oil"
+    ],
+    "steps": [
+     "Toss the beef with the soy, oyster sauce and cornflour. Rest 10 minutes.",
+     "Heat the air fryer to 200 C for 5 minutes.",
+     "Cook the beef alone for 5 minutes, shaking once.",
+     "Add the pepper and onion and cook 5 to 8 minutes more, shaking twice.",
+     "Season and serve over rice."
+    ],
+    "tip": "Two stages, meat first: adding the vegetables at the start releases water and the beef stews instead of searing."
+   },
+   "ar": {
+    "title": "لحم بقري مع الفلفل",
+    "note": "شرائح رقيقة تتحمر بدل أن تتبخر.",
+    "ingredients": [
+     "500 غ ستيك بقري مقطع شرائح رقيقة",
+     "1 ملعقة كبيرة صويا صوص",
+     "1 ملعقة كبيرة صوص محار",
+     "1 ملعقة صغيرة نشا",
+     "1 فلفل أحمر مقطع",
+     "1 بصلة مقطعة",
+     "1 ملعقة كبيرة زيت"
+    ],
+    "steps": [
+     "قلب اللحم مع الصويا وصوص المحار والنشا واتركه 10 دقائق.",
+     "سخن القلاية على 200 درجة لمدة 5 دقائق.",
+     "اطبخ اللحم وحده 5 دقائق مع رجة واحدة.",
+     "أضف الفلفل والبصل واطبخ 5 إلى 8 دقائق أخرى مع رجتين.",
+     "تبل وقدمه مع الأرز."
+    ],
+    "tip": "على مرحلتين واللحم أولًا: إضافة الخضار في البداية تطلق الماء فيتطبخ اللحم بدل أن يتحمر."
+   }
+  },
+  {
+   "id": "meatballs-tomato",
+   "cat": "beef",
+   "tempC": 190,
+   "minutes": 14,
+   "timeMax": 17,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "family",
+    "dinner"
+   ],
+   "en": {
+    "title": "Meatballs in Tomato Sauce",
+    "note": "Brown in the basket, finish in the sauce.",
+    "ingredients": [
+     "500 g beef mince",
+     "40 g breadcrumbs",
+     "1 egg",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "1 tsp oregano",
+     "300 ml tomato passata",
+     "1 garlic clove, crushed"
+    ],
+    "steps": [
+     "Mix the mince, crumbs, egg, salt, pepper and oregano and roll 16 balls.",
+     "Heat the air fryer to 190 C and cook the balls 8 minutes, shaking at 4.",
+     "Warm the passata with the garlic in a pan or microwave.",
+     "Put the balls in an oven dish that fits the basket, pour the sauce over.",
+     "Cook 6 to 9 minutes more at 170 C until the sauce bubbles."
+    ],
+    "tip": "Brown first, sauce later. Balls cooked in sauce from the start stay pale and soft."
+   },
+   "ar": {
+    "title": "كرات لحم بصلصة الطماطم",
+    "note": "تحمر في السلة وتكمل في الصلصة.",
+    "ingredients": [
+     "500 غ لحم بقري مفروم",
+     "40 غ بقسماط",
+     "1 بيضة",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة صغيرة أوريغانو",
+     "300 مل صلصة طماطم",
+     "1 فص ثوم مهروس"
+    ],
+    "steps": [
+     "اخلط المفروم والبقسماط والبيض والملح والفلفل والأوريغانو وشكل 16 كرة.",
+     "سخن القلاية على 190 درجة واطبخ الكرات 8 دقائق مع رجة عند 4.",
+     "سخن صلصة الطماطم مع الثوم في مقلاة أو ميكروويف.",
+     "ضع الكرات في طبق فرن يدخل السلة واسكب الصلصة فوقها.",
+     "اطبخ 6 إلى 9 دقائق أخرى على 170 درجة حتى تغلي الصلصة."
+    ],
+    "tip": "حمّر أولًا وأضف الصلصة لاحقًا. الكرات المطبوخة في الصلصة من البداية تبقى شاحبة وطرية."
+   }
+  },
+  {
+   "id": "beef-jerky-style",
+   "cat": "beef",
+   "tempC": 70,
+   "minutes": 180,
+   "timeMax": 240,
+   "serves": 4,
+   "preheat": false,
+   "shake": false,
+   "tags": [
+    "snack",
+    "batch"
+   ],
+   "en": {
+    "title": "Air Fryer Beef Jerky",
+    "note": "A low, slow dry that needs a model with a dehydrate mode.",
+    "ingredients": [
+     "500 g lean beef, sliced 5 mm thick",
+     "3 tbsp soy sauce",
+     "1 tbsp Worcestershire sauce",
+     "1 tsp smoked paprika",
+     "1/2 tsp black pepper",
+     "1/2 tsp garlic powder"
+    ],
+    "steps": [
+     "Freeze the beef 30 minutes, then slice it thin against the grain.",
+     "Marinate 4 hours or overnight in the fridge.",
+     "Pat the slices dry; wet meat steams.",
+     "Set the air fryer to 70 C and lay the slices in one layer.",
+     "Dry 3 to 4 hours, turning every hour, until the slices bend and crack but do not snap.",
+     "Cool completely before storing in a sealed jar."
+    ],
+    "tip": "Most air fryers stop at 80 C. Above that the edges harden before the middle dries. Check your model's lowest setting first."
+   },
+   "ar": {
+    "title": "لحم مقدد بالهواء",
+    "note": "تجفيف بطيء على حرارة منخفضة يحتاج موديلًا فيه وضع تجفيف.",
+    "ingredients": [
+     "500 غ لحم بقري خالٍ من الدهن مقطع بسماكة 5 مم",
+     "3 ملاعق كبيرة صويا صوص",
+     "1 ملعقة كبيرة صوص ورشستر",
+     "1 ملعقة صغيرة بابريكا مدخنة",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "1/2 ملعقة صغيرة ثوم بودرة"
+    ],
+    "steps": [
+     "جمد اللحم 30 دقيقة ثم قطعه رقيقًا عكس اتجاه الألياف.",
+     "تبله 4 ساعات أو ليلة كاملة في الثلاجة.",
+     "جفف الشرائح بمناديل؛ اللحم المبلل يتبخر.",
+     "اضبط القلاية على 70 درجة ورتب الشرائح في طبقة واحدة.",
+     "جفف 3 إلى 4 ساعات مع تقليب كل ساعة حتى تنثني الشريحة وتتشقق بلا أن تنكسر.",
+     "اتركه يبرد تمامًا قبل حفظه في مرطبان محكم."
+    ],
+    "tip": "معظم القلايات تتوقف عند 80 درجة. فوق ذلك تتصلب الأطراف قبل أن يجف الوسط. تحقق من أدنى إعداد في موديلك أولًا."
+   }
+  },
+  {
+   "id": "salmon-fillets",
+   "cat": "fish",
+   "tempC": 180,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 2,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "quick",
+    "high-protein"
+   ],
+   "en": {
+    "title": "Salmon Fillets",
+    "note": "Crisp top, soft centre, ten minutes.",
+    "ingredients": [
+     "2 salmon fillets, 150 g each",
+     "1 tbsp olive oil",
+     "1/2 lemon",
+     "1/2 tsp salt",
+     "1/4 tsp black pepper",
+     "1 tsp chopped dill"
+    ],
+    "steps": [
+     "Dry the fillets and rub with oil, salt and pepper.",
+     "Heat the air fryer to 180 C for 3 minutes.",
+     "Place the fillets skin side down.",
+     "Cook 8 minutes for a soft centre, 10 to 13 for fully set.",
+     "Squeeze lemon over and scatter the dill."
+    ],
+    "tip": "Skin side down protects the flesh. Salmon is ready when the thickest part flakes but still looks glossy inside."
+   },
+   "ar": {
+    "title": "فيليه سلمون",
+    "note": "سطح مقرمش ووسط طري في عشر دقائق.",
+    "ingredients": [
+     "2 فيليه سلمون 150 غ لكل واحد",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1/2 ليمونة",
+     "1/2 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة صغيرة شبت مفروم"
+    ],
+    "steps": [
+     "جفف الفيليه وافركه بالزيت والملح والفلفل.",
+     "سخن القلاية على 180 درجة لمدة 3 دقائق.",
+     "ضع الفيليه والجلد للأسفل.",
+     "اطبخ 8 دقائق لوسط طري، و10 إلى 13 دقيقة لنضج كامل.",
+     "اعصر الليمون ورش الشبت."
+    ],
+    "tip": "الجلد للأسفل يحمي اللحم. ينضج السلمون عندما يتفتت أسمك جزء ويبقى لامعًا من الداخل."
+   }
+  },
+  {
+   "id": "cod-battered",
+   "cat": "fish",
+   "tempC": 200,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "fish-and-chips",
+    "family"
+   ],
+   "en": {
+    "title": "Crispy Battered Cod",
+    "note": "Fish and chips at home without a pan of oil.",
+    "ingredients": [
+     "4 cod fillets",
+     "100 g plain flour",
+     "1 tsp baking powder",
+     "150 ml cold sparkling water",
+     "1/2 tsp salt",
+     "1 tbsp oil spray"
+    ],
+    "steps": [
+     "Mix the flour, baking powder and salt, then whisk in the cold water to a thick batter.",
+     "Dry the fish, dust it with flour, then dip in the batter.",
+     "Heat the air fryer to 200 C and spray the basket well.",
+     "Cook 6 minutes, then turn carefully with a spatula.",
+     "Cook 6 to 9 minutes more until the batter is gold and hard.",
+     "Serve with chips and vinegar."
+    ],
+    "tip": "The batter must be ice cold and the basket hot. A warm batter absorbs oil and goes limp."
+   },
+   "ar": {
+    "title": "سمك كود مقرمش",
+    "note": "سمك وبطاطس في البيت بلا مقلاة زيت.",
+    "ingredients": [
+     "4 فيليه كود",
+     "100 غ طحين",
+     "1 ملعقة صغيرة بيكنج باودر",
+     "150 مل ماء غازي بارد جدًا",
+     "1/2 ملعقة صغيرة ملح",
+     "1 ملعقة كبيرة زيت للرش"
+    ],
+    "steps": [
+     "اخلط الطحين والبيكنج باودر والملح ثم أضف الماء البارد واخفق حتى تحصل على خليط سميك.",
+     "جفف السمك ورشه بالطحين ثم اغمسه في الخليط.",
+     "سخن القلاية على 200 درجة ورش السلة جيدًا.",
+     "اطبخ 6 دقائق ثم اقلب بحذر بملعقة مسطحة.",
+     "اطبخ 6 إلى 9 دقائق أخرى حتى يصبح الغلاف ذهبيًا وصلبًا.",
+     "قدمه مع البطاطس والخل."
+    ],
+    "tip": "الخليط يجب أن يكون باردًا جدًا والسلة ساخنة. الخليط الدافئ يمتص الزيت ويصبح طريًا."
+   }
+  },
+  {
+   "id": "shrimp-garlic",
+   "cat": "fish",
+   "tempC": 190,
+   "minutes": 8,
+   "timeMax": 10,
+   "serves": 3,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "quick",
+    "starter"
+   ],
+   "en": {
+    "title": "Garlic Butter Shrimp",
+    "note": "Eight minutes, no rubbery shrimp.",
+    "ingredients": [
+     "500 g large shrimp, peeled",
+     "2 tbsp melted butter",
+     "3 garlic cloves, crushed",
+     "1/2 tsp salt",
+     "1/4 tsp chilli flakes",
+     "1 tbsp lemon juice",
+     "1 tbsp parsley"
+    ],
+    "steps": [
+     "Dry the shrimp very well.",
+     "Toss with the butter, garlic, salt and chilli.",
+     "Heat the air fryer to 190 C for 3 minutes.",
+     "Cook 5 minutes, shake, then 3 to 5 minutes more.",
+     "Finish with lemon juice and parsley."
+    ],
+    "tip": "Shrimp turn rubbery one minute past done. They are ready when pink and curled into a loose C, not a tight O."
+   },
+   "ar": {
+    "title": "روبيان بالثوم والزبدة",
+    "note": "ثماني دقائق بلا روبيان مطاطي.",
+    "ingredients": [
+     "500 غ روبيان كبير مقشر",
+     "2 ملعقة كبيرة زبدة مذابة",
+     "3 فصوص ثوم مهروسة",
+     "1/2 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة رقائق فلفل",
+     "1 ملعقة كبيرة عصير ليمون",
+     "1 ملعقة كبيرة بقدونس"
+    ],
+    "steps": [
+     "جفف الروبيان جيدًا جدًا.",
+     "قلبه مع الزبدة والثوم والملح والفلفل.",
+     "سخن القلاية على 190 درجة لمدة 3 دقائق.",
+     "اطبخ 5 دقائق ثم رج السلة واطبخ 3 إلى 5 دقائق أخرى.",
+     "أنهِ بعصير الليمون والبقدونس."
+    ],
+    "tip": "الروبيان يصبح مطاطيًا بعد دقيقة من نضجه. ينضج عندما يصبح ورديًا ومنحنيًا بشكل C مفتوح لا O مغلق."
+   }
+  },
+  {
+   "id": "tilapia-fillets",
+   "cat": "fish",
+   "tempC": 190,
+   "minutes": 10,
+   "timeMax": 12,
+   "serves": 3,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "budget",
+    "quick"
+   ],
+   "en": {
+    "title": "Spiced Tilapia",
+    "note": "A cheap fillet that takes a spice crust well.",
+    "ingredients": [
+     "4 tilapia fillets",
+     "1 tbsp olive oil",
+     "1 tsp paprika",
+     "1/2 tsp cumin",
+     "1/2 tsp salt",
+     "1/4 tsp black pepper",
+     "1 tbsp lemon juice"
+    ],
+    "steps": [
+     "Mix the spices with the oil and lemon juice into a paste.",
+     "Coat the fillets on both sides.",
+     "Heat the air fryer to 190 C and line the basket with baking paper with holes punched in it, if the fillets are delicate.",
+     "Cook 6 minutes, then turn carefully.",
+     "Cook 4 to 6 minutes more until the fish flakes."
+    ],
+    "tip": "Thin fillets overcook fast. Check at 8 minutes total; if a fork twists the flesh easily, it is done."
+   },
+   "ar": {
+    "title": "بلطي متبل",
+    "note": "سمك اقتصادي يتحمل قشرة بهارات.",
+    "ingredients": [
+     "4 فيليه بلطي",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة بابريكا",
+     "1/2 ملعقة صغيرة كمون",
+     "1/2 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة كبيرة عصير ليمون"
+    ],
+    "steps": [
+     "اخلط البهارات مع الزيت وعصير الليمون حتى تصبح معجونًا.",
+     "غلف الفيليه من الوجهين.",
+     "سخن القلاية على 190 درجة وضع ورق خبز مثقوبًا في السلة إذا كان الفيليه رقيقًا.",
+     "اطبخ 6 دقائق ثم اقلب بحذر.",
+     "اطبخ 4 إلى 6 دقائق أخرى حتى يتفتت السمك."
+    ],
+    "tip": "الفيليه الرقيق ينضج بسرعة. افحص عند 8 دقائق: إذا دارت الشوكة في اللحم بسهولة فقد نضج."
+   }
+  },
+  {
+   "id": "fish-cakes",
+   "cat": "fish",
+   "tempC": 190,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "leftovers",
+    "family"
+   ],
+   "en": {
+    "title": "Fish Cakes",
+    "note": "The best use for leftover mashed potato and fish.",
+    "ingredients": [
+     "300 g cooked fish, flaked",
+     "300 g mashed potato",
+     "1 egg",
+     "2 spring onions, sliced",
+     "1/2 tsp salt",
+     "1/4 tsp black pepper",
+     "60 g breadcrumbs"
+    ],
+    "steps": [
+     "Mix the fish, potato, egg, onion, salt and pepper.",
+     "Shape 8 cakes and coat them in breadcrumbs.",
+     "Chill 20 minutes.",
+     "Heat the air fryer to 190 C and spray the basket.",
+     "Cook 6 minutes, turn, then 6 to 9 minutes more until golden."
+    ],
+    "tip": "Cold cakes hold together. Skip the chilling and they break in the basket."
+   },
+   "ar": {
+    "title": "أقراص سمك",
+    "note": "أفضل استخدام لبقايا البطاطس المهروسة والسمك.",
+    "ingredients": [
+     "300 غ سمك مطبوخ مفتت",
+     "300 غ بطاطس مهروسة",
+     "1 بيضة",
+     "2 عود بصل أخضر مقطع",
+     "1/2 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة فلفل أسود",
+     "60 غ بقسماط"
+    ],
+    "steps": [
+     "اخلط السمك والبطاطس والبيض والبصل والملح والفلفل.",
+     "شكل 8 أقراص وغلفها بالبقسماط.",
+     "ضعها في الثلاجة 20 دقيقة.",
+     "سخن القلاية على 190 درجة ورش السلة.",
+     "اطبخ 6 دقائق ثم اقلب واطبخ 6 إلى 9 دقائق أخرى حتى تصبح ذهبية."
+    ],
+    "tip": "الأقراص الباردة تتماسك. بدون تبريد تتفتت في السلة."
+   }
+  },
+  {
+   "id": "salmon-teriyaki",
+   "cat": "fish",
+   "tempC": 190,
+   "minutes": 11,
+   "timeMax": 14,
+   "serves": 2,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "asian",
+    "dinner"
+   ],
+   "en": {
+    "title": "Teriyaki Salmon",
+    "note": "A sticky glaze that sets in the last two minutes.",
+    "ingredients": [
+     "2 salmon fillets",
+     "2 tbsp soy sauce",
+     "1 tbsp honey",
+     "1 tsp rice vinegar",
+     "1 tsp grated ginger",
+     "1 tsp sesame seeds"
+    ],
+    "steps": [
+     "Mix the soy, honey, vinegar and ginger.",
+     "Brush the fillets with half the glaze and rest 10 minutes.",
+     "Heat the air fryer to 190 C.",
+     "Cook 8 minutes, then brush with the rest of the glaze.",
+     "Cook 3 to 6 minutes more until the glaze bubbles and darkens.",
+     "Scatter sesame seeds."
+    ],
+    "tip": "Honey burns. Add the second coat late and watch the last two minutes."
+   },
+   "ar": {
+    "title": "سلمون ترياكي",
+    "note": "تلميع لزج يتماسك في آخر دقيقتين.",
+    "ingredients": [
+     "2 فيليه سلمون",
+     "2 ملعقة كبيرة صويا صوص",
+     "1 ملعقة كبيرة عسل",
+     "1 ملعقة صغيرة خل أرز",
+     "1 ملعقة صغيرة زنجبيل مبشور",
+     "1 ملعقة صغيرة سمسم"
+    ],
+    "steps": [
+     "اخلط الصويا والعسل والخل والزنجبيل.",
+     "ادهن الفيليه بنصف الخليط واتركه 10 دقائق.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 8 دقائق ثم ادهن ببقية الخليط.",
+     "اطبخ 3 إلى 6 دقائق أخرى حتى يتفاعل التلميع ويغمق.",
+     "رش السمسم."
+    ],
+    "tip": "العسل يحترق. أضف الطبقة الثانية متأخرًا وراقب آخر دقيقتين."
+   }
+  },
+  {
+   "id": "calamari-rings",
+   "cat": "fish",
+   "tempC": 200,
+   "minutes": 8,
+   "timeMax": 11,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "starter",
+    "party"
+   ],
+   "en": {
+    "title": "Calamari Rings",
+    "note": "Crisp rings that stay tender.",
+    "ingredients": [
+     "500 g squid rings",
+     "100 g flour",
+     "2 eggs, beaten",
+     "120 g breadcrumbs",
+     "1/2 tsp salt",
+     "1 tsp paprika",
+     "1 tbsp oil spray"
+    ],
+    "steps": [
+     "Dry the rings thoroughly.",
+     "Roll in flour, dip in egg, then press into the breadcrumbs mixed with salt and paprika.",
+     "Chill 15 minutes.",
+     "Heat the air fryer to 200 C and spray the basket.",
+     "Cook 5 minutes, shake, then 3 to 6 minutes more until gold.",
+     "Serve with lemon and a dipping sauce."
+    ],
+    "tip": "Squid cooks in minutes. Past 11 minutes it turns to rubber, so pull the first ring out and test it."
+   },
+   "ar": {
+    "title": "حلقات كاليماري",
+    "note": "حلقات مقرمشة تبقى طرية.",
+    "ingredients": [
+     "500 غ حلقات كاليماري",
+     "100 غ طحين",
+     "2 بيضة مخفوقة",
+     "120 غ بقسماط",
+     "1/2 ملعقة صغيرة ملح",
+     "1 ملعقة صغيرة بابريكا",
+     "1 ملعقة كبيرة زيت للرش"
+    ],
+    "steps": [
+     "جفف الحلقات تمامًا.",
+     "مررها في الطحين ثم البيض ثم اضغطها في البقسماط المخلوط بالملح والبابريكا.",
+     "ضعها في الثلاجة 15 دقيقة.",
+     "سخن القلاية على 200 درجة ورش السلة.",
+     "اطبخ 5 دقائق ثم رج واطبخ 3 إلى 6 دقائق أخرى حتى تصبح ذهبية.",
+     "قدمها مع الليمون وصلصة غمس."
+    ],
+    "tip": "الكاليماري ينضج في دقائق. بعد 11 دقيقة يصبح مطاطيًا، لذا أخرج أول حلقة وجربها."
+   }
+  },
+  {
+   "id": "tuna-patties",
+   "cat": "fish",
+   "tempC": 190,
+   "minutes": 11,
+   "timeMax": 14,
+   "serves": 3,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "budget",
+    "quick"
+   ],
+   "en": {
+    "title": "Tuna Patties",
+    "note": "Pantry tuna turned into a real dinner.",
+    "ingredients": [
+     "2 tins tuna in water, drained",
+     "1 egg",
+     "50 g breadcrumbs",
+     "2 tbsp chopped parsley",
+     "1/2 small onion, grated",
+     "1/2 tsp salt",
+     "1/4 tsp black pepper"
+    ],
+    "steps": [
+     "Drain the tuna well and flake it.",
+     "Mix with the egg, crumbs, parsley, onion, salt and pepper.",
+     "Shape 6 patties and chill 15 minutes.",
+     "Heat the air fryer to 190 C and spray the basket.",
+     "Cook 6 minutes, turn, then 5 to 8 minutes more."
+    ],
+    "tip": "Drain harder than feels necessary: tuna water is what makes these fall apart."
+   },
+   "ar": {
+    "title": "أقراص تونة",
+    "note": "تونة من المؤونة تصبح عشاءً حقيقيًا.",
+    "ingredients": [
+     "2 علبة تونة بالماء مصفاة",
+     "1 بيضة",
+     "50 غ بقسماط",
+     "2 ملعقة كبيرة بقدونس مفروم",
+     "1/2 بصلة صغيرة مبشورة",
+     "1/2 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة فلفل أسود"
+    ],
+    "steps": [
+     "صف التونة جيدًا وفتتها.",
+     "اخلطها مع البيض والبقسماط والبقدونس والبصل والملح والفلفل.",
+     "شكل 6 أقراص وضعها في الثلاجة 15 دقيقة.",
+     "سخن القلاية على 190 درجة ورش السلة.",
+     "اطبخ 6 دقائق ثم اقلب واطبخ 5 إلى 8 دقائق أخرى."
+    ],
+    "tip": "صفّ التونة أكثر مما يبدو ضروريًا: ماؤها هو ما يجعل الأقراص تتفتت."
+   }
+  },
+  {
+   "id": "broccoli-crisp",
+   "cat": "vegetables",
+   "tempC": 190,
+   "minutes": 9,
+   "timeMax": 12,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "vegan"
+   ],
+   "en": {
+    "title": "Crispy Broccoli",
+    "note": "Charred florets that even broccoli haters eat.",
+    "ingredients": [
+     "1 head broccoli, cut in florets",
+     "1 tbsp olive oil",
+     "1/2 tsp salt",
+     "1/4 tsp black pepper",
+     "1 tbsp grated parmesan, optional"
+    ],
+    "steps": [
+     "Cut the florets to similar size so they cook together.",
+     "Toss with oil, salt and pepper.",
+     "Heat the air fryer to 190 C for 3 minutes.",
+     "Cook 9 to 12 minutes, shaking at 5 minutes.",
+     "Add parmesan in the last minute if using."
+    ],
+    "tip": "Dry the florets after washing. Water on the surface steams them and they never char."
+   },
+   "ar": {
+    "title": "بروكلي مقرمش",
+    "note": "زهرات محمرة يأكلها حتى من لا يحب البروكلي.",
+    "ingredients": [
+     "1 رأس بروكلي مقطع زهرات",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1/2 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة كبيرة بارميزان مبشور اختياري"
+    ],
+    "steps": [
+     "قطع الزهرات بحجم متقارب حتى تنضج معًا.",
+     "قلبها مع الزيت والملح والفلفل.",
+     "سخن القلاية على 190 درجة لمدة 3 دقائق.",
+     "اطبخ 9 إلى 12 دقيقة مع رج عند 5 دقائق.",
+     "أضف البارميزان في الدقيقة الأخيرة إن استخدمته."
+    ],
+    "tip": "جفف الزهرات بعد الغسل. الماء على السطح يبخرها فلا تتحمر أبدًا."
+   }
+  },
+  {
+   "id": "cauliflower-steaks",
+   "cat": "vegetables",
+   "tempC": 190,
+   "minutes": 14,
+   "timeMax": 18,
+   "serves": 2,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "side",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Cauliflower Steaks",
+    "note": "Thick slabs with a nutty brown edge.",
+    "ingredients": [
+     "1 cauliflower",
+     "2 tbsp olive oil",
+     "1/2 tsp salt",
+     "1/2 tsp smoked paprika",
+     "1/4 tsp black pepper"
+    ],
+    "steps": [
+     "Cut two 2 cm slices from the middle of the cauliflower so they hold together.",
+     "Brush both sides with oil and spices.",
+     "Heat the air fryer to 190 C.",
+     "Cook 8 minutes, turn with a wide spatula, then 6 to 10 minutes more."
+    ],
+    "tip": "Keep the core in the slice. A slice without core falls apart in the basket."
+   },
+   "ar": {
+    "title": "ستيك قرنبيط",
+    "note": "شرائح سميكة بحافة بنية غنية.",
+    "ingredients": [
+     "1 قرنبيط",
+     "2 ملعقة كبيرة زيت زيتون",
+     "1/2 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة بابريكا مدخنة",
+     "1/4 ملعقة صغيرة فلفل أسود"
+    ],
+    "steps": [
+     "قطع شريحتين بسماكة 2 سم من وسط القرنبيط حتى تتماسكا.",
+     "ادهن الوجهين بالزيت والبهارات.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 8 دقائق ثم اقلب بملعقة عريضة واطبخ 6 إلى 10 دقائق أخرى."
+    ],
+    "tip": "أبقِ قلب القرنبيط في الشريحة. الشريحة بلا قلب تتفتت في السلة."
+   }
+  },
+  {
+   "id": "zucchini-chips",
+   "cat": "vegetables",
+   "tempC": 190,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 3,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "low-carb"
+   ],
+   "en": {
+    "title": "Zucchini Chips",
+    "note": "Crisp rounds, not soggy discs.",
+    "ingredients": [
+     "2 zucchini, sliced 5 mm",
+     "1 tsp salt, for drawing water",
+     "1 egg",
+     "60 g breadcrumbs",
+     "30 g parmesan",
+     "1/2 tsp paprika"
+    ],
+    "steps": [
+     "Salt the slices and leave 15 minutes, then press them dry with paper.",
+     "Beat the egg; mix the crumbs, parmesan and paprika.",
+     "Dip the slices in egg then crumbs.",
+     "Heat the air fryer to 190 C and spray the basket.",
+     "Cook 8 minutes, shake, then 4 to 7 minutes more."
+    ],
+    "tip": "The salt-and-dry step is the whole recipe. Zucchini is mostly water and it has to leave before the crumb can crisp."
+   },
+   "ar": {
+    "title": "رقائق كوسا",
+    "note": "دوائر مقرمشة لا طرية.",
+    "ingredients": [
+     "2 كوسا مقطعة بسماكة 5 مم",
+     "1 ملعقة صغيرة ملح لسحب الماء",
+     "1 بيضة",
+     "60 غ بقسماط",
+     "30 غ بارميزان",
+     "1/2 ملعقة صغيرة بابريكا"
+    ],
+    "steps": [
+     "رش الشرائح بالملح واتركها 15 دقيقة ثم اضغطها بمناديل.",
+     "اخفق البيضة واخلط البقسماط والبارميزان والبابريكا.",
+     "اغمس الشرائح في البيض ثم البقسماط.",
+     "سخن القلاية على 190 درجة ورش السلة.",
+     "اطبخ 8 دقائق ثم رج واطبخ 4 إلى 7 دقائق أخرى."
+    ],
+    "tip": "خطوة الملح والتجفيف هي الوصفة كلها. الكوسا معظمها ماء ويجب أن يخرج قبل أن يقرمش الغلاف."
+   }
+  },
+  {
+   "id": "bell-peppers-onion",
+   "cat": "vegetables",
+   "tempC": 200,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "vegan"
+   ],
+   "en": {
+    "title": "Roasted Peppers and Onion",
+    "note": "Sweet edges, still with a bite.",
+    "ingredients": [
+     "2 bell peppers, cut in strips",
+     "1 red onion, in wedges",
+     "1 tbsp olive oil",
+     "1/2 tsp salt",
+     "1/2 tsp dried oregano"
+    ],
+    "steps": [
+     "Cut the vegetables to a similar thickness.",
+     "Toss with oil, salt and oregano.",
+     "Heat the air fryer to 200 C.",
+     "Cook 12 to 15 minutes, shaking twice."
+    ],
+    "tip": "Onion wedges need the root left on, or the layers separate and burn at the tips."
+   },
+   "ar": {
+    "title": "فلفل وبصل مشوي",
+    "note": "أطراف حلوة مع قوام مقرمش.",
+    "ingredients": [
+     "2 فلفل ملون مقطع شرائح",
+     "1 بصلة حمراء أرباع",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1/2 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة أوريغانو مجفف"
+    ],
+    "steps": [
+     "قطع الخضار بسماكة متقاربة.",
+     "قلبها مع الزيت والملح والأوريغانو.",
+     "سخن القلاية على 200 درجة.",
+     "اطبخ 12 إلى 15 دقيقة مع رج مرتين."
+    ],
+    "tip": "أرباع البصل تحتاج إبقاء الجذر، وإلا انفصلت الطبقات واحترقت الأطراف."
+   }
+  },
+  {
+   "id": "mushrooms-garlic",
+   "cat": "vegetables",
+   "tempC": 190,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 3,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "quick"
+   ],
+   "en": {
+    "title": "Garlic Mushrooms",
+    "note": "Deep brown, meaty, not watery.",
+    "ingredients": [
+     "400 g button mushrooms",
+     "1 tbsp olive oil",
+     "2 garlic cloves, crushed",
+     "1/2 tsp salt",
+     "1 tbsp parsley"
+    ],
+    "steps": [
+     "Wipe the mushrooms clean; do not soak them.",
+     "Toss with oil, garlic and salt.",
+     "Heat the air fryer to 190 C.",
+     "Cook 10 to 13 minutes, shaking at 5 and 9 minutes.",
+     "Add parsley at the end."
+    ],
+    "tip": "Do not crowd the basket. Mushrooms release a lot of water and need space to brown rather than boil."
+   },
+   "ar": {
+    "title": "مشروم بالثوم",
+    "note": "بني غامق وغني لا مائي.",
+    "ingredients": [
+     "400 غ مشروم صغير",
+     "1 ملعقة كبيرة زيت زيتون",
+     "2 فص ثوم مهروس",
+     "1/2 ملعقة صغيرة ملح",
+     "1 ملعقة كبيرة بقدونس"
+    ],
+    "steps": [
+     "امسح المشروم نظيفًا ولا تنقعه في الماء.",
+     "قلبه مع الزيت والثوم والملح.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 10 إلى 13 دقيقة مع رج عند 5 و9 دقائق.",
+     "أضف البقدونس في النهاية."
+    ],
+    "tip": "لا تزدحم السلة. المشروم يطلق ماءً كثيرًا ويحتاج مساحة ليتحمر لا ليغلي."
+   }
+  },
+  {
+   "id": "green-beans",
+   "cat": "vegetables",
+   "tempC": 190,
+   "minutes": 9,
+   "timeMax": 12,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "vegan"
+   ],
+   "en": {
+    "title": "Blistered Green Beans",
+    "note": "Wrinkled skin, sweet inside.",
+    "ingredients": [
+     "400 g green beans, trimmed",
+     "1 tbsp olive oil",
+     "1/2 tsp salt",
+     "2 garlic cloves, sliced",
+     "1 tsp sesame seeds"
+    ],
+    "steps": [
+     "Dry the beans after washing.",
+     "Toss with oil, salt and garlic.",
+     "Heat the air fryer to 190 C.",
+     "Cook 9 to 12 minutes, shaking twice, until the skins wrinkle.",
+     "Scatter sesame seeds."
+    ],
+    "tip": "Thin beans cook in 9 minutes and thick ones need 12. Test one at 9 and decide."
+   },
+   "ar": {
+    "title": "فاصوليا خضراء مشوية",
+    "note": "قشرة متجعدة وقلب حلو.",
+    "ingredients": [
+     "400 غ فاصوليا خضراء منظفة",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1/2 ملعقة صغيرة ملح",
+     "2 فص ثوم مقطع",
+     "1 ملعقة صغيرة سمسم"
+    ],
+    "steps": [
+     "جفف الفاصوليا بعد الغسل.",
+     "قلبها مع الزيت والملح والثوم.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 9 إلى 12 دقيقة مع رج مرتين حتى تتجعد القشرة.",
+     "رش السمسم."
+    ],
+    "tip": "الفاصوليا الرقيقة تنضج في 9 دقائق والسميكة تحتاج 12. جرب واحدة عند 9 وقرر."
+   }
+  },
+  {
+   "id": "stuffed-peppers",
+   "cat": "vegetables",
+   "tempC": 180,
+   "minutes": 20,
+   "timeMax": 25,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "dinner",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Stuffed Peppers",
+    "note": "Rice, tomato and herbs baked in a pepper cup.",
+    "ingredients": [
+     "4 bell peppers, halved and seeded",
+     "150 g cooked rice",
+     "200 g chopped tomatoes",
+     "1 small onion, chopped",
+     "1 tsp paprika",
+     "1/2 tsp salt",
+     "80 g grated cheese"
+    ],
+    "steps": [
+     "Mix the rice, tomato, onion, paprika and salt.",
+     "Fill the pepper halves and top with cheese.",
+     "Heat the air fryer to 180 C.",
+     "Stand the halves in the basket, filling up.",
+     "Cook 20 to 25 minutes until the pepper is soft and the cheese browns."
+    ],
+    "tip": "Pre-cook firm rice or the filling stays crunchy while the pepper softens."
+   },
+   "ar": {
+    "title": "فلفل محشي",
+    "note": "أرز وطماطم وأعشاب داخل كوب فلفل.",
+    "ingredients": [
+     "4 فلفل ملون مقطع نصفين ومنزوع البذور",
+     "150 غ أرز مطبوخ",
+     "200 غ طماطم مفرومة",
+     "1 بصلة صغيرة مفرومة",
+     "1 ملعقة صغيرة بابريكا",
+     "1/2 ملعقة صغيرة ملح",
+     "80 غ جبن مبشور"
+    ],
+    "steps": [
+     "اخلط الأرز والطماطم والبصل والبابريكا والملح.",
+     "احشِ أنصاف الفلفل وضع الجبن على الوجه.",
+     "سخن القلاية على 180 درجة.",
+     "ضع الأنصاف في السلة والحشوة للأعلى.",
+     "اطبخ 20 إلى 25 دقيقة حتى يلين الفلفل ويتحمر الجبن."
+    ],
+    "tip": "استخدم أرزًا مطبوخًا مسبقًا وإلا بقيت الحشوة مقرمشة بينما يلين الفلفل."
+   }
+  },
+  {
+   "id": "eggplant-cubes",
+   "cat": "vegetables",
+   "tempC": 190,
+   "minutes": 14,
+   "timeMax": 18,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "vegan"
+   ],
+   "en": {
+    "title": "Crispy Eggplant Cubes",
+    "note": "No oil bath, no soggy centre.",
+    "ingredients": [
+     "1 large eggplant, cubed 3 cm",
+     "1 tbsp olive oil",
+     "1 tsp salt",
+     "1/2 tsp paprika",
+     "1 tbsp cornflour"
+    ],
+    "steps": [
+     "Salt the cubes 15 minutes, then pat dry.",
+     "Toss with cornflour first, then oil and paprika.",
+     "Heat the air fryer to 190 C.",
+     "Cook 14 to 18 minutes, shaking every 5 minutes."
+    ],
+    "tip": "A light dusting of cornflour gives the crust that eggplant otherwise never gets in an air fryer."
+   },
+   "ar": {
+    "title": "مكعبات باذنجان مقرمشة",
+    "note": "بلا بركة زيت وبلا وسط طري.",
+    "ingredients": [
+     "1 باذنجان كبير مكعبات 3 سم",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة بابريكا",
+     "1 ملعقة كبيرة نشا"
+    ],
+    "steps": [
+     "رش المكعبات بالملح 15 دقيقة ثم جففها.",
+     "قلبها بالنشا أولًا ثم بالزيت والبابريكا.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 14 إلى 18 دقيقة مع رج كل 5 دقائق."
+    ],
+    "tip": "طبقة خفيفة من النشا تعطي القشرة التي لا يحصل عليها الباذنجان في القلاية الهوائية بدونها."
+   }
+  },
+  {
+   "id": "fries-frozen",
+   "cat": "potatoes",
+   "tempC": 200,
+   "minutes": 16,
+   "timeMax": 20,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "quick",
+    "family"
+   ],
+   "en": {
+    "title": "Frozen French Fries",
+    "note": "The everyday bag, done properly.",
+    "ingredients": [
+     "600 g frozen french fries",
+     "1 tsp oil, optional",
+     "1/2 tsp salt"
+    ],
+    "steps": [
+     "Heat the air fryer to 200 C for 4 minutes.",
+     "Tip the fries in straight from the freezer; do not thaw them.",
+     "Cook 8 minutes, then shake the basket firmly.",
+     "Cook 8 to 12 minutes more, shaking once, until the edges are crisp.",
+     "Salt immediately out of the basket."
+    ],
+    "tip": "Half a basket at a time. Frozen fries piled high come out pale and soft, and the bag's own instructions usually assume a bigger basket than yours."
+   },
+   "ar": {
+    "title": "بطاطس مقلية مجمدة",
+    "note": "كيس البطاطس اليومي، لكن بالطريقة الصحيحة.",
+    "ingredients": [
+     "600 غ بطاطس مقلية مجمدة",
+     "1 ملعقة صغيرة زيت اختياري",
+     "1/2 ملعقة صغيرة ملح"
+    ],
+    "steps": [
+     "سخن القلاية على 200 درجة لمدة 4 دقائق.",
+     "اسكب البطاطس من الفريزر مباشرة بلا إذابة.",
+     "اطبخ 8 دقائق ثم رج السلة بقوة.",
+     "اطبخ 8 إلى 12 دقيقة أخرى مع رجة واحدة حتى تقرمش الأطراف.",
+     "رش الملح فورًا بعد الإخراج."
+    ],
+    "tip": "نصف سلة في كل مرة. البطاطس المكدسة تخرج شاحبة وطرية، وتعليمات الكيس عادة تفترض سلة أكبر من سلتك."
+   }
+  },
+  {
+   "id": "wedges",
+   "cat": "potatoes",
+   "tempC": 200,
+   "minutes": 22,
+   "timeMax": 26,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "family"
+   ],
+   "en": {
+    "title": "Potato Wedges",
+    "note": "Skin on, rosemary, crisp edges.",
+    "ingredients": [
+     "800 g potatoes, cut in wedges",
+     "1 tbsp olive oil",
+     "1 tsp salt",
+     "1 tsp paprika",
+     "1 tsp dried rosemary"
+    ],
+    "steps": [
+     "Cut the potatoes into wedges 2 cm at the thick edge.",
+     "Soak in cold water 15 minutes, then dry them well.",
+     "Toss with oil, salt, paprika and rosemary.",
+     "Heat the air fryer to 200 C.",
+     "Cook 22 to 26 minutes, shaking every 8 minutes."
+    ],
+    "tip": "Soaking washes off surface starch, which is the difference between crisp wedges and pale ones."
+   },
+   "ar": {
+    "title": "بطاطس ودجز",
+    "note": "بالقشرة مع إكليل الجبل وأطراف مقرمشة.",
+    "ingredients": [
+     "800 غ بطاطس مقطعة ودجز",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة ملح",
+     "1 ملعقة صغيرة بابريكا",
+     "1 ملعقة صغيرة إكليل جبل مجفف"
+    ],
+    "steps": [
+     "قطع البطاطس ودجز بسماكة 2 سم من الحافة العريضة.",
+     "انقعها في ماء بارد 15 دقيقة ثم جففها جيدًا.",
+     "قلبها مع الزيت والملح والبابريكا وإكليل الجبل.",
+     "سخن القلاية على 200 درجة.",
+     "اطبخ 22 إلى 26 دقيقة مع رج كل 8 دقائق."
+    ],
+    "tip": "النقع يزيل النشا السطحي، وهو الفرق بين ودجز مقرمشة وأخرى شاحبة."
+   }
+  },
+  {
+   "id": "roast-potatoes",
+   "cat": "potatoes",
+   "tempC": 190,
+   "minutes": 24,
+   "timeMax": 28,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "vegan"
+   ],
+   "en": {
+    "title": "Roast Potatoes",
+    "note": "Fluffy inside, glassy and crisp outside.",
+    "ingredients": [
+     "900 g potatoes, in 4 cm chunks",
+     "1 tbsp olive oil",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "2 sprigs thyme"
+    ],
+    "steps": [
+     "Boil the chunks 6 minutes, drain, and shake them in the pan to rough up the surface.",
+     "Toss with oil, salt, pepper and thyme.",
+     "Heat the air fryer to 190 C.",
+     "Cook 24 to 28 minutes, shaking every 8 minutes."
+    ],
+    "tip": "The rough surface from shaking is what holds the crunch. Skip the boil and they taste good but never crunch like roast potatoes."
+   },
+   "ar": {
+    "title": "بطاطس مشوية",
+    "note": "طرية من الداخل ومقرمشة من الخارج.",
+    "ingredients": [
+     "900 غ بطاطس مقطعة 4 سم",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "2 عود زعتر"
+    ],
+    "steps": [
+     "اسلق البطاطس 6 دقائق ثم صفيها ورجها في القدر لتخشين السطح.",
+     "قلبها مع الزيت والملح والفلفل والزعتر.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 24 إلى 28 دقيقة مع رج كل 8 دقائق."
+    ],
+    "tip": "السطح الخشن من الرج هو ما يحفظ القرمشة. بدون السلق تصبح لذيذة لكن بلا قرمشة البطاطس المشوية."
+   }
+  },
+  {
+   "id": "sweet-potato-cubes",
+   "cat": "potatoes",
+   "tempC": 190,
+   "minutes": 16,
+   "timeMax": 20,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "vegan"
+   ],
+   "en": {
+    "title": "Sweet Potato Cubes",
+    "note": "Caramelised edges without burning.",
+    "ingredients": [
+     "700 g sweet potato, cubed 3 cm",
+     "1 tbsp olive oil",
+     "1/2 tsp salt",
+     "1/2 tsp cinnamon",
+     "1/4 tsp chilli flakes"
+    ],
+    "steps": [
+     "Cube the sweet potato evenly.",
+     "Toss with oil, salt, cinnamon and chilli.",
+     "Heat the air fryer to 190 C.",
+     "Cook 16 to 20 minutes, shaking every 5 minutes."
+    ],
+    "tip": "Sweet potato browns before it softens, so keep the pieces even and shake often."
+   },
+   "ar": {
+    "title": "مكعبات بطاطا حلوة",
+    "note": "أطراف مكرملة بلا احتراق.",
+    "ingredients": [
+     "700 غ بطاطا حلوة مكعبات 3 سم",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1/2 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة قرفة",
+     "1/4 ملعقة صغيرة رقائق فلفل"
+    ],
+    "steps": [
+     "قطع البطاطا بمكعبات متساوية.",
+     "قلبها مع الزيت والملح والقرفة والفلفل.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 16 إلى 20 دقيقة مع رج كل 5 دقائق."
+    ],
+    "tip": "البطاطا الحلوة تتحمر قبل أن تلين، لذا اجعل القطع متساوية ورج كثيرًا."
+   }
+  },
+  {
+   "id": "hash-browns",
+   "cat": "potatoes",
+   "tempC": 190,
+   "minutes": 14,
+   "timeMax": 17,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "breakfast",
+    "family"
+   ],
+   "en": {
+    "title": "Hash Browns",
+    "note": "Crisp patties for a weekend breakfast.",
+    "ingredients": [
+     "600 g potatoes, grated",
+     "1 small onion, grated",
+     "1 egg",
+     "2 tbsp cornflour",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "1 tbsp oil"
+    ],
+    "steps": [
+     "Squeeze the grated potato and onion in a clean cloth until dry.",
+     "Mix with the egg, cornflour, salt and pepper.",
+     "Shape 8 flat patties.",
+     "Heat the air fryer to 190 C and brush the basket with oil.",
+     "Cook 7 minutes, turn, then 7 to 10 minutes more."
+    ],
+    "tip": "Squeeze until your hands ache. The drier the mix, the crisper the hash brown."
+   },
+   "ar": {
+    "title": "هاش براون",
+    "note": "أقراص مقرمشة لفطور نهاية الأسبوع.",
+    "ingredients": [
+     "600 غ بطاطس مبشورة",
+     "1 بصلة صغيرة مبشورة",
+     "1 بيضة",
+     "2 ملعقة كبيرة نشا",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة كبيرة زيت"
+    ],
+    "steps": [
+     "اعصر البطاطس والبصل المبشورين في قماش نظيف حتى يجفا.",
+     "اخلطهما مع البيض والنشا والملح والفلفل.",
+     "شكل 8 أقراص مسطحة.",
+     "سخن القلاية على 190 درجة وادهن السلة بالزيت.",
+     "اطبخ 7 دقائق ثم اقلب واطبخ 7 إلى 10 دقائق أخرى."
+    ],
+    "tip": "اعصر حتى تتعب يداك. كلما جف الخليط زادت القرمشة."
+   }
+  },
+  {
+   "id": "potato-gratin",
+   "cat": "potatoes",
+   "tempC": 170,
+   "minutes": 35,
+   "timeMax": 45,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "comfort",
+    "side"
+   ],
+   "en": {
+    "title": "Potato Gratin",
+    "note": "Thin slices, cream, a browned top.",
+    "ingredients": [
+     "700 g potatoes, sliced 3 mm",
+     "200 ml cream",
+     "100 ml milk",
+     "1 garlic clove, crushed",
+     "1 tsp salt",
+     "1/2 tsp nutmeg",
+     "60 g grated cheese"
+    ],
+    "steps": [
+     "Layer the slices in a dish that fits the basket.",
+     "Mix the cream, milk, garlic, salt and nutmeg and pour over.",
+     "Top with cheese.",
+     "Heat the air fryer to 170 C and cook 35 to 45 minutes.",
+     "Cover with foil for the first 25 minutes, then uncover to brown."
+    ],
+    "tip": "A dish that fits with a 2 cm gap all round is the difference between cooked and burnt edges."
+   },
+   "ar": {
+    "title": "غراتان بطاطس",
+    "note": "شرائح رقيقة وكريمة ووجه محمر.",
+    "ingredients": [
+     "700 غ بطاطس مقطعة 3 مم",
+     "200 مل كريمة",
+     "100 مل حليب",
+     "1 فص ثوم مهروس",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة جوزة الطيب",
+     "60 غ جبن مبشور"
+    ],
+    "steps": [
+     "رتب الشرائح في طبق يدخل السلة.",
+     "اخلط الكريمة والحليب والثوم والملح وجوزة الطيب واسكب فوقها.",
+     "ضع الجبن على الوجه.",
+     "سخن القلاية على 170 درجة واطبخ 35 إلى 45 دقيقة.",
+     "غطِ بورق قصدير أول 25 دقيقة ثم اكشف للتحمير."
+    ],
+    "tip": "الطبق الذي يدخل بفراغ 2 سم من كل جهة هو الفرق بين نضج كامل وأطراف محترقة."
+   }
+  },
+  {
+   "id": "potato-wedges-rosemary-parmesan",
+   "cat": "potatoes",
+   "tempC": 200,
+   "minutes": 20,
+   "timeMax": 24,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "side",
+    "party"
+   ],
+   "en": {
+    "title": "Parmesan Potato Bites",
+    "note": "Small potatoes, crushed, then crisped.",
+    "ingredients": [
+     "700 g baby potatoes",
+     "1 tbsp olive oil",
+     "1 tsp salt",
+     "1/2 tsp black pepper",
+     "40 g parmesan, grated"
+    ],
+    "steps": [
+     "Boil the potatoes 10 minutes and drain.",
+     "Press each one flat with the base of a glass.",
+     "Brush with oil and season.",
+     "Heat the air fryer to 200 C.",
+     "Cook 20 to 24 minutes, turning once, and scatter parmesan in the last 3 minutes."
+    ],
+    "tip": "Crushing opens the potato so the surface crisps instead of just the skin."
+   },
+   "ar": {
+    "title": "بطاطس صغيرة بالبارميزان",
+    "note": "بطاطس صغيرة مضغوطة ثم مقرمشة.",
+    "ingredients": [
+     "700 غ بطاطس صغيرة",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة فلفل أسود",
+     "40 غ بارميزان مبشور"
+    ],
+    "steps": [
+     "اسلق البطاطس 10 دقائق وصفيها.",
+     "اضغط كل حبة بقاعدة كأس حتى تتفتح.",
+     "ادهنها بالزيت وتبلها.",
+     "سخن القلاية على 200 درجة.",
+     "اطبخ 20 إلى 24 دقيقة مع تقليب مرة ورش البارميزان في آخر 3 دقائق."
+    ],
+    "tip": "الضغط يفتح البطاطس فيتحمر سطحها لا قشرتها فقط."
+   }
+  },
+  {
+   "id": "eggs-baked",
+   "cat": "breakfast",
+   "tempC": 170,
+   "minutes": 8,
+   "timeMax": 11,
+   "serves": 2,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "quick",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Baked Eggs in Ramekins",
+    "note": "Set whites, runny yolks, no pan.",
+    "ingredients": [
+     "4 eggs",
+     "2 tbsp cream",
+     "2 tsp butter",
+     "1/4 tsp salt",
+     "1/4 tsp black pepper",
+     "1 tbsp chives"
+    ],
+    "steps": [
+     "Butter two ramekins that fit the basket.",
+     "Crack two eggs into each and pour a tablespoon of cream over.",
+     "Heat the air fryer to 170 C for 3 minutes.",
+     "Cook 8 to 11 minutes, checking at 8.",
+     "Season and add chives."
+    ],
+    "tip": "Ramekins, not a flat dish: the walls keep the whites from spreading thin and setting hard."
+   },
+   "ar": {
+    "title": "بيض مخبوز في أطباق صغيرة",
+    "note": "بياض متماسك وصفار سائل بلا مقلاة.",
+    "ingredients": [
+     "4 بيضات",
+     "2 ملعقة كبيرة كريمة",
+     "2 ملعقة صغيرة زبدة",
+     "1/4 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة فلفل أسود",
+     "1 ملعقة كبيرة ثوم معمر"
+    ],
+    "steps": [
+     "ادهن طبقين صغيرين يدخلان السلة بالزبدة.",
+     "اكسر بيضتين في كل طبق واسكب ملعقة كريمة فوقهما.",
+     "سخن القلاية على 170 درجة لمدة 3 دقائق.",
+     "اطبخ 8 إلى 11 دقيقة مع فحص عند 8.",
+     "تبل وأضف الثوم المعمر."
+    ],
+    "tip": "أطباق صغيرة لا طبق مسطح: الحواف تمنع البياض من الانتشار والتماسك القاسي."
+   }
+  },
+  {
+   "id": "french-toast",
+   "cat": "breakfast",
+   "tempC": 180,
+   "minutes": 9,
+   "timeMax": 12,
+   "serves": 3,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "family",
+    "sweet"
+   ],
+   "en": {
+    "title": "French Toast",
+    "note": "Golden outside, custardy inside.",
+    "ingredients": [
+     "6 slices bread, a day old",
+     "2 eggs",
+     "150 ml milk",
+     "1 tbsp sugar",
+     "1/2 tsp cinnamon",
+     "1 tsp butter, melted"
+    ],
+    "steps": [
+     "Whisk the eggs, milk, sugar and cinnamon.",
+     "Dip each slice for 20 seconds a side; do not soak it.",
+     "Brush the basket with melted butter.",
+     "Heat the air fryer to 180 C.",
+     "Cook 5 minutes, turn, then 4 to 7 minutes more."
+    ],
+    "tip": "Day-old bread is the point. Fresh bread falls apart and soaks up too much custard."
+   },
+   "ar": {
+    "title": "خبز فرنسي محمص",
+    "note": "ذهبي من الخارج وطري كالكاسترد من الداخل.",
+    "ingredients": [
+     "6 شرائح خبز عمرها يوم",
+     "2 بيضة",
+     "150 مل حليب",
+     "1 ملعقة كبيرة سكر",
+     "1/2 ملعقة صغيرة قرفة",
+     "1 ملعقة صغيرة زبدة مذابة"
+    ],
+    "steps": [
+     "اخفق البيض والحليب والسكر والقرفة.",
+     "اغمس كل شريحة 20 ثانية لكل وجه بلا نقع.",
+     "ادهن السلة بالزبدة المذابة.",
+     "سخن القلاية على 180 درجة.",
+     "اطبخ 5 دقائق ثم اقلب واطبخ 4 إلى 7 دقائق أخرى."
+    ],
+    "tip": "خبز اليوم السابق هو المقصود. الخبز الطازج يتفتت ويمتص كاسترد أكثر من اللازم."
+   }
+  },
+  {
+   "id": "bacon",
+   "cat": "breakfast",
+   "tempC": 180,
+   "minutes": 8,
+   "timeMax": 10,
+   "serves": 3,
+   "preheat": false,
+   "shake": false,
+   "tags": [
+    "quick",
+    "family"
+   ],
+   "en": {
+    "title": "Bacon",
+    "note": "Flat, crisp strips without the splatter.",
+    "ingredients": [
+     "8 rashers bacon",
+     "A pinch of black pepper, optional",
+     "A light drizzle of maple syrup, optional"
+    ],
+    "steps": [
+     "Lay the rashers in a single layer, not overlapping.",
+     "Set the air fryer to 180 C without preheating.",
+     "Cook 5 minutes, then check.",
+     "Turn and cook 3 to 5 minutes more depending on thickness.",
+     "Drain on kitchen paper."
+    ],
+    "tip": "No preheat for bacon: it renders slowly from a cold start and stays flat instead of curling."
+   },
+   "ar": {
+    "title": "لحم مقدد",
+    "note": "شرائح مسطحة ومقرمشة بلا تناثر.",
+    "ingredients": [
+     "8 شرائح لحم مقدد",
+     "رشة فلفل أسود اختياري",
+     "رشة خفيفة من شراب القيقب اختياري"
+    ],
+    "steps": [
+     "رتب الشرائح في طبقة واحدة بلا تراكب.",
+     "اضبط القلاية على 180 درجة بلا تسخين مسبق.",
+     "اطبخ 5 دقائق ثم افحص.",
+     "اقلب واطبخ 3 إلى 5 دقائق أخرى حسب السماكة.",
+     "ضعها على منديل لتتخلص من الدهن."
+    ],
+    "tip": "بلا تسخين مسبق للحم المقدد: يذوب دهنه ببطء من البداية الباردة ويبقى مسطحًا بدل أن يتجعد."
+   }
+  },
+  {
+   "id": "breakfast-potatoes",
+   "cat": "breakfast",
+   "tempC": 190,
+   "minutes": 16,
+   "timeMax": 20,
+   "serves": 3,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "family",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Breakfast Potatoes",
+    "note": "Diced potato with pepper and onion.",
+    "ingredients": [
+     "500 g potatoes, diced 1.5 cm",
+     "1/2 onion, diced",
+     "1/2 green pepper, diced",
+     "1 tbsp oil",
+     "1/2 tsp salt",
+     "1/2 tsp paprika"
+    ],
+    "steps": [
+     "Toss everything together in a bowl.",
+     "Heat the air fryer to 190 C.",
+     "Cook 16 to 20 minutes, shaking every 5 minutes.",
+     "Season again out of the basket."
+    ],
+    "tip": "Dice small and even. A 1.5 cm dice cooks through in the same time the outside browns."
+   },
+   "ar": {
+    "title": "بطاطس الفطور",
+    "note": "مكعبات بطاطس مع فلفل وبصل.",
+    "ingredients": [
+     "500 غ بطاطس مكعبات 1.5 سم",
+     "1/2 بصلة مكعبات",
+     "1/2 فلفل أخضر مكعبات",
+     "1 ملعقة كبيرة زيت",
+     "1/2 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة بابريكا"
+    ],
+    "steps": [
+     "قلب كل المكونات في وعاء.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 16 إلى 20 دقيقة مع رج كل 5 دقائق.",
+     "تبل مرة أخرى بعد الإخراج."
+    ],
+    "tip": "قطع المكعبات صغيرة ومتساوية. مكعب 1.5 سم ينضج في نفس وقت تحمر السطح."
+   }
+  },
+  {
+   "id": "shakshuka-style-eggs",
+   "cat": "breakfast",
+   "tempC": 170,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 2,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "middle-eastern",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Eggs in Tomato",
+    "note": "A shakshuka base baked in a dish in the basket.",
+    "ingredients": [
+     "4 eggs",
+     "250 ml tomato passata",
+     "1/2 onion, chopped",
+     "1/2 tsp cumin",
+     "1/2 tsp paprika",
+     "1/2 tsp salt",
+     "1 tbsp olive oil"
+    ],
+    "steps": [
+     "Cook the onion in the oil for 2 minutes in a pan, then add the passata and spices and simmer 3 minutes.",
+     "Pour into a dish that fits the basket and make four wells.",
+     "Crack an egg into each well.",
+     "Heat the air fryer to 170 C and cook 12 to 15 minutes.",
+     "Cover with foil for the first 8 minutes so the yolks stay soft."
+    ],
+    "tip": "The sauce must be hot before the eggs go in, or the whites set before the tomato is ready."
+   },
+   "ar": {
+    "title": "بيض بالطماطم",
+    "note": "قاعدة شكشوكة تُخبز في طبق داخل السلة.",
+    "ingredients": [
+     "4 بيضات",
+     "250 مل صلصة طماطم",
+     "1/2 بصلة مفرومة",
+     "1/2 ملعقة صغيرة كمون",
+     "1/2 ملعقة صغيرة بابريكا",
+     "1/2 ملعقة صغيرة ملح",
+     "1 ملعقة كبيرة زيت زيتون"
+    ],
+    "steps": [
+     "اطبخ البصل في الزيت دقيقتين في مقلاة ثم أضف الصلصة والبهارات واتركها 3 دقائق.",
+     "اسكبها في طبق يدخل السلة واعمل أربع حفر.",
+     "اكسر بيضة في كل حفرة.",
+     "سخن القلاية على 170 درجة واطبخ 12 إلى 15 دقيقة.",
+     "غطِ بورق قصدير أول 8 دقائق ليبقى الصفار طريًا."
+    ],
+    "tip": "الصلصة يجب أن تكون ساخنة قبل إضافة البيض، وإلا تماسك البياض قبل أن تجهز الطماطم."
+   }
+  },
+  {
+   "id": "croissant-warm",
+   "cat": "breakfast",
+   "tempC": 160,
+   "minutes": 5,
+   "timeMax": 7,
+   "serves": 2,
+   "preheat": false,
+   "shake": false,
+   "tags": [
+    "quick",
+    "sweet"
+   ],
+   "en": {
+    "title": "Warm Croissants",
+    "note": "Bakery-fresh in five minutes.",
+    "ingredients": [
+     "2 croissants",
+     "1 tsp butter, optional",
+     "Jam or honey, to serve"
+    ],
+    "steps": [
+     "Set the air fryer to 160 C, no preheat.",
+     "Put the croissants in, not touching.",
+     "Cook 5 to 7 minutes until the outside is crisp and the inside warm.",
+     "Rest 1 minute before eating."
+    ],
+    "tip": "160 C, not 190: a croissant browns long before it is warm in the middle at higher heat."
+   },
+   "ar": {
+    "title": "كرواسون دافئ",
+    "note": "طازج كالمخبز في خمس دقائق.",
+    "ingredients": [
+     "2 كرواسون",
+     "1 ملعقة صغيرة زبدة اختياري",
+     "مربى أو عسل للتقديم"
+    ],
+    "steps": [
+     "اضبط القلاية على 160 درجة بلا تسخين مسبق.",
+     "ضع الكرواسون بلا تلامس.",
+     "اطبخ 5 إلى 7 دقائق حتى يصبح الخارج مقرمشًا والداخل دافئًا.",
+     "اتركه دقيقة قبل الأكل."
+    ],
+    "tip": "160 درجة لا 190: الكرواسون يتحمر قبل أن يسخن وسطه على حرارة أعلى."
+   }
+  },
+  {
+   "id": "oat-baked",
+   "cat": "breakfast",
+   "tempC": 170,
+   "minutes": 18,
+   "timeMax": 22,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "meal-prep",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Baked Oats",
+    "note": "A breakfast you can cut into squares for the week.",
+    "ingredients": [
+     "200 g rolled oats",
+     "1 banana, mashed",
+     "2 eggs",
+     "250 ml milk",
+     "2 tbsp honey",
+     "1 tsp baking powder",
+     "1/2 tsp cinnamon",
+     "50 g walnuts"
+    ],
+    "steps": [
+     "Mix everything except the walnuts.",
+     "Pour into a lined dish that fits the basket.",
+     "Scatter the walnuts on top.",
+     "Heat the air fryer to 170 C and cook 18 to 22 minutes.",
+     "Cool 10 minutes before cutting."
+    ],
+    "tip": "Line the dish, not just grease it: oats stick harder than cake."
+   },
+   "ar": {
+    "title": "شوفان مخبوز",
+    "note": "فطور يمكن تقطيعه مربعات للأسبوع.",
+    "ingredients": [
+     "200 غ شوفان",
+     "1 موزة مهروسة",
+     "2 بيضة",
+     "250 مل حليب",
+     "2 ملعقة كبيرة عسل",
+     "1 ملعقة صغيرة بيكنج باودر",
+     "1/2 ملعقة صغيرة قرفة",
+     "50 غ جوز"
+    ],
+    "steps": [
+     "اخلط كل المكونات ما عدا الجوز.",
+     "اسكب في طبق مبطن بورق يدخل السلة.",
+     "رش الجوز على الوجه.",
+     "سخن القلاية على 170 درجة واطبخ 18 إلى 22 دقيقة.",
+     "اتركه يبرد 10 دقائق قبل التقطيع."
+    ],
+    "tip": "بطن الطبق بالورق لا بالدهن فقط: الشوفان يلتصق أكثر من الكيك."
+   }
+  },
+  {
+   "id": "avocado-egg-boat",
+   "cat": "breakfast",
+   "tempC": 170,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 2,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "quick",
+    "low-carb"
+   ],
+   "en": {
+    "title": "Egg in Avocado",
+    "note": "Two halves, two eggs, ten minutes.",
+    "ingredients": [
+     "1 avocado, halved and stoned",
+     "2 small eggs",
+     "1/4 tsp salt",
+     "1/4 tsp chilli flakes",
+     "1 tsp lemon juice"
+    ],
+    "steps": [
+     "Scoop a little flesh out of each half so the egg fits.",
+     "Sit the halves in the basket cut side up, wedged so they stay level.",
+     "Crack a small egg into each.",
+     "Heat the air fryer to 170 C and cook 10 to 13 minutes.",
+     "Season, add chilli and lemon."
+    ],
+    "tip": "Use small eggs. A large egg overflows the hollow and runs into the basket."
+   },
+   "ar": {
+    "title": "بيض في الأفوكادو",
+    "note": "نصفان وبيضتان وعشر دقائق.",
+    "ingredients": [
+     "1 أفوكادو مقطع نصفين ومنزوع النواة",
+     "2 بيضة صغيرة",
+     "1/4 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة رقائق فلفل",
+     "1 ملعقة صغيرة عصير ليمون"
+    ],
+    "steps": [
+     "أخرج قليلًا من اللب من كل نصف ليتسع للبيضة.",
+     "ضع الأنصاف في السلة بقطعها للأعلى مع تثبيتها لتستقر.",
+     "اكسر بيضة صغيرة في كل نصف.",
+     "سخن القلاية على 170 درجة واطبخ 10 إلى 13 دقيقة.",
+     "تبل وأضف الفلفل والليمون."
+    ],
+    "tip": "استخدم بيضًا صغيرًا. البيضة الكبيرة تفيض من التجويف وتسيل في السلة."
+   }
+  },
+  {
+   "id": "frozen-nuggets",
+   "cat": "snacks",
+   "tempC": 200,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 3,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "quick",
+    "family"
+   ],
+   "en": {
+    "title": "Frozen Nuggets",
+    "note": "Crisp outside without drying the middle.",
+    "ingredients": [
+     "400 g frozen chicken nuggets"
+    ],
+    "steps": [
+     "Heat the air fryer to 200 C for 3 minutes.",
+     "Arrange the nuggets in one layer.",
+     "Cook 7 minutes, shake, then 5 to 8 minutes more.",
+     "Check one: it should read 75 C inside."
+    ],
+    "tip": "Frozen nuggets brown on the outside long before they are hot inside. Lower to 190 C and add two minutes if yours come out cold in the centre."
+   },
+   "ar": {
+    "title": "ناغتس مجمد",
+    "note": "مقرمش من الخارج بلا تجفيف الوسط.",
+    "ingredients": [
+     "400 غ ناغتس دجاج مجمد"
+    ],
+    "steps": [
+     "سخن القلاية على 200 درجة لمدة 3 دقائق.",
+     "رتب الناغتس في طبقة واحدة.",
+     "اطبخ 7 دقائق ثم رج واطبخ 5 إلى 8 دقائق أخرى.",
+     "افحص واحدة: يجب أن تقرأ 75 درجة من الداخل."
+    ],
+    "tip": "الناغتس المجمد يتحمر من الخارج قبل أن يسخن وسطه. أنزل الحرارة إلى 190 وأضف دقيقتين إذا خرج باردًا من الوسط."
+   }
+  },
+  {
+   "id": "chickpeas-crispy",
+   "cat": "snacks",
+   "tempC": 200,
+   "minutes": 16,
+   "timeMax": 20,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "vegan",
+    "healthy"
+   ],
+   "en": {
+    "title": "Crispy Chickpeas",
+    "note": "A crunchy snack from a tin.",
+    "ingredients": [
+     "400 g tin chickpeas, drained",
+     "1 tbsp olive oil",
+     "1/2 tsp salt",
+     "1 tsp smoked paprika",
+     "1/2 tsp cumin"
+    ],
+    "steps": [
+     "Drain and dry the chickpeas thoroughly with a cloth.",
+     "Toss with oil and spices.",
+     "Heat the air fryer to 200 C.",
+     "Cook 16 to 20 minutes, shaking every 5 minutes.",
+     "Cool 5 minutes; they crisp as they cool."
+    ],
+    "tip": "They feel soft when hot. Judge them after five minutes of cooling, not straight from the basket."
+   },
+   "ar": {
+    "title": "حمص مقرمش",
+    "note": "سناك مقرمش من علبة.",
+    "ingredients": [
+     "400 غ حمص معلبة مصفى",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1/2 ملعقة صغيرة ملح",
+     "1 ملعقة صغيرة بابريكا مدخنة",
+     "1/2 ملعقة صغيرة كمون"
+    ],
+    "steps": [
+     "صف الحمص وجففه تمامًا بقطعة قماش.",
+     "قلبه مع الزيت والبهارات.",
+     "سخن القلاية على 200 درجة.",
+     "اطبخ 16 إلى 20 دقيقة مع رج كل 5 دقائق.",
+     "اتركه يبرد 5 دقائق؛ يقرمش أثناء التبريد."
+    ],
+    "tip": "يكون طريًا وهو ساخن. احكم عليه بعد خمس دقائق من التبريد لا من السلة مباشرة."
+   }
+  },
+  {
+   "id": "tortilla-chips",
+   "cat": "snacks",
+   "tempC": 190,
+   "minutes": 7,
+   "timeMax": 9,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "quick",
+    "vegan"
+   ],
+   "en": {
+    "title": "Tortilla Chips",
+    "note": "From wraps to chips in under ten minutes.",
+    "ingredients": [
+     "4 corn tortillas",
+     "1 tbsp oil spray",
+     "1/2 tsp salt"
+    ],
+    "steps": [
+     "Cut each tortilla into 6 triangles.",
+     "Spray lightly with oil and salt.",
+     "Heat the air fryer to 190 C.",
+     "Cook 7 to 9 minutes, shaking at 4.",
+     "They crisp as they cool."
+    ],
+    "tip": "Stack the triangles loosely, not flat on top of each other, or the middle ones stay soft."
+   },
+   "ar": {
+    "title": "رقائق تورتيلا",
+    "note": "من الخبز إلى الرقائق في أقل من عشر دقائق.",
+    "ingredients": [
+     "4 خبز تورتيلا ذرة",
+     "1 ملعقة كبيرة زيت للرش",
+     "1/2 ملعقة صغيرة ملح"
+    ],
+    "steps": [
+     "قطع كل خبزة إلى 6 مثلثات.",
+     "رش عليها زيتًا خفيفًا وملحًا.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 7 إلى 9 دقائق مع رج عند 4.",
+     "تقرمش أثناء التبريد."
+    ],
+    "tip": "اجعل المثلثات متراكبة بشكل خفيف لا مسطحة فوق بعضها، وإلا بقي الوسط طريًا."
+   }
+  },
+  {
+   "id": "stuffed-mushrooms",
+   "cat": "snacks",
+   "tempC": 190,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "starter",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Stuffed Mushrooms",
+    "note": "Cheese and herb filling in a mushroom cup.",
+    "ingredients": [
+     "12 large mushrooms, stalks removed",
+     "80 g cream cheese",
+     "40 g grated cheese",
+     "1 tbsp chopped parsley",
+     "1/4 tsp salt",
+     "1/4 tsp black pepper"
+    ],
+    "steps": [
+     "Mix the cream cheese, half the grated cheese, parsley, salt and pepper.",
+     "Fill each mushroom cap.",
+     "Top with the rest of the cheese.",
+     "Heat the air fryer to 190 C and cook 12 to 15 minutes."
+    ],
+    "tip": "Do not wash the caps; wipe them. Water in the cup makes the filling slide out."
+   },
+   "ar": {
+    "title": "مشروم محشي",
+    "note": "حشوة جبن وأعشاب داخل كوب مشروم.",
+    "ingredients": [
+     "12 مشروم كبير منزوع الساق",
+     "80 غ جبن كريمي",
+     "40 غ جبن مبشور",
+     "1 ملعقة كبيرة بقدونس مفروم",
+     "1/4 ملعقة صغيرة ملح",
+     "1/4 ملعقة صغيرة فلفل أسود"
+    ],
+    "steps": [
+     "اخلط الجبن الكريمي ونصف الجبن المبشور والبقدونس والملح والفلفل.",
+     "احشِ كل رأس مشروم.",
+     "ضع بقية الجبن على الوجه.",
+     "سخن القلاية على 190 درجة واطبخ 12 إلى 15 دقيقة."
+    ],
+    "tip": "لا تغسل الرؤوس بل امسحها. الماء في الكوب يجعل الحشوة تنزلق."
+   }
+  },
+  {
+   "id": "halloumi-fries",
+   "cat": "snacks",
+   "tempC": 190,
+   "minutes": 8,
+   "timeMax": 10,
+   "serves": 3,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "vegetarian",
+    "quick"
+   ],
+   "en": {
+    "title": "Halloumi Fries",
+    "note": "Crisp outside, squeaky inside.",
+    "ingredients": [
+     "250 g halloumi, cut in sticks",
+     "1 tbsp olive oil",
+     "1/2 tsp dried mint",
+     "1/4 tsp chilli flakes"
+    ],
+    "steps": [
+     "Pat the halloumi dry and toss with the oil.",
+     "Heat the air fryer to 190 C.",
+     "Cook 8 to 10 minutes, turning once at 5.",
+     "Scatter mint and chilli."
+    ],
+    "tip": "Halloumi releases water and then salt. Do not add salt; taste before you season."
+   },
+   "ar": {
+    "title": "أصابع حلوم",
+    "note": "مقرمشة من الخارج وطرية من الداخل.",
+    "ingredients": [
+     "250 غ جبن حلوم مقطع أصابع",
+     "1 ملعقة كبيرة زيت زيتون",
+     "1/2 ملعقة صغيرة نعناع مجفف",
+     "1/4 ملعقة صغيرة رقائق فلفل"
+    ],
+    "steps": [
+     "جفف الحلوم وقلبه مع الزيت.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 8 إلى 10 دقائق مع تقليب مرة عند 5.",
+     "رش النعناع والفلفل."
+    ],
+    "tip": "الحلوم يطلق ماءً ثم ملحًا. لا تضف ملحًا؛ تذوق قبل التتبيل."
+   }
+  },
+  {
+   "id": "onion-rings",
+   "cat": "snacks",
+   "tempC": 200,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "party",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Onion Rings",
+    "note": "A crumb that stays on the ring.",
+    "ingredients": [
+     "2 large onions, sliced in rings",
+     "100 g flour",
+     "2 eggs, beaten",
+     "120 g breadcrumbs",
+     "1/2 tsp salt",
+     "1 tsp paprika"
+    ],
+    "steps": [
+     "Separate the rings and keep the big ones.",
+     "Coat in flour, then egg, then crumbs mixed with salt and paprika.",
+     "Chill 15 minutes.",
+     "Heat the air fryer to 200 C and spray the basket.",
+     "Cook 10 to 13 minutes, turning once."
+    ],
+    "tip": "Chilling sets the crumb. Onion rings cooked straight away lose their coating in the basket."
+   },
+   "ar": {
+    "title": "حلقات بصل",
+    "note": "غلاف يبقى على الحلقة.",
+    "ingredients": [
+     "2 بصلة كبيرة مقطعة حلقات",
+     "100 غ طحين",
+     "2 بيضة مخفوقة",
+     "120 غ بقسماط",
+     "1/2 ملعقة صغيرة ملح",
+     "1 ملعقة صغيرة بابريكا"
+    ],
+    "steps": [
+     "افصل الحلقات واحتفظ بالكبيرة.",
+     "غلفها بالطحين ثم البيض ثم البقسماط المخلوط بالملح والبابريكا.",
+     "ضعها في الثلاجة 15 دقيقة.",
+     "سخن القلاية على 200 درجة ورش السلة.",
+     "اطبخ 10 إلى 13 دقيقة مع تقليب مرة."
+    ],
+    "tip": "التبريد يثبت الغلاف. حلقات البصل المطبوخة فورًا تفقد غلافها في السلة."
+   }
+  },
+  {
+   "id": "spring-rolls-frozen",
+   "cat": "snacks",
+   "tempC": 200,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 4,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "quick",
+    "asian"
+   ],
+   "en": {
+    "title": "Frozen Spring Rolls",
+    "note": "Crisp all the way round without frying.",
+    "ingredients": [
+     "8 frozen spring rolls",
+     "1 tsp oil spray"
+    ],
+    "steps": [
+     "Heat the air fryer to 200 C for 3 minutes.",
+     "Spray the rolls lightly all over.",
+     "Cook 10 to 13 minutes, turning at 5 and 9 minutes.",
+     "Rest 2 minutes; the filling is hotter than the pastry."
+    ],
+    "tip": "Spray all sides, not just the top: the underside is what sticks and tears."
+   },
+   "ar": {
+    "title": "سبرينغ رول مجمد",
+    "note": "مقرمش من كل الجهات بلا قلي.",
+    "ingredients": [
+     "8 سبرينغ رول مجمد",
+     "1 ملعقة صغيرة زيت للرش"
+    ],
+    "steps": [
+     "سخن القلاية على 200 درجة لمدة 3 دقائق.",
+     "رش اللفائف خفيفًا من كل الجهات.",
+     "اطبخ 10 إلى 13 دقيقة مع تقليب عند 5 و9 دقائق.",
+     "اتركها دقيقتين؛ الحشوة أسخن من العجين."
+    ],
+    "tip": "رش كل الجهات لا الأعلى فقط: الوجه السفلي هو ما يلتصق ويتمزق."
+   }
+  },
+  {
+   "id": "cheese-sticks",
+   "cat": "snacks",
+   "tempC": 190,
+   "minutes": 8,
+   "timeMax": 10,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "party",
+    "vegetarian"
+   ],
+   "en": {
+    "title": "Mozzarella Sticks",
+    "note": "Gooey centre, sealed crumb, no leak.",
+    "ingredients": [
+     "250 g mozzarella block, cut in 8 sticks",
+     "2 eggs, beaten",
+     "80 g breadcrumbs",
+     "40 g parmesan",
+     "1/2 tsp oregano",
+     "1/2 tsp salt"
+    ],
+    "steps": [
+     "Freeze the cheese sticks 30 minutes.",
+     "Dip in egg, then in crumbs mixed with parmesan, oregano and salt. Dip in egg and crumbs a second time.",
+     "Freeze again 20 minutes.",
+     "Heat the air fryer to 190 C and spray the basket.",
+     "Cook 8 to 10 minutes, turning once."
+    ],
+    "tip": "The double coat and the second freeze are what stop the cheese escaping. Skip either and you get a cheese puddle."
+   },
+   "ar": {
+    "title": "أصابع موزاريلا",
+    "note": "قلب سائل وغلاف محكم بلا تسريب.",
+    "ingredients": [
+     "250 غ موزاريلا مقطعة 8 أصابع",
+     "2 بيضة مخفوقة",
+     "80 غ بقسماط",
+     "40 غ بارميزان",
+     "1/2 ملعقة صغيرة أوريغانو",
+     "1/2 ملعقة صغيرة ملح"
+    ],
+    "steps": [
+     "جمد أصابع الجبن 30 دقيقة.",
+     "اغمسها في البيض ثم البقسماط المخلوط بالبارميزان والأوريغانو والملح، ثم أعد الغمس مرة ثانية.",
+     "جمدها مرة أخرى 20 دقيقة.",
+     "سخن القلاية على 190 درجة ورش السلة.",
+     "اطبخ 8 إلى 10 دقائق مع تقليب مرة."
+    ],
+    "tip": "الطبقتان والتجميد الثاني هما ما يمنعان الجبن من الهروب. بدون أحدهما تحصل على بركة جبن."
+   }
+  },
+  {
+   "id": "plantain-chips",
+   "cat": "snacks",
+   "tempC": 190,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 3,
+   "preheat": true,
+   "shake": true,
+   "tags": [
+    "vegan",
+    "quick"
+   ],
+   "en": {
+    "title": "Plantain Chips",
+    "note": "Sweet, salty, crisp rounds.",
+    "ingredients": [
+     "2 ripe plantains, sliced 4 mm",
+     "1 tbsp oil",
+     "1/2 tsp salt"
+    ],
+    "steps": [
+     "Peel and slice the plantains thinly.",
+     "Toss with oil and salt.",
+     "Heat the air fryer to 190 C.",
+     "Cook 10 to 13 minutes, shaking every 4 minutes.",
+     "Salt again and cool on a rack."
+    ],
+    "tip": "Ripe plantains (yellow with black spots) give sweet chips; green ones give a starchy, savoury chip that needs a longer cook."
+   },
+   "ar": {
+    "title": "رقائق موز الجنة",
+    "note": "دوائر حلوة ومالحة ومقرمشة.",
+    "ingredients": [
+     "2 حبة موز جنة ناضج مقطعة 4 مم",
+     "1 ملعقة كبيرة زيت",
+     "1/2 ملعقة صغيرة ملح"
+    ],
+    "steps": [
+     "قشر الموز وقطعه رقيقًا.",
+     "قلبه مع الزيت والملح.",
+     "سخن القلاية على 190 درجة.",
+     "اطبخ 10 إلى 13 دقيقة مع رج كل 4 دقائق.",
+     "رش الملح مرة أخرى واتركه يبرد على شبك."
+    ],
+    "tip": "الموز الناضج (أصفر بنقاط سوداء) يعطي رقائق حلوة، والأخضر يعطي رقائق نشوية مالحة تحتاج وقتًا أطول."
+   }
+  },
+  {
+   "id": "brownie-mug",
+   "cat": "desserts",
+   "tempC": 170,
+   "minutes": 14,
+   "timeMax": 17,
+   "serves": 2,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "chocolate",
+    "quick"
+   ],
+   "en": {
+    "title": "Small Chocolate Brownie",
+    "note": "Two portions, one small dish, no oven.",
+    "ingredients": [
+     "80 g dark chocolate",
+     "60 g butter",
+     "1 egg",
+     "70 g sugar",
+     "40 g flour",
+     "1/4 tsp salt"
+    ],
+    "steps": [
+     "Melt the chocolate and butter together and cool slightly.",
+     "Whisk the egg and sugar until pale, then stir in the chocolate.",
+     "Fold in the flour and salt.",
+     "Pour into a lined small dish that fits the basket.",
+     "Heat the air fryer to 170 C and cook 14 to 17 minutes.",
+     "The centre should still be soft when you take it out; it sets as it cools."
+    ],
+    "tip": "Underbake by one minute rather than overbake by one. An air fryer moves a lot of air and dries a brownie fast."
+   },
+   "ar": {
+    "title": "براوني شوكولاتة صغير",
+    "note": "حصتان في طبق صغير بلا فرن.",
+    "ingredients": [
+     "80 غ شوكولاتة داكنة",
+     "60 غ زبدة",
+     "1 بيضة",
+     "70 غ سكر",
+     "40 غ طحين",
+     "1/4 ملعقة صغيرة ملح"
+    ],
+    "steps": [
+     "أذب الشوكولاتة والزبدة معًا واتركهما يبرد قليلًا.",
+     "اخفق البيض والسكر حتى يفتح لونه ثم أضف الشوكولاتة.",
+     "أضف الطحين والملح بطريقة الطي.",
+     "اسكب في طبق صغير مبطن يدخل السلة.",
+     "سخن القلاية على 170 درجة واطبخ 14 إلى 17 دقيقة.",
+     "يجب أن يبقى الوسط طريًا عند الإخراج ويتماسك أثناء التبريد."
+    ],
+    "tip": "أنقص دقيقة بدل أن تزيد دقيقة. القلاية تحرك الهواء بقوة وتجفف البراوني بسرعة."
+   }
+  },
+  {
+   "id": "apple-crumble",
+   "cat": "desserts",
+   "tempC": 170,
+   "minutes": 20,
+   "timeMax": 25,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "family",
+    "fruit"
+   ],
+   "en": {
+    "title": "Apple Crumble",
+    "note": "Soft apple under a buttery crumb.",
+    "ingredients": [
+     "3 apples, cubed",
+     "2 tbsp sugar",
+     "1/2 tsp cinnamon",
+     "80 g flour",
+     "60 g butter, cold",
+     "40 g oats",
+     "2 tbsp brown sugar"
+    ],
+    "steps": [
+     "Toss the apple with the sugar and cinnamon and put in a dish that fits the basket.",
+     "Rub the butter into the flour, oats and brown sugar until crumbly.",
+     "Scatter over the apple.",
+     "Heat the air fryer to 170 C and cook 20 to 25 minutes.",
+     "Rest 5 minutes before serving."
+    ],
+    "tip": "Cover with foil for the first 12 minutes so the apple softens before the crumb browns."
+   },
+   "ar": {
+    "title": "كرامبل تفاح",
+    "note": "تفاح طري تحت طبقة مقرمشة بالزبدة.",
+    "ingredients": [
+     "3 تفاحات مكعبات",
+     "2 ملعقة كبيرة سكر",
+     "1/2 ملعقة صغيرة قرفة",
+     "80 غ طحين",
+     "60 غ زبدة باردة",
+     "40 غ شوفان",
+     "2 ملعقة كبيرة سكر بني"
+    ],
+    "steps": [
+     "قلب التفاح مع السكر والقرفة وضعه في طبق يدخل السلة.",
+     "افرك الزبدة مع الطحين والشوفان والسكر البني حتى يصبح خشنًا.",
+     "رش الخليط على التفاح.",
+     "سخن القلاية على 170 درجة واطبخ 20 إلى 25 دقيقة.",
+     "اتركه 5 دقائق قبل التقديم."
+    ],
+    "tip": "غطِ بورق قصدير أول 12 دقيقة ليلين التفاح قبل أن يتحمر الوجه."
+   }
+  },
+  {
+   "id": "banana-bread-slices",
+   "cat": "desserts",
+   "tempC": 160,
+   "minutes": 30,
+   "timeMax": 38,
+   "serves": 6,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "baking",
+    "family"
+   ],
+   "en": {
+    "title": "Banana Bread",
+    "note": "A small loaf that fits a basket.",
+    "ingredients": [
+     "2 ripe bananas, mashed",
+     "2 eggs",
+     "80 g sugar",
+     "100 ml oil",
+     "180 g flour",
+     "1 tsp baking powder",
+     "1/2 tsp cinnamon",
+     "1/4 tsp salt"
+    ],
+    "steps": [
+     "Mix the banana, eggs, sugar and oil.",
+     "Add the flour, baking powder, cinnamon and salt and stir until just combined.",
+     "Pour into a lined small loaf tin that fits the basket.",
+     "Heat the air fryer to 160 C and cook 30 to 38 minutes.",
+     "A skewer in the centre should come out with a few crumbs, not batter."
+    ],
+    "tip": "Tent foil over the top after 20 minutes if it is browning faster than the middle is cooking."
+   },
+   "ar": {
+    "title": "خبز الموز",
+    "note": "رغيف صغير يدخل السلة.",
+    "ingredients": [
+     "2 موزة ناضجة مهروسة",
+     "2 بيضة",
+     "80 غ سكر",
+     "100 مل زيت",
+     "180 غ طحين",
+     "1 ملعقة صغيرة بيكنج باودر",
+     "1/2 ملعقة صغيرة قرفة",
+     "1/4 ملعقة صغيرة ملح"
+    ],
+    "steps": [
+     "اخلط الموز والبيض والسكر والزيت.",
+     "أضف الطحين والبيكنج باودر والقرفة والملح وحرك حتى يتجانس فقط.",
+     "اسكب في قالب صغير مبطن يدخل السلة.",
+     "سخن القلاية على 160 درجة واطبخ 30 إلى 38 دقيقة.",
+     "عود الأسنان في الوسط يجب أن يخرج ببعض الفتات لا بالخليط السائل."
+    ],
+    "tip": "ضع ورق قصدير فوق الوجه بعد 20 دقيقة إذا تحمر قبل نضج الوسط."
+   }
+  },
+  {
+   "id": "cookies-two",
+   "cat": "desserts",
+   "tempC": 160,
+   "minutes": 11,
+   "timeMax": 14,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "baking",
+    "quick"
+   ],
+   "en": {
+    "title": "Chocolate Chip Cookies",
+    "note": "Four cookies, one batch, no oven.",
+    "ingredients": [
+     "100 g soft butter",
+     "80 g brown sugar",
+     "1 egg",
+     "150 g flour",
+     "1/2 tsp baking powder",
+     "1/4 tsp salt",
+     "80 g chocolate chips"
+    ],
+    "steps": [
+     "Beat the butter and sugar, then beat in the egg.",
+     "Stir in the flour, baking powder, salt and chips.",
+     "Shape 4 balls and flatten them slightly.",
+     "Heat the air fryer to 160 C, line the basket with baking paper.",
+     "Cook 11 to 14 minutes, leaving space between them.",
+     "Cool on the paper for 5 minutes; they firm up as they cool."
+    ],
+    "tip": "Baking paper with holes punched in it keeps the cookies from being blown around by the fan."
+   },
+   "ar": {
+    "title": "كوكيز بشوكولاتة",
+    "note": "أربع قطع دفعة واحدة بلا فرن.",
+    "ingredients": [
+     "100 غ زبدة طرية",
+     "80 غ سكر بني",
+     "1 بيضة",
+     "150 غ طحين",
+     "1/2 ملعقة صغيرة بيكنج باودر",
+     "1/4 ملعقة صغيرة ملح",
+     "80 غ رقائق شوكولاتة"
+    ],
+    "steps": [
+     "اخفق الزبدة والسكر ثم أضف البيضة.",
+     "أضف الطحين والبيكنج باودر والملح والرقائق.",
+     "شكل 4 كرات واضغطها قليلًا.",
+     "سخن القلاية على 160 درجة وبطن السلة بورق خبز.",
+     "اطبخ 11 إلى 14 دقيقة مع ترك مسافة بينها.",
+     "اتركها على الورق 5 دقائق تتماسك أثناء التبريد."
+    ],
+    "tip": "ورق الخبز المثقوب يمنع المروحة من تحريك الكوكيز."
+   }
+  },
+  {
+   "id": "churros",
+   "cat": "desserts",
+   "tempC": 190,
+   "minutes": 10,
+   "timeMax": 13,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "spanish",
+    "party"
+   ],
+   "en": {
+    "title": "Churros",
+    "note": "Crisp ridges, cinnamon sugar, chocolate to dip.",
+    "ingredients": [
+     "150 ml water",
+     "60 g butter",
+     "120 g flour",
+     "1/4 tsp salt",
+     "1 egg",
+     "2 tbsp sugar",
+     "1/2 tsp cinnamon",
+     "1 tbsp oil spray"
+    ],
+    "steps": [
+     "Boil the water and butter, then stir in the flour and salt until a ball forms.",
+     "Cool 5 minutes, then beat in the egg.",
+     "Pipe 10 cm lengths onto baking paper.",
+     "Heat the air fryer to 190 C and spray the basket.",
+     "Cook 10 to 13 minutes, turning once.",
+     "Roll in sugar mixed with cinnamon."
+    ],
+    "tip": "Pipe onto paper and slide it into the basket: piping straight into a hot basket is how you burn your hand."
+   },
+   "ar": {
+    "title": "تشوروز",
+    "note": "خطوط مقرمشة وسكر بالقرفة وشوكولاتة للغمس.",
+    "ingredients": [
+     "150 مل ماء",
+     "60 غ زبدة",
+     "120 غ طحين",
+     "1/4 ملعقة صغيرة ملح",
+     "1 بيضة",
+     "2 ملعقة كبيرة سكر",
+     "1/2 ملعقة صغيرة قرفة",
+     "1 ملعقة كبيرة زيت للرش"
+    ],
+    "steps": [
+     "اغلِ الماء والزبدة ثم أضف الطحين والملح وحرك حتى تتشكل كرة.",
+     "اتركها تبرد 5 دقائق ثم أضف البيضة.",
+     "شكل أصابع 10 سم على ورق خبز.",
+     "سخن القلاية على 190 درجة ورش السلة.",
+     "اطبخ 10 إلى 13 دقيقة مع تقليب مرة.",
+     "مررها في سكر مخلوط بالقرفة."
+    ],
+    "tip": "شكل الأصابع على ورق ثم أدخل الورق إلى السلة: التشكيل مباشرة في سلة ساخنة يحرق يدك."
+   }
+  },
+  {
+   "id": "baked-peaches",
+   "cat": "desserts",
+   "tempC": 180,
+   "minutes": 12,
+   "timeMax": 15,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "fruit",
+    "light"
+   ],
+   "en": {
+    "title": "Baked Peaches",
+    "note": "Warm fruit with honey and a crumb top.",
+    "ingredients": [
+     "4 peach halves",
+     "2 tbsp honey",
+     "30 g crushed biscuits",
+     "20 g butter",
+     "1/2 tsp cinnamon",
+     "4 tbsp yoghurt"
+    ],
+    "steps": [
+     "Put the peach halves cut side up in the basket.",
+     "Mix the crushed biscuits, butter and cinnamon and spoon on top.",
+     "Drizzle with honey.",
+     "Heat the air fryer to 180 C and cook 12 to 15 minutes.",
+     "Serve with yoghurt."
+    ],
+    "tip": "Firm peaches hold their shape. A very ripe peach collapses into the basket."
+   },
+   "ar": {
+    "title": "خوخ مخبوز",
+    "note": "فاكهة دافئة بالعسل وطبقة مقرمشة.",
+    "ingredients": [
+     "4 أنصاف خوخ",
+     "2 ملعقة كبيرة عسل",
+     "30 غ بسكويت مطحون",
+     "20 غ زبدة",
+     "1/2 ملعقة صغيرة قرفة",
+     "4 ملاعق كبيرة زبادي"
+    ],
+    "steps": [
+     "ضع أنصاف الخوخ في السلة بقطعها للأعلى.",
+     "اخلط البسكويت المطحون والزبدة والقرفة وضعها فوق الخوخ.",
+     "اسكب العسل.",
+     "سخن القلاية على 180 درجة واطبخ 12 إلى 15 دقيقة.",
+     "قدمه مع الزبادي."
+    ],
+    "tip": "الخوخ الصلب يحافظ على شكله. الخوخ الناضج جدًا ينهار في السلة."
+   }
+  },
+  {
+   "id": "cinnamon-rolls",
+   "cat": "desserts",
+   "tempC": 160,
+   "minutes": 22,
+   "timeMax": 28,
+   "serves": 6,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "baking",
+    "weekend"
+   ],
+   "en": {
+    "title": "Cinnamon Rolls",
+    "note": "Six rolls, soft centres, sticky tops.",
+    "ingredients": [
+     "250 g flour",
+     "1 tsp instant yeast",
+     "120 ml warm milk",
+     "30 g sugar",
+     "30 g soft butter",
+     "1/2 tsp salt",
+     "40 g brown sugar",
+     "1 tsp cinnamon",
+     "2 tbsp melted butter for the top"
+    ],
+    "steps": [
+     "Mix the flour, yeast, milk, sugar, butter and salt into a soft dough and rest 45 minutes.",
+     "Roll out to a rectangle, brush with melted butter, scatter brown sugar and cinnamon.",
+     "Roll up and cut into 6.",
+     "Put them in a lined dish that fits the basket and rest 20 minutes.",
+     "Heat the air fryer to 160 C and cook 22 to 28 minutes.",
+     "Cover with foil for the first 15 minutes."
+    ],
+    "tip": "160 C and foil are not optional: at a higher heat the outside sets before the yeast has finished."
+   },
+   "ar": {
+    "title": "سينامون رول",
+    "note": "ست لفائف بوسط طري ووجه لزج.",
+    "ingredients": [
+     "250 غ طحين",
+     "1 ملعقة صغيرة خميرة فورية",
+     "120 مل حليب دافئ",
+     "30 غ سكر",
+     "30 غ زبدة طرية",
+     "1/2 ملعقة صغيرة ملح",
+     "40 غ سكر بني",
+     "1 ملعقة صغيرة قرفة",
+     "2 ملعقة كبيرة زبدة مذابة للوجه"
+    ],
+    "steps": [
+     "اخلط الطحين والخميرة والحليب والسكر والزبدة والملح حتى تحصل على عجينة طرية واتركها 45 دقيقة.",
+     "افردها مستطيلًا وادهنها بالزبدة المذابة ورش السكر البني والقرفة.",
+     "لفها وقطعها 6 قطع.",
+     "ضعها في طبق مبطن يدخل السلة واتركها 20 دقيقة.",
+     "سخن القلاية على 160 درجة واطبخ 22 إلى 28 دقيقة.",
+     "غطِ بورق قصدير أول 15 دقيقة."
+    ],
+    "tip": "160 درجة وورق القصدير ليسا اختياريين: على حرارة أعلى يتماسك الخارج قبل أن تنتهي الخميرة."
+   }
+  },
+  {
+   "id": "rice-pudding",
+   "cat": "desserts",
+   "tempC": 160,
+   "minutes": 35,
+   "timeMax": 45,
+   "serves": 4,
+   "preheat": true,
+   "shake": false,
+   "tags": [
+    "comfort",
+    "family"
+   ],
+   "en": {
+    "title": "Rice Pudding",
+    "note": "Creamy, slow, worth the wait.",
+    "ingredients": [
+     "100 g short grain rice",
+     "700 ml milk",
+     "60 g sugar",
+     "1/2 tsp vanilla",
+     "1/4 tsp salt",
+     "1/2 tsp cinnamon"
+    ],
+    "steps": [
+     "Mix the rice, milk, sugar, vanilla and salt in a dish that fits the basket.",
+     "Heat the air fryer to 160 C and cook 35 to 45 minutes.",
+     "Stir every 10 minutes; the skin that forms on top is normal.",
+     "It thickens as it cools, so take it out while it is still loose.",
+     "Dust with cinnamon."
+    ],
+    "tip": "Stirring is the recipe. An unstirred rice pudding in an air fryer sets into a solid block."
+   },
+   "ar": {
+    "title": "مهلبية الأرز",
+    "note": "كريمية وبطيئة وتستحق الانتظار.",
+    "ingredients": [
+     "100 غ أرز قصير الحبة",
+     "700 مل حليب",
+     "60 غ سكر",
+     "1/2 ملعقة صغيرة فانيليا",
+     "1/4 ملعقة صغيرة ملح",
+     "1/2 ملعقة صغيرة قرفة"
+    ],
+    "steps": [
+     "اخلط الأرز والحليب والسكر والفانيليا والملح في طبق يدخل السلة.",
+     "سخن القلاية على 160 درجة واطبخ 35 إلى 45 دقيقة.",
+     "حرك كل 10 دقائق؛ الطبقة التي تتكون على الوجه طبيعية.",
+     "يثخن أثناء التبريد، لذا أخرجه وهو ما زال سائلًا.",
+     "رش القرفة."
+    ],
+    "tip": "التحريك هو الوصفة. مهلبية الأرز بلا تحريك تتماسك في القلاية كقطعة صلبة."
+   }
+  }
+ ],
+ "chart": [
+  {
+   "id": "chicken-wings",
+   "cat": "chicken",
+   "tempC": 190,
+   "min": 18,
+   "max": 22,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Chicken wings",
+    "note": "Dry the skin first. Turn once."
+   },
+   "ar": {
+    "name": "أجنحة دجاج",
+    "note": "جفف الجلد أولًا واقلب مرة."
+   }
+  },
+  {
+   "id": "chicken-thighs-bone",
+   "cat": "chicken",
+   "tempC": 190,
+   "min": 25,
+   "max": 30,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Bone-in chicken thighs",
+    "note": "Skin side up. 75 C at the bone."
+   },
+   "ar": {
+    "name": "أفخاذ دجاج بالعظم",
+    "note": "الجلد للأعلى و75 درجة عند العظم."
+   }
+  },
+  {
+   "id": "chicken-breast",
+   "cat": "chicken",
+   "tempC": 190,
+   "min": 12,
+   "max": 16,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Chicken breast",
+    "note": "Pound to even thickness."
+   },
+   "ar": {
+    "name": "صدر دجاج",
+    "note": "اطرقه بسماكة متساوية."
+   }
+  },
+  {
+   "id": "chicken-tenders",
+   "cat": "chicken",
+   "tempC": 190,
+   "min": 10,
+   "max": 13,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Chicken tenders",
+    "note": "Breaded or plain, turn once."
+   },
+   "ar": {
+    "name": "شرائح دجاج طرية",
+    "note": "مغلفة أو سادة واقلب مرة."
+   }
+  },
+  {
+   "id": "whole-chicken",
+   "cat": "chicken",
+   "tempC": 180,
+   "min": 45,
+   "max": 60,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Whole chicken, 1.2 kg",
+    "note": "Breast down first, then turn."
+   },
+   "ar": {
+    "name": "دجاجة كاملة 1.2 كغ",
+    "note": "الصدر للأسفل أولًا ثم اقلب."
+   }
+  },
+  {
+   "id": "chicken-nuggets-frozen",
+   "cat": "frozen",
+   "tempC": 200,
+   "min": 10,
+   "max": 13,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen chicken nuggets",
+    "note": "Single layer, shake once."
+   },
+   "ar": {
+    "name": "ناغتس دجاج مجمد",
+    "note": "طبقة واحدة مع رجة."
+   }
+  },
+  {
+   "id": "beef-steak",
+   "cat": "beef",
+   "tempC": 200,
+   "min": 10,
+   "max": 14,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Steak, 2.5 cm",
+    "note": "5 minutes a side for medium."
+   },
+   "ar": {
+    "name": "ستيك 2.5 سم",
+    "note": "5 دقائق لكل وجه لمتوسط النضج."
+   }
+  },
+  {
+   "id": "beef-kofta",
+   "cat": "beef",
+   "tempC": 200,
+   "min": 12,
+   "max": 15,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Kofta fingers",
+    "note": "Chill before cooking."
+   },
+   "ar": {
+    "name": "أصابع كفتة",
+    "note": "بردها قبل الطبخ."
+   }
+  },
+  {
+   "id": "burger-patties",
+   "cat": "beef",
+   "tempC": 200,
+   "min": 10,
+   "max": 13,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Burger patties",
+    "note": "Turn once at 6 minutes."
+   },
+   "ar": {
+    "name": "أقراص برغر",
+    "note": "اقلب مرة عند 6 دقائق."
+   }
+  },
+  {
+   "id": "lamb-chops",
+   "cat": "beef",
+   "tempC": 200,
+   "min": 8,
+   "max": 12,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Lamb chops",
+    "note": "Fat edge first for 2 minutes."
+   },
+   "ar": {
+    "name": "ريش غنم",
+    "note": "حافة الدهن أولًا دقيقتين."
+   }
+  },
+  {
+   "id": "meatballs",
+   "cat": "beef",
+   "tempC": 190,
+   "min": 10,
+   "max": 14,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Meatballs",
+    "note": "Shake at halfway, then finish in sauce."
+   },
+   "ar": {
+    "name": "كرات لحم",
+    "note": "رج في المنتصف ثم أكمل في الصلصة."
+   }
+  },
+  {
+   "id": "sausages",
+   "cat": "beef",
+   "tempC": 180,
+   "min": 10,
+   "max": 14,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Sausages",
+    "note": "Prick once; do not crowd."
+   },
+   "ar": {
+    "name": "نقانق",
+    "note": "اثقب مرة ولا تزدحم."
+   }
+  },
+  {
+   "id": "salmon",
+   "cat": "fish",
+   "tempC": 180,
+   "min": 8,
+   "max": 12,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Salmon fillet",
+    "note": "Skin down; 8 minutes for a soft centre."
+   },
+   "ar": {
+    "name": "فيليه سلمون",
+    "note": "الجلد للأسفل و8 دقائق لوسط طري."
+   }
+  },
+  {
+   "id": "white-fish",
+   "cat": "fish",
+   "tempC": 190,
+   "min": 8,
+   "max": 12,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "White fish fillet",
+    "note": "Thin fillets: check at 8 minutes."
+   },
+   "ar": {
+    "name": "فيليه سمك أبيض",
+    "note": "الفيليه الرقيق: افحص عند 8 دقائق."
+   }
+  },
+  {
+   "id": "shrimp",
+   "cat": "fish",
+   "tempC": 190,
+   "min": 5,
+   "max": 8,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Shrimp, peeled",
+    "note": "Ready when pink and curled."
+   },
+   "ar": {
+    "name": "روبيان مقشر",
+    "note": "ينضج عندما يصبح ورديًا ومنحنيًا."
+   }
+  },
+  {
+   "id": "calamari",
+   "cat": "fish",
+   "tempC": 200,
+   "min": 6,
+   "max": 9,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Calamari rings",
+    "note": "Past 11 minutes it turns rubbery."
+   },
+   "ar": {
+    "name": "حلقات كاليماري",
+    "note": "بعد 11 دقيقة يصبح مطاطيًا."
+   }
+  },
+  {
+   "id": "fish-fingers-frozen",
+   "cat": "frozen",
+   "tempC": 200,
+   "min": 10,
+   "max": 12,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen fish fingers",
+    "note": "Single layer, turn once."
+   },
+   "ar": {
+    "name": "أصابع سمك مجمدة",
+    "note": "طبقة واحدة مع تقليب مرة."
+   }
+  },
+  {
+   "id": "broccoli",
+   "cat": "vegetables",
+   "tempC": 190,
+   "min": 8,
+   "max": 11,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Broccoli florets",
+    "note": "Dry them or they steam."
+   },
+   "ar": {
+    "name": "زهرات بروكلي",
+    "note": "جففها وإلا تبخرت."
+   }
+  },
+  {
+   "id": "cauliflower",
+   "cat": "vegetables",
+   "tempC": 190,
+   "min": 12,
+   "max": 16,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Cauliflower florets",
+    "note": "Oil lightly, shake twice."
+   },
+   "ar": {
+    "name": "زهرات قرنبيط",
+    "note": "زيت خفيف ورج مرتين."
+   }
+  },
+  {
+   "id": "zucchini",
+   "cat": "vegetables",
+   "tempC": 190,
+   "min": 10,
+   "max": 14,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Zucchini slices",
+    "note": "Salt and dry first."
+   },
+   "ar": {
+    "name": "شرائح كوسا",
+    "note": "ملح وتجفيف أولًا."
+   }
+  },
+  {
+   "id": "bell-peppers",
+   "cat": "vegetables",
+   "tempC": 200,
+   "min": 10,
+   "max": 14,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Bell peppers",
+    "note": "Strips, not chunks."
+   },
+   "ar": {
+    "name": "فلفل ملون",
+    "note": "شرائح لا مكعبات."
+   }
+  },
+  {
+   "id": "onions",
+   "cat": "vegetables",
+   "tempC": 200,
+   "min": 10,
+   "max": 13,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Onion wedges",
+    "note": "Keep the root on."
+   },
+   "ar": {
+    "name": "أرباع بصل",
+    "note": "أبقِ الجذر."
+   }
+  },
+  {
+   "id": "mushrooms",
+   "cat": "vegetables",
+   "tempC": 190,
+   "min": 9,
+   "max": 12,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Mushrooms",
+    "note": "Wipe, never soak."
+   },
+   "ar": {
+    "name": "مشروم",
+    "note": "امسح ولا تنقع."
+   }
+  },
+  {
+   "id": "green-beans",
+   "cat": "vegetables",
+   "tempC": 190,
+   "min": 9,
+   "max": 12,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Green beans",
+    "note": "Until the skin wrinkles."
+   },
+   "ar": {
+    "name": "فاصوليا خضراء",
+    "note": "حتى تتجعد القشرة."
+   }
+  },
+  {
+   "id": "asparagus",
+   "cat": "vegetables",
+   "tempC": 190,
+   "min": 7,
+   "max": 10,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Asparagus",
+    "note": "Thin spears 7 minutes, thick 10."
+   },
+   "ar": {
+    "name": "هليون",
+    "note": "الرفيع 7 دقائق والسميك 10."
+   }
+  },
+  {
+   "id": "eggplant",
+   "cat": "vegetables",
+   "tempC": 190,
+   "min": 14,
+   "max": 18,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Eggplant cubes",
+    "note": "Dust with cornflour."
+   },
+   "ar": {
+    "name": "مكعبات باذنجان",
+    "note": "رشة نشا."
+   }
+  },
+  {
+   "id": "corn-on-cob",
+   "cat": "vegetables",
+   "tempC": 200,
+   "min": 12,
+   "max": 15,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Corn on the cob",
+    "note": "Brush with butter after."
+   },
+   "ar": {
+    "name": "ذرة كاملة",
+    "note": "ادهنها بالزبدة بعد الطبخ."
+   }
+  },
+  {
+   "id": "tomatoes-halved",
+   "cat": "vegetables",
+   "tempC": 180,
+   "min": 10,
+   "max": 13,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Tomato halves",
+    "note": "Cut side up, salt after."
+   },
+   "ar": {
+    "name": "أنصاف طماطم",
+    "note": "القطع للأعلى والملح بعد."
+   }
+  },
+  {
+   "id": "fries-frozen",
+   "cat": "potatoes",
+   "tempC": 200,
+   "min": 14,
+   "max": 20,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen french fries",
+    "note": "Half a basket, shake twice."
+   },
+   "ar": {
+    "name": "بطاطس مجمدة",
+    "note": "نصف سلة ورج مرتين."
+   }
+  },
+  {
+   "id": "wedges",
+   "cat": "potatoes",
+   "tempC": 200,
+   "min": 20,
+   "max": 26,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Potato wedges",
+    "note": "Soak 15 minutes, then dry."
+   },
+   "ar": {
+    "name": "بطاطس ودجز",
+    "note": "انقع 15 دقيقة ثم جفف."
+   }
+  },
+  {
+   "id": "roast-potatoes",
+   "cat": "potatoes",
+   "tempC": 190,
+   "min": 22,
+   "max": 28,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Roast potatoes",
+    "note": "Parboil and rough up first."
+   },
+   "ar": {
+    "name": "بطاطس مشوية",
+    "note": "اسلق واخشّن السطح أولًا."
+   }
+  },
+  {
+   "id": "sweet-potato",
+   "cat": "potatoes",
+   "tempC": 190,
+   "min": 15,
+   "max": 20,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Sweet potato cubes",
+    "note": "Shake every 5 minutes."
+   },
+   "ar": {
+    "name": "مكعبات بطاطا حلوة",
+    "note": "رج كل 5 دقائق."
+   }
+  },
+  {
+   "id": "hash-browns",
+   "cat": "potatoes",
+   "tempC": 190,
+   "min": 12,
+   "max": 16,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Hash brown patties",
+    "note": "Squeeze the potato dry."
+   },
+   "ar": {
+    "name": "أقراص هاش براون",
+    "note": "اعصر البطاطس جيدًا."
+   }
+  },
+  {
+   "id": "croquettes-frozen",
+   "cat": "frozen",
+   "tempC": 200,
+   "min": 10,
+   "max": 13,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen croquettes",
+    "note": "Turn once; they split if shaken hard."
+   },
+   "ar": {
+    "name": "كروكيت مجمد",
+    "note": "اقلب مرة؛ تتشقق بالرج القوي."
+   }
+  },
+  {
+   "id": "spring-rolls",
+   "cat": "frozen",
+   "tempC": 200,
+   "min": 9,
+   "max": 12,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen spring rolls",
+    "note": "Spray all sides."
+   },
+   "ar": {
+    "name": "سبرينغ رول مجمد",
+    "note": "رش كل الجهات."
+   }
+  },
+  {
+   "id": "samosa",
+   "cat": "frozen",
+   "tempC": 190,
+   "min": 10,
+   "max": 14,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen samosas",
+    "note": "Brush with oil or they stay pale."
+   },
+   "ar": {
+    "name": "سمبوسة مجمدة",
+    "note": "ادهنها بالزيت وإلا بقيت شاحبة."
+   }
+  },
+  {
+   "id": "pizza-frozen",
+   "cat": "frozen",
+   "tempC": 180,
+   "min": 8,
+   "max": 12,
+   "shake": false,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen mini pizza",
+    "note": "Check the base at 8 minutes."
+   },
+   "ar": {
+    "name": "بيتزا صغيرة مجمدة",
+    "note": "افحص القاعدة عند 8 دقائق."
+   }
+  },
+  {
+   "id": "puff-pastry",
+   "cat": "bakery",
+   "tempC": 190,
+   "min": 10,
+   "max": 14,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Puff pastry shapes",
+    "note": "Do not press them down."
+   },
+   "ar": {
+    "name": "أشكال عجين مورق",
+    "note": "لا تضغط عليها."
+   }
+  },
+  {
+   "id": "bread-rolls",
+   "cat": "bakery",
+   "tempC": 170,
+   "min": 6,
+   "max": 9,
+   "shake": false,
+   "state": "bakery",
+   "en": {
+    "name": "Bread rolls",
+    "note": "Warm only; watch the last minute."
+   },
+   "ar": {
+    "name": "خبز صغير",
+    "note": "تسخين فقط وراقب الدقيقة الأخيرة."
+   }
+  },
+  {
+   "id": "tortilla-wraps",
+   "cat": "bakery",
+   "tempC": 180,
+   "min": 3,
+   "max": 5,
+   "shake": false,
+   "state": "bakery",
+   "en": {
+    "name": "Tortilla wraps",
+    "note": "20 seconds a side is enough for soft."
+   },
+   "ar": {
+    "name": "خبز تورتيلا",
+    "note": "20 ثانية لكل وجه تكفي ليبقى طريًا."
+   }
+  },
+  {
+   "id": "toast",
+   "cat": "bakery",
+   "tempC": 180,
+   "min": 3,
+   "max": 5,
+   "shake": false,
+   "state": "bakery",
+   "en": {
+    "name": "Toast",
+    "note": "Faster than a toaster, and it dries out faster too."
+   },
+   "ar": {
+    "name": "توست",
+    "note": "أسرع من المحمصة ويجف أسرع أيضًا."
+   }
+  },
+  {
+   "id": "eggs-baked",
+   "cat": "breakfast",
+   "tempC": 170,
+   "min": 8,
+   "max": 11,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Eggs in ramekins",
+    "note": "Check at 8 minutes for a runny yolk."
+   },
+   "ar": {
+    "name": "بيض في أطباق صغيرة",
+    "note": "افحص عند 8 دقائق لصفار سائل."
+   }
+  },
+  {
+   "id": "bacon",
+   "cat": "breakfast",
+   "tempC": 180,
+   "min": 6,
+   "max": 10,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Bacon",
+    "note": "No preheat; it stays flat."
+   },
+   "ar": {
+    "name": "لحم مقدد",
+    "note": "بلا تسخين مسبق ليبقى مسطحًا."
+   }
+  },
+  {
+   "id": "sausage-patties",
+   "cat": "breakfast",
+   "tempC": 190,
+   "min": 9,
+   "max": 12,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Sausage patties",
+    "note": "Turn once."
+   },
+   "ar": {
+    "name": "أقراص نقانق",
+    "note": "اقلب مرة."
+   }
+  },
+  {
+   "id": "french-toast",
+   "cat": "breakfast",
+   "tempC": 180,
+   "min": 8,
+   "max": 12,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "French toast",
+    "note": "Day-old bread only."
+   },
+   "ar": {
+    "name": "خبز فرنسي محمص",
+    "note": "خبز اليوم السابق فقط."
+   }
+  },
+  {
+   "id": "halloumi",
+   "cat": "snacks",
+   "tempC": 190,
+   "min": 8,
+   "max": 10,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Halloumi sticks",
+    "note": "No salt needed."
+   },
+   "ar": {
+    "name": "أصابع حلوم",
+    "note": "لا يحتاج ملحًا."
+   }
+  },
+  {
+   "id": "chickpeas",
+   "cat": "snacks",
+   "tempC": 200,
+   "min": 16,
+   "max": 20,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Chickpeas",
+    "note": "Dry them well; they crisp as they cool."
+   },
+   "ar": {
+    "name": "حمص",
+    "note": "جففه جيدًا ويقرمش أثناء التبريد."
+   }
+  },
+  {
+   "id": "nuts",
+   "cat": "snacks",
+   "tempC": 160,
+   "min": 6,
+   "max": 9,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Nuts",
+    "note": "Shake every 3 minutes; they burn quietly."
+   },
+   "ar": {
+    "name": "مكسرات",
+    "note": "رج كل 3 دقائق؛ تحترق بهدوء."
+   }
+  },
+  {
+   "id": "popcorn-kernels",
+   "cat": "snacks",
+   "tempC": 200,
+   "min": 5,
+   "max": 7,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Popcorn",
+    "note": "Only with a basket-safe lid; never loose."
+   },
+   "ar": {
+    "name": "فشار",
+    "note": "فقط بغطاء آمن للسلة ولا تتركه سائبًا."
+   }
+  },
+  {
+   "id": "edamame",
+   "cat": "snacks",
+   "tempC": 190,
+   "min": 8,
+   "max": 10,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen edamame",
+    "note": "Salt after, not before."
+   },
+   "ar": {
+    "name": "إدامامي مجمد",
+    "note": "الملح بعد لا قبل."
+   }
+  },
+  {
+   "id": "apple-chips",
+   "cat": "desserts",
+   "tempC": 120,
+   "min": 30,
+   "max": 40,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Apple chips",
+    "note": "Slice 2 mm; turn every 10 minutes."
+   },
+   "ar": {
+    "name": "رقائق تفاح",
+    "note": "قطع 2 مم واقلب كل 10 دقائق."
+   }
+  },
+  {
+   "id": "banana-halves",
+   "cat": "desserts",
+   "tempC": 180,
+   "min": 8,
+   "max": 11,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Banana halves",
+    "note": "Brush with honey at the end."
+   },
+   "ar": {
+    "name": "أنصاف موز",
+    "note": "ادهن بالعسل في النهاية."
+   }
+  },
+  {
+   "id": "cookie-dough",
+   "cat": "desserts",
+   "tempC": 160,
+   "min": 10,
+   "max": 13,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Cookie dough balls",
+    "note": "Baking paper under them."
+   },
+   "ar": {
+    "name": "كرات كوكيز",
+    "note": "ورق خبز تحتها."
+   }
+  },
+  {
+   "id": "brownie-tray",
+   "cat": "desserts",
+   "tempC": 170,
+   "min": 18,
+   "max": 24,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Brownie in a small tin",
+    "note": "Pull it out while the centre is soft."
+   },
+   "ar": {
+    "name": "براوني في قالب صغير",
+    "note": "أخرجه ووسطه ما زال طريًا."
+   }
+  },
+  {
+   "id": "marshmallows",
+   "cat": "desserts",
+   "tempC": 180,
+   "min": 3,
+   "max": 5,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Marshmallows",
+    "note": "They puff fast and collapse just as fast."
+   },
+   "ar": {
+    "name": "مارشميلو",
+    "note": "ينتفخ بسرعة وينهار بسرعة."
+   }
+  },
+  {
+   "id": "pineapple",
+   "cat": "desserts",
+   "tempC": 190,
+   "min": 10,
+   "max": 14,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Pineapple wedges",
+    "note": "Caramelises at the edges."
+   },
+   "ar": {
+    "name": "أصابع أناناس",
+    "note": "يتكرمل عند الأطراف."
+   }
+  },
+  {
+   "id": "tofu",
+   "cat": "vegetables",
+   "tempC": 200,
+   "min": 12,
+   "max": 16,
+   "shake": true,
+   "state": "raw",
+   "en": {
+    "name": "Firm tofu cubes",
+    "note": "Press 15 minutes, then toss in cornflour."
+   },
+   "ar": {
+    "name": "مكعبات توفو صلب",
+    "note": "اضغط 15 دقيقة ثم قلبها في النشا."
+   }
+  },
+  {
+   "id": "falafel",
+   "cat": "frozen",
+   "tempC": 190,
+   "min": 10,
+   "max": 14,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen falafel",
+    "note": "Shake once; they dry out fast."
+   },
+   "ar": {
+    "name": "فلافل مجمدة",
+    "note": "رج مرة؛ تجف بسرعة."
+   }
+  },
+  {
+   "id": "stuffed-chicken-breast",
+   "cat": "chicken",
+   "tempC": 180,
+   "min": 22,
+   "max": 28,
+   "shake": false,
+   "state": "raw",
+   "en": {
+    "name": "Stuffed chicken breast",
+    "note": "Secure with a toothpick; 75 C in the centre."
+   },
+   "ar": {
+    "name": "صدر دجاج محشي",
+    "note": "ثبته بعود أسنان و75 درجة في الوسط."
+   }
+  },
+  {
+   "id": "chicken-wings-frozen",
+   "cat": "frozen",
+   "tempC": 200,
+   "min": 16,
+   "max": 22,
+   "shake": true,
+   "state": "frozen",
+   "en": {
+    "name": "Frozen breaded wings",
+    "note": "Shake twice; do not stack."
+   },
+   "ar": {
+    "name": "أجنحة مغلفة مجمدة",
+    "note": "رج مرتين ولا تكدس."
+   }
+  }
+ ],
+ "guides": [
+  {
+   "id": "how-it-works",
+   "icon": "heat",
+   "en": {
+    "title": "How an air fryer actually cooks",
+    "body": [
+     "An air fryer is a small oven with a strong fan. The fan moves hot air fast, so the surface of the food dries and browns the way a fryer does, with a fraction of the oil.",
+     "That is also its limit: anything the air cannot reach stays pale and soft. Food in one layer browns; food in a pile steams."
+    ]
+   },
+   "ar": {
+    "title": "كيف تطبخ القلاية الهوائية فعلًا",
+    "body": [
+     "القلاية الهوائية فرن صغير بمروحة قوية. المروحة تحرك الهواء الساخن بسرعة فيجف سطح الطعام ويتحمر كما في القلي، بجزء صغير من الزيت.",
+     "وهذا حدها أيضًا: أي شيء لا يصل إليه الهواء يبقى شاحبًا وطريًا. الطعام في طبقة واحدة يتحمر، والمكدس يتبخر."
+    ]
+   }
+  },
+  {
+   "id": "preheat",
+   "icon": "heat",
+   "en": {
+    "title": "Preheat for everything except bacon",
+    "body": [
+     "Three to five minutes at the cooking temperature makes the difference between browning and drying. Food that hits a cold basket releases moisture slowly and never gets a crust.",
+     "Two exceptions: bacon stays flat from a cold start, and anything with baking powder in a small tin rises more evenly from cold.",
+     "A preheat is also how you find out the basket is not clean. Do it empty, for a few minutes, and look."
+    ]
+   },
+   "ar": {
+    "title": "سخّن مسبقًا لكل شيء إلا اللحم المقدد",
+    "body": [
+     "ثلاث إلى خمس دقائق على حرارة الطبخ هي الفرق بين التحمر والجفاف. الطعام الذي يدخل سلة باردة يطلق رطوبته ببطء ولا تتكون له قشرة.",
+     "استثناءان: اللحم المقدد يبقى مسطحًا من بداية باردة، وأي خليط فيه بيكنج باودر في قالب صغير يرتفع بشكل أفضل من بارد.",
+     "التسخين المسبق أيضًا هو ما يكشف أن السلة غير نظيفة. سخنها فارغة دقائق وانظر."
+    ]
+   }
+  },
+  {
+   "id": "one-layer",
+   "icon": "layer",
+   "en": {
+    "title": "One layer, or cook twice",
+    "body": [
+     "The most common mistake, and the cause of most bad results. A full basket is not faster: it is slower and paler.",
+     "If the food touches, the air cannot pass, the surface stays wet, and you end up with something that is cooked but never browned.",
+     "Cook in two batches and keep the first warm on a plate under a bowl. Two good batches take less time than one bad one."
+    ]
+   },
+   "ar": {
+    "title": "طبقة واحدة أو دفعتان",
+    "body": [
+     "أشهر خطأ، وسبب معظم النتائج السيئة. السلة الممتلئة ليست أسرع: هي أبطأ وأشحب.",
+     "إذا تلامس الطعام لم يمر الهواء وبقي السطح مبللًا، فتحصل على طعام ناضج بلا تحمر.",
+     "اطبخ على دفعتين واحفظ الأولى دافئة في طبق تحت وعاء. دفعتان جيدتان أسرع من دفعة سيئة."
+    ]
+   }
+  },
+  {
+   "id": "oil",
+   "icon": "oil",
+   "en": {
+    "title": "How much oil, and which",
+    "body": [
+     "A tablespoon of oil per 500 g is enough for most vegetables. Oil helps browning and carries flavour; it does not need to cover anything.",
+     "Use an oil that tolerates heat: olive oil, rapeseed, sunflower or avocado. Butter burns above 150 C, so use it for finishing, not for the first ten minutes.",
+     "A spray bottle gives a thinner, more even coat than pouring, and it stops the pool of oil at the bottom of the basket that makes the underside soggy."
+    ]
+   },
+   "ar": {
+    "title": "كمية الزيت ونوعه",
+    "body": [
+     "ملعقة كبيرة زيت لكل 500 غ تكفي معظم الخضار. الزيت يساعد التحمر ويحمل النكهة ولا يحتاج أن يغطي شيئًا.",
+     "استخدم زيتًا يتحمل الحرارة: زيتون أو كانولا أو عباد الشمس أو أفوكادو. الزبدة تحترق فوق 150 درجة، فاستخدمها للتشطيب لا للدقائق الأولى.",
+     "البخاخ يعطي طبقة أرق وأكثر انتظامًا من السكب، ويمنع بركة الزيت في قاع السلة التي تجعل الوجه السفلي طريًا."
+    ]
+   }
+  },
+  {
+   "id": "shake",
+   "icon": "shake",
+   "en": {
+    "title": "Shake, do not stir",
+    "body": [
+     "Pull the basket out and shake it firmly two or three times during cooking. That is what turns the pieces so the other side meets the hot air.",
+     "Stirring with a spoon crushes soft food and knocks coatings off. A shake is enough for fries, vegetables and anything cubed.",
+     "For delicate things (fish, stuffed mushrooms, filled pastries) turn with a spatula instead of shaking."
+    ]
+   },
+   "ar": {
+    "title": "رج لا تحريك",
+    "body": [
+     "اسحب السلة وارجها بقوة مرتين أو ثلاثًا أثناء الطبخ. هذا ما يقلب القطع ليلتقي الوجه الآخر بالهواء الساخن.",
+     "التحريك بالملعقة يهرس الطعام الطري وينزع الغلاف. الرج يكفي للبطاطس والخضار وكل ما هو مكعبات.",
+     "للأطعمة الرقيقة (السمك، المشروم المحشي، المعجنات المحشوة) اقلب بملعقة مسطحة بدل الرج."
+    ]
+   }
+  },
+  {
+   "id": "parchment",
+   "icon": "paper",
+   "en": {
+    "title": "Baking paper: when it helps and when it hurts",
+    "body": [
+     "Paper keeps small, wet or sticky things from falling through the basket, and it saves cleaning.",
+     "It also blocks the air from underneath, so the underside never browns. Use it for cookies, fish and anything that would stick, and punch a few holes in it.",
+     "Never put loose paper in an empty basket: the fan pulls it into the element. Always weigh it down with food."
+    ]
+   },
+   "ar": {
+    "title": "ورق الخبز: متى يفيد ومتى يضر",
+    "body": [
+     "الورق يمنع القطع الصغيرة أو المبللة أو اللاصقة من السقوط في السلة ويوفر التنظيف.",
+     "لكنه يحجب الهواء من الأسفل فلا يتحمر الوجه السفلي. استخدمه للكوكيز والسمك وكل ما يلتصق، واثقب فيه ثقوبًا.",
+     "لا تضع ورقًا سائبًا في سلة فارغة: المروحة تسحبه إلى العنصر الساخن. ثقله بالطعام دائمًا."
+    ]
+   }
+  },
+  {
+   "id": "frozen",
+   "icon": "snow",
+   "en": {
+    "title": "Cooking from frozen",
+    "body": [
+     "Air fryers are better than ovens at frozen food because the moving air reaches the surface straight away.",
+     "Do not thaw first for nuggets, fries, spring rolls or fish fingers. Add 2 to 4 minutes to the packet time: most packets are written for a bigger basket than yours.",
+     "Shake frozen food more often than fresh. The pieces start stuck together and separate as the ice melts."
+    ]
+   },
+   "ar": {
+    "title": "الطبخ من المجمد",
+    "body": [
+     "القلاية الهوائية أفضل من الفرن مع الطعام المجمد لأن الهواء المتحرك يصل إلى السطح فورًا.",
+     "لا تذب الناغتس أو البطاطس أو السبرينغ رول أو أصابع السمك أولًا. أضف 2 إلى 4 دقائق على وقت العلبة: معظم التعليمات مكتوبة لسلة أكبر من سلتك.",
+     "رج الطعام المجمد أكثر من الطازج. القطع تبدأ ملتصقة وتنفصل مع ذوبان الثلج."
+    ]
+   }
+  },
+  {
+   "id": "doneness",
+   "icon": "thermo",
+   "en": {
+    "title": "Doneness by temperature, not by time",
+    "body": [
+     "Times in any recipe are a starting point: baskets differ, and so does the size of what you cut. A thermometer answers the question the clock cannot.",
+     "Chicken and any poultry: 75 C in the thickest part. Beef and lamb: 55 C rare, 60 C medium, 68 C well done. Pork: 63 C with a 3 minute rest. Fish: 60 C or when it flakes.",
+     "Check the thickest piece, and check the middle of a pile rather than the top."
+    ]
+   },
+   "ar": {
+    "title": "النضج بالحرارة لا بالوقت",
+    "body": [
+     "الأوقات في أي وصفة نقطة بداية: السلات تختلف وأحجام التقطيع تختلف. الترمومتر يجيب عن السؤال الذي لا تجيب عنه الساعة.",
+     "الدجاج وكل الطيور: 75 درجة في أسمك جزء. اللحم البقري والغنم: 55 درجة للنضج الخفيف و60 للمتوسط و68 للناضج تمامًا. لحم الخنزير: 63 درجة مع راحة 3 دقائق. السمك: 60 درجة أو عندما يتفتت.",
+     "افحص أسمك قطعة، وافحص وسط الكومة لا أعلاها."
+    ]
+   }
+  },
+  {
+   "id": "troubleshoot-soggy",
+   "icon": "fix",
+   "en": {
+    "title": "Why it came out soggy",
+    "body": [
+     "Four causes, in order of likelihood: too much in the basket, wet food, not enough oil, or a temperature too low.",
+     "Wet food is the one people miss. Potatoes, zucchini and mushrooms hold a lot of water; salt them, wait fifteen minutes, and dry them before they go in.",
+     "A soggy underside is usually the parchment paper or a basket with no holes. Remove the paper for the last five minutes."
+    ]
+   },
+   "ar": {
+    "title": "لماذا خرج طريًا",
+    "body": [
+     "أربعة أسباب بترتيب الاحتمال: كمية زائدة في السلة، طعام مبلل، زيت قليل، أو حرارة منخفضة.",
+     "الطعام المبلل هو ما يغفله الناس. البطاطس والكوسا والمشروم تحمل ماءً كثيرًا؛ رشها بالملح وانتظر خمس عشرة دقيقة وجففها قبل الطبخ.",
+     "الوجه السفلي الطري سببه عادة ورق الخبز أو سلة بلا ثقوب. أزل الورق في آخر خمس دقائق."
+    ]
+   }
+  },
+  {
+   "id": "troubleshoot-burnt",
+   "icon": "fix",
+   "en": {
+    "title": "Why the outside burnt and the inside is raw",
+    "body": [
+     "The temperature is too high for the thickness. Air fryers brown the surface fast, and a thick piece cannot conduct that heat inward in time.",
+     "Drop the temperature by 20 C and add time: 160 to 170 C for anything thicker than 4 cm.",
+     "Sugar and honey catch before anything else. Add glazes in the last five minutes, not at the start."
+    ]
+   },
+   "ar": {
+    "title": "لماذا احترق الخارج وبقي الداخل نيئًا",
+    "body": [
+     "الحرارة أعلى من اللازم بالنسبة للسماكة. القلاية تحمر السطح بسرعة والقطعة السميكة لا تنقل الحرارة إلى الداخل في الوقت المتاح.",
+     "أنزل الحرارة 20 درجة وأضف وقتًا: من 160 إلى 170 درجة لكل ما هو أسمك من 4 سم.",
+     "السكر والعسل يحترقان قبل غيرهما. أضف التلميع في آخر خمس دقائق لا في البداية."
+    ]
+   }
+  },
+  {
+   "id": "cleaning",
+   "icon": "clean",
+   "en": {
+    "title": "Cleaning without ruining the coating",
+    "body": [
+     "Let the basket cool completely, then wash it with warm water, washing-up liquid and a soft sponge.",
+     "Never use steel wool or an abrasive powder on a non-stick basket, and never put it in a dishwasher unless the manual says it is safe.",
+     "Soak for ten minutes if something is stuck; scraping a hot basket is how the coating comes off."
+    ]
+   },
+   "ar": {
+    "title": "التنظيف بلا إتلاف الطلاء",
+    "body": [
+     "اترك السلة تبرد تمامًا ثم اغسلها بماء دافئ وسائل جلي وإسفنجة ناعمة.",
+     "لا تستخدم سلكًا معدنيًا أو مسحوقًا كاشطًا على سلة غير لاصقة، ولا تضعها في غسالة الأطباق إلا إذا نص الدليل على أنها آمنة.",
+     "انقعها عشر دقائق إذا التصق شيء؛ كشط سلة ساخنة هو ما يزيل الطلاء."
+    ]
+   }
+  },
+  {
+   "id": "safety-source",
+   "icon": "shield",
+   "en": {
+    "title": "Food safety and where this app's numbers come from",
+    "body": [
+     "The internal temperatures in this app follow the safe minimum cooking temperatures published by the US Food and Drug Administration (FDA) and the UK Food Standards Agency (FSA).",
+     "Official source: https://www.fda.gov/food/food-safety-during-emergencies/safe-minimum-internal-temperature-chart",
+     "The app is an independent cooking guide. It is not affiliated with, endorsed by or sponsored by the FDA, the FSA, or any air fryer manufacturer, and it gives no medical advice.",
+     "When your air fryer's manual gives a time or a temperature for a food, follow the manual: it knows the machine, and this app does not.",
+     "If you are cooking for a baby, a pregnant person, or anyone with a weakened immune system, use the stricter end of every range and check with a thermometer."
+    ]
+   },
+   "ar": {
+    "title": "سلامة الطعام ومصدر الأرقام في هذا التطبيق",
+    "body": [
+     "درجات الحرارة الداخلية في هذا التطبيق تتبع الحدود الدنيا الآمنة لطبخ الطعام المنشورة من إدارة الغذاء والدواء الأمريكية (FDA) ووكالة معايير الغذاء البريطانية (FSA).",
+     "المصدر الرسمي: https://www.fda.gov/food/food-safety-during-emergencies/safe-minimum-internal-temperature-chart",
+     "التطبيق دليل طبخ مستقل، غير تابع ولا معتمد ولا مدعوم من إدارة الغذاء والدواء أو وكالة معايير الغذاء أو أي مصنع للقلايات الهوائية، ولا يقدم نصيحة طبية.",
+     "إذا أعطى دليل قلايتك وقتًا أو حرارة لطعام معين فاتبع الدليل: هو يعرف الجهاز وهذا التطبيق لا يعرفه.",
+     "إذا كنت تطبخ لطفل أو حامل أو شخص مناعته ضعيفة فاستخدم الطرف الأشد في كل نطاق وافحص بالترمومتر."
+    ]
+   }
+  },
+  {
+   "id": "oven-convert",
+   "icon": "convert",
+   "en": {
+    "title": "From an oven recipe to an air fryer",
+    "body": [
+     "The usual starting point: drop the oven temperature by 20 C and cut the time by about 20 percent, then check five minutes before you think it is done.",
+     "For anything over 200 C in the oven, drop by 20 C as well but keep the time closer to the original; the air fryer browns faster at the top.",
+     "Small items cook far faster than the rule suggests, and a full basket cooks slower. Treat the rule as a first guess, not a promise.",
+     "The Tools tab does this arithmetic for you, including Fahrenheit."
+    ]
+   },
+   "ar": {
+    "title": "من وصفة فرن إلى القلاية الهوائية",
+    "body": [
+     "نقطة البداية المعتادة: أنزل حرارة الفرن 20 درجة وقلل الوقت نحو 20 بالمئة، ثم افحص قبل خمس دقائق من الوقت المتوقع.",
+     "لأي وصفة فرن فوق 200 درجة أنزل أيضًا 20 درجة لكن قرّب الوقت من الأصلي؛ القلاية تحمر أسرع من الأعلى.",
+     "القطع الصغيرة تنضج أسرع بكثير من القاعدة، والسلة الممتلئة تنضج أبطأ. اعتبر القاعدة تخمينًا أولًا لا وعدًا.",
+     "تبويب الأدوات يحسب لك هذا التحويل بما فيه الفهرنهايت."
+    ]
+   }
+  }
+ ]
+}

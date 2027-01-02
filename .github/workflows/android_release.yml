@@ -1,0 +1,49 @@
+name: Android release
+
+# Calls the shared release workflow instead of carrying a copy of it. The
+# shared lane writes android/key.properties from the repo's KEYSTORE_* secrets
+# and refuses to publish an artifact without them; the app's gradle refuses a
+# CI release with no key as well, so a debug-signed APK cannot leave this repo.
+#
+# Nothing here uploads to a store. A store upload waits for Mohammed's review.
+
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: 'Version name (e.g. 1.0.0)'
+        required: true
+        default: '1.0.0'
+      version_code:
+        description: 'Version code (e.g. 1)'
+        required: true
+        default: '1'
+      build_type:
+        description: 'Target build format'
+        required: true
+        default: 'apk'
+        type: choice
+        options:
+          - aab
+          - apk
+          - both
+      send_telegram:
+        description: 'Send the APK to the Telegram group'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  release:
+    uses: RoidNet-Ai/roidnet-workflows/.github/workflows/flutter-android-release.yml@main
+    with:
+      version_name: ${{ inputs.version_name }}
+      version_code: ${{ inputs.version_code }}
+      build_type: ${{ inputs.build_type }}
+      send_telegram: false
+      key_in_build: true
+    secrets: inherit

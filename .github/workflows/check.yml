@@ -1,8 +1,8 @@
 name: Check
 
-# A push to main that breaks this repo must fail a check instead of landing
-# quietly. Analyze, the whole test suite and the store-compliance scan live in
-# the shared workflow; this file only decides when they run.
+# A push that breaks this repo must fail a check instead of landing quietly.
+# Analyze, the whole test suite and the store-compliance scan live in the
+# shared workflow; this file only decides when they run.
 # The paths are the ones that can break a build. A README edit costs nothing.
 
 on:
@@ -13,10 +13,24 @@ on:
       - "android/**"
       - "lib/**"
       - "test/**"
+      - "assets/**"
       - "pubspec.yaml"
       - "pubspec.lock"
       - "analysis_options.yaml"
       - ".github/workflows/**"
+      - "store/**"
+  pull_request:
+    paths:
+      - "ios/**"
+      - "android/**"
+      - "lib/**"
+      - "test/**"
+      - "assets/**"
+      - "pubspec.yaml"
+      - "pubspec.lock"
+      - "analysis_options.yaml"
+      - ".github/workflows/**"
+      - "store/**"
 
 permissions:
   contents: read
