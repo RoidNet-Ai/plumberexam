@@ -269,7 +269,7 @@ const Map<String, String> _ar = {
   'homeStats': 'تقدمك',
   'homeStatsBody': 'أجبت عن {answered} · {accuracy}% صحيحة',
   'homeStreak': 'أيام المتابعة',
-  'streakDays': '{n} يومًا متتابعة',
+  'streakDays': '{n} أيام متتالية',
   'streakNone': 'أجب عن سؤال واحد لتبدأ السلسلة',
   'homeFreeNote': 'المجاني يفتح {free} من {total} سؤالًا، موزعة على كل المواضيع.',
   'homeMastery': 'إتقان بنك الأسئلة',
