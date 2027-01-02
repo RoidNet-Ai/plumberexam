@@ -61,8 +61,8 @@ class IapConfig {
   /// ship inside the app - it can only read offerings and start a purchase, and
   /// it is the identity the store receipts are checked against. It is here
   /// rather than in a secret so a release build cannot ship without it.
-  static const String _androidPublicKey = '';
-  static const String _iosPublicKey = '';
+  static const String _androidPublicKey = 'goog_LzkTtrAbMtXzDlRnNCdmJNUhCRV';
+  static const String _iosPublicKey = 'appl_zXgWJtlMzoDOqlUibfNBVzwyvYt';
 
   static String get revenueCatApiKeyAndroid =>
       _androidDefine.trim().isNotEmpty ? _androidDefine.trim() : _androidPublicKey;

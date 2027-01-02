@@ -7,7 +7,7 @@ set -euo pipefail
 
 VERSION_NAME="${VERSION_NAME:-1.0.0}"
 VERSION_CODE="${VERSION_CODE:-1}"
-PKG="com.roidnet.airfryerrecipes"
+PKG="com.roidnet.plumberexam"
 
 mkdir -p proof
 for LANG_CODE in en ar; do
@@ -20,11 +20,11 @@ for LANG_CODE in en ar; do
     --build-number="$VERSION_CODE" \
     --dart-define=APP_LANG="$LANG_CODE" \
     -PallowDebugSigning=true
-  cp build/app/outputs/flutter-apk/app-release.apk "proof/airfryerrecipes-$LANG_CODE.apk"
-  sha256sum "proof/airfryerrecipes-$LANG_CODE.apk"
+  cp build/app/outputs/flutter-apk/app-release.apk "proof/plumberexam-$LANG_CODE.apk"
+  sha256sum "proof/plumberexam-$LANG_CODE.apk"
 
   adb wait-for-device
-  adb install -r "proof/airfryerrecipes-$LANG_CODE.apk"
+  adb install -r "proof/plumberexam-$LANG_CODE.apk"
   adb shell am force-stop "$PKG"
   adb logcat -c
   adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1
