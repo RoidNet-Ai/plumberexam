@@ -69,21 +69,34 @@ for LANG_CODE in en ar; do
   adb shell screencap -p "/sdcard/home-$LANG_CODE.png"
   adb pull "/sdcard/home-$LANG_CODE.png" "proof/home-$LANG_CODE.png"
 
-  # The double-back guard: the first press on home must leave the app running
-  # and say what the second press does.
+  # The double-back guard, in two passes so the timing is honest.
+  #
+  # Pass one: one press on home must leave the app running and say what the
+  # second press does. The screenshot is taken on its own, because screencap
+  # costs a second or more and the exit window is only two.
   adb shell input keyevent KEYCODE_BACK
-  sleep 1
   adb shell screencap -p "/sdcard/back-$LANG_CODE.png"
   adb pull "/sdcard/back-$LANG_CODE.png" "proof/back-$LANG_CODE.png"
   PID_AFTER_FIRST=$(adb shell pidof "$PKG" 2>/dev/null | tr -d '\r' || true)
   echo "pid_after_first_back=${PID_AFTER_FIRST:-none}"
   if [ -z "$PID_AFTER_FIRST" ]; then echo "the app exited on one back press"; exit 1; fi
 
+  # Pass two: the window resets, then two presses inside two seconds leave.
+  sleep 3
   adb shell input keyevent KEYCODE_BACK
-  sleep 2
+  sleep 1
+  adb shell input keyevent KEYCODE_BACK
+  sleep 3
+  # The process may linger in the background after its activity finishes, so
+  # the check is the resumed activity, not the pid.
+  RESUMED=$(adb shell dumpsys activity activities 2>/dev/null | grep -m1 mResumedActivity || true)
   PID_AFTER_SECOND=$(adb shell pidof "$PKG" 2>/dev/null | tr -d '\r' || true)
+  echo "resumed_after_second_back=${RESUMED:-none}"
   echo "pid_after_second_back=${PID_AFTER_SECOND:-none}"
-  if [ -n "$PID_AFTER_SECOND" ]; then echo "the app did not exit on the second back press"; exit 1; fi
+  case "$RESUMED" in
+    *"$PKG"*) echo "the app is still the resumed activity after two presses"; exit 1 ;;
+    *) echo "the app left the foreground on the second press" ;;
+  esac
 
   adb logcat -d > "proof/logcat-$LANG_CODE.txt"
 
