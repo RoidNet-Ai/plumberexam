@@ -128,6 +128,10 @@ void main() {
         'language': lang,
         'answers': jsonEncode(answered),
         'lessons_read': [lesson.id],
+        // The lesson on the frame is one a person can actually open: the free
+        // tier's three lessons do not include the first one, so the capture
+        // unlocks this one the way a rewarded ad would.
+        'reward_lessons': [lesson.id],
         'bookmarks': [pack.questions[3].id],
         'streak_day': '2026-12-30',
         'streak_count': 6,
